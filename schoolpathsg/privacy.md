@@ -57,9 +57,13 @@ The free version shows banner ads from Google AdMob. Ads are non-personalised. T
 
 In the EEA, the UK and Switzerland, the app asks for your consent first. You can change your choice at any time with "Privacy options" on the Me tab. The app does not track you across other companies' apps or websites. SchoolPath Plus removes ads.
 
+## App analytics
+
+We use Google Firebase Analytics to see which screens are used, where people stop using the app, and how many come back after a day or a week. It collects an app instance ID, screens viewed, events such as "added a school to My 6", device model, OS version and approximate country (from your IP address). It does not collect your phone number, posts, children's scores or location. This data is not linked to your account and is not used for advertising.
+
 ## Who we share data with
 
-We do not sell your data. We share it only with the service providers above (Google Firebase and AdMob, RevenueCat, Apple, Google Play), with a tuition provider when you ask us to, or when the law requires it.
+We do not sell your data. We share it only with the service providers above (Google Firebase, Firebase Analytics and AdMob, RevenueCat, Apple, Google Play), with a tuition provider when you ask us to, or when the law requires it.
 
 ## How long we keep data
 
