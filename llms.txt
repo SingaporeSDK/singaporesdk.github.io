@@ -1,0 +1,15 @@
+# SingaporeSDK
+
+> Mobile games and apps by Lalit Kumar Verma (SingaporeSDK), published on the Apple App Store and Google Play. Contact: singaporeSDK@gmail.com
+
+- App Store developer page: https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428
+- Google Play developer page: https://play.google.com/store/apps/dev?id=7395024328074312119
+
+## Games
+
+### Sleigh Sweep: Gift Plough
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.sleighsweep)
+- Genre: casual physics game, free with ads
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: The player steers a remote-controlled snow plough with an on-screen dial and pushes gifts into the chimney of the matching colour before time runs out. Snowballs grow as they are pushed and give bonus points; coal costs points. A new rule arrives every 4 yards: ice patches, conveyor belts and a snowman, night yards lit only by the drone light with a radar, chimneys that open and close, rooftop blocks, then pairs of rules mixed. Tap-to-use power-ups (Turbo, Magnet blast), upgrades bought with coins, and a daily December calendar door.
+- Privacy policy: https://singaporesdk.github.io/sleighsweep/privacy
