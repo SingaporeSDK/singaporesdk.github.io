@@ -7,6 +7,13 @@
 
 ## Games
 
+### Lion City Hustle
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.lioncityhustle)
+- Genre: casual tycoon / life simulation set in Singapore, free with ads
+- Languages: English
+- Summary: The player starts as a food delivery rider in Singapore and works up to tycoon across 8 levels in real places (Toa Payoh, Chinatown, Jurong, Orchard, Marina Bay and more). Each level is a short mini-game shift: riding deliveries with a dial and brake (stopping at a traffic light), cooking hawker orders, matching stock, seating diners and more. Points buy vans, fleets, cafes, shophouses and towers that earn while away; a skill course at a sound-alike institute unlocks each next level. Life choices change the path: marriage under money pressure, kids versus business, a gold tooth after an accident, plus spend-only fun such as supper with friends, karaoke, soccer and trips around the world. The goal is a bungalow, a fast car, buildings, restaurants and 1 million points.
+- Privacy policy: https://singaporesdk.github.io/lioncityhustle/privacy.html
+
 ### Sleigh Sweep: Gift Plough
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.sleighsweep)
 - Genre: casual physics game, free with ads
