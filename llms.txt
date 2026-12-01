@@ -30,6 +30,15 @@
 - Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.mysterygarage
 - Privacy policy: https://singaporesdk.github.io/mysterygarage/privacy
 
+### Vault Spin: Ring Puzzle
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.vaultspin)
+- Genre: casual logic puzzle, free with ads
+- Languages: English
+- Summary: Each vault is a different kind of lock, and a new vault starts every 5 levels: rings to spin until every gap lines up under the exit, meshed gears where a small gear turns twice as far as its big partner, number wheels to roll to a code, pipe tiles to turn until water flows from the source to the gem, and lock pins to push until every split sits on the gold line. Twists are added along the way: linked pieces that turn together (pink links turn the other way), x2 pieces, locked pieces that move only through links, reverse spins and a moving exit; later vaults mix every lock and rule. Every tap plays part of a melody that changes each level. Par moves and 3 stars per level; hints show which piece to tap and how many times; undo and retry; plays offline.
+- App Store: https://apps.apple.com/app/id6840868682
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.vaultspin
+- Privacy policy: https://singaporesdk.github.io/vaultspin/privacy
+
 ## Apps
 
 ### SchoolPath SG: PSLE & P1
