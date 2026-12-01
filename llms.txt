@@ -20,3 +20,13 @@
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: The player steers a remote-controlled snow plough with an on-screen dial and pushes gifts into the chimney of the matching colour before time runs out. Snowballs grow as they are pushed and give bonus points; coal costs points. A new rule arrives every 4 yards: ice patches, conveyor belts and a snowman, night yards lit only by the drone light with a radar, chimneys that open and close, rooftop blocks, then pairs of rules mixed. Tap-to-use power-ups (Turbo, Magnet blast), upgrades bought with coins, and a daily December calendar door.
 - Privacy policy: https://singaporesdk.github.io/sleighsweep/privacy
+
+## Apps
+
+### SchoolPath SG: PSLE & P1
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.schoolpathsg)
+- Category: education / parenting, Singapore only; free with ads, optional SchoolPath Plus subscription (no ads, up to 3 children, shareable report)
+- Languages: English, Chinese (Simplified), Malay, Tamil
+- Summary: A guide for Singapore parents through Primary 1 registration, the PSLE and Secondary 1 posting. It lists last year's cut-off points (COP) for 139 secondary schools by Posting Group, marks each choice Safe, Close or Reach against a child's PSLE score, and checks a "My 6" choice list against MOE advice (enough safe schools, affiliation first, all 6 used). It explains PSLE terms (AL, Posting Groups, COP, G1/G2/G3, tie-breakers, DSA, IP, SEC) in plain words with diagrams, maps every pathway from Primary school to university that a score opens, and shows nearby primary and secondary schools with distance, P1 1 km / 2 km bands and estimated travel time (location stays on the phone). A parent forum (phone-number login to post; reading is open) has thumbs up/down, reporting and human review, plus a tuition and enrichment directory. Not affiliated with MOE; data from MOE and data.gov.sg.
+- Privacy policy: https://singaporesdk.github.io/schoolpathsg/privacy.html
+- Terms: https://singaporesdk.github.io/schoolpathsg/terms.html
