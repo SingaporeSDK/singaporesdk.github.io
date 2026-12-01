@@ -21,6 +21,15 @@
 - Summary: The player steers a remote-controlled snow plough with an on-screen dial and pushes gifts into the chimney of the matching colour before time runs out. Snowballs grow as they are pushed and give bonus points; coal costs points. A new rule arrives every 4 yards: ice patches, conveyor belts and a snowman, night yards lit only by the drone light with a radar, chimneys that open and close, rooftop blocks, then pairs of rules mixed. Tap-to-use power-ups (Turbo, Magnet blast), upgrades bought with coins, and a daily December calendar door.
 - Privacy policy: https://singaporesdk.github.io/sleighsweep/privacy
 
+### Mystery Garage: Sort & Tidy
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.mysterygarage)
+- Genre: casual sorting puzzle game, free with ads
+- Languages: English, Chinese (Simplified), Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Korean, Turkish, Vietnamese, Italian, Thai
+- Summary: The player buys a locked storage garage with in-game coins without knowing what is inside, taps the padlock three times to cut it open and tidies the messy pile by sending each item into its matching crate. Items without an open crate wait in a 7-slot tray; if the tray fills up the round is lost (retry, or continue with an optional rewarded ad). A timer counts up for a speed bonus, and hidden treasures add loot value. Profit from each garage buys bigger garages (small, medium, large) with more crates. Magnet and undo helpers cost coins. Works offline; progress is stored on the device; no account or in-app purchases.
+- App Store: https://apps.apple.com/app/id6840983550
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.mysterygarage
+- Privacy policy: https://singaporesdk.github.io/mysterygarage/privacy
+
 ## Apps
 
 ### SchoolPath SG: PSLE & P1
