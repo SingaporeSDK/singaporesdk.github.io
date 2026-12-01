@@ -16,7 +16,13 @@ We do not ask for, collect or store any personal information such as your name, 
 
 ## Information stored on your device
 
-Your yard progress, stars, coins and upgrades are saved only on your device. They are never sent to us. Deleting the app deletes this data.
+Your yard progress, stars, coins and upgrades are saved only on your device. Deleting the app deletes this data.
+
+## Analytics
+
+The app uses Google Firebase Analytics to understand how the game is played, for example which yard a player reached, whether a yard was won, which power-ups were used and where players stop playing. Firebase collects an app-instance identifier, device and app version information, approximate location derived from your IP address and these in-game events. This data is not linked to your identity and is used only to improve the game.
+
+Firebase privacy information: https://firebase.google.com/support/privacy
 
 ## Advertising
 
@@ -40,7 +46,7 @@ The app is not directed at children under 13, and we do not knowingly collect pe
 
 ## Data sharing and selling
 
-We do not sell or share your personal information. Information collected by Google AdMob is handled under Google's privacy policy.
+We do not sell or share your personal information. Information collected by Google AdMob and Firebase Analytics is handled under Google's privacy policy.
 
 ## Security and retention
 
