@@ -57,6 +57,14 @@
 - App Store: https://apps.apple.com/app/id6840594566
 - Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.orbitdrop
 
+### DreamCart: Shopping Simulator
+- Platforms: iOS and Android (bundle / package id com.lalitkumarverma.dreamcart)
+- Store links: https://play.google.com/store/apps/details?id=com.lalitkumarverma.dreamcart and https://apps.apple.com/app/id6840116490
+- Genre: shopping simulation game, free with ads; no real money is used and nothing is shipped
+- Languages: English, Chinese (Simplified), Chinese (Traditional), Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Korean, Turkish, Vietnamese, Italian, Thai
+- Summary: An online-shopping simulator. The player starts with 10,000 free coins and browses 1,500+ fictional products in 26 categories (fashion, bags, shoes, watches, gadgets, beauty, toys, home, Christmas gifts), each drawn in the colour picked. Reviews, flash sales, weekend deals, auctions with last-second snipes and mystery boxes (odds shown). Checkout has delivery choices (instant drone, express, standard, economy), parcel protection and vouchers. Each parcel is tracked through warehouse, sorting, customs and delivery by van, scooter, train, ship, plane, rocket or UFO, with sounds for each vehicle; accidents can mean a refund or free reship. The courier brings the parcel to a bungalow door, the player unboxes it in 3 taps and places it in a Dream House that grows from a Tiny Studio to a Royal Palace. Coins come from daily check-in, a spin wheel, missions and optional ads; coins cannot be bought or cashed out.
+- Privacy policy: https://sites.google.com/view/dreamcart-privacy-policy
+
 ## Apps
 
 ### SchoolPath SG: PSLE & P1
