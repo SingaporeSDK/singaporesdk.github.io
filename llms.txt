@@ -7,6 +7,15 @@
 
 ## Games
 
+### Grow Up Rush
+- Platforms: iOS and Android (iOS App Store id 6839574481; Android package com.lalitkumarverma.growuprush)
+- Genre: casual arcade / racing, life-journey game; free with ads; age 9+
+- Languages: English
+- Summary: The player grows up one race at a time, from a baby crawling for fruit to a grandparent, across 19 life stages, each with several levels ending in a harder one. Each stage is a short one-finger mini-game: feeding as a baby, a bath-time duck race, a kids' running race, a paper plane race through a classroom, kung fu belt tests (break boards with kicks and punches), a bicycle race, a pizza scooter rush, running a car park, 3D chase-camera car races on 6 tracks with 9 cars, a fire truck rescue, a harbour crane stacking containers onto ships, steam and bullet train races, running an airport control tower, a vintage plane race, captaining a jumbo jet, a fighter jet race through a skyscraper city, a Moon buggy race and a final alien attack. Coins unlock cars, ducks and character outfits. No account or sign-in; progress stays on the device; ads by Google AdMob.
+- App Store: https://apps.apple.com/app/id6839574481
+- Google Play: https://play.google.com/store/apps/details?id=com.lalitkumarverma.growuprush
+- Privacy policy: https://sites.google.com/view/growuprush
+
 ### Lion City Hustle
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.lioncityhustle)
 - Genre: casual tycoon / life simulation set in Singapore, free with ads
