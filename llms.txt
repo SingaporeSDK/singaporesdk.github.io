@@ -48,6 +48,15 @@
 - Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.vaultspin
 - Privacy policy: https://singaporesdk.github.io/vaultspin/privacy
 
+### Orbit Drop: Wake the Planet
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.orbitdrop)
+- Genre: casual one-tap timing / arcade game, free with ads, works offline, no account
+- Languages: English
+- Summary: A little star sits above a stack of spinning rings around a sleeping planet. The player taps when a gap in the current ring is right under the star to drop through it; a tap on a wall costs a heart. Getting through every ring wakes the planet. A tap in the centre of a gap scores a Perfect, and Perfects chain into combos. Levels are endless and grouped into four themed worlds (Night, Sunset, Ocean, Candy) that cycle; every 10th level adds a red boss ring with one small gap that flips direction on each tap. Early levels are gentle; later ones add more rings and gaps, wobbling and reversing rings. After a few misses on the same level the game quietly widens the gaps. Coins, up to three stars per level, unlockable star skins, a level map and a free daily gift. Rewarded ads are optional (slow-motion retry, double coins).
+- Privacy policy: https://singaporesdk.github.io/orbitdrop/privacy.html
+- App Store: https://apps.apple.com/app/id6840594566
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.orbitdrop
+
 ## Apps
 
 ### SchoolPath SG: PSLE & P1
