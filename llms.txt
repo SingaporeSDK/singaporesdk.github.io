@@ -72,6 +72,13 @@
 - Summary: Enemy armies roll out of a mountain tunnel and follow the road; the player places soldiers, tanks, rocket launchers and anti-air guns beside it and stops every wave before it reaches the base. Enemies include infantry, fast jeeps, armoured tanks, attack helicopters, fighter jets and huge boss tanks. 16 missions across 4 fronts (desert canyons, green forest, snowfields and a two-road city), then endless Survival. Each unit upgrades up to 3 ranks in battle; medals buy permanent power, extra cash, extra lives and a stronger air strike in the Armory. Defences carry over between missions on the same front. Camera switches between a classic top view and a 3D view; 2x/3x speed, daily gift, plays offline.
 - Privacy policy: https://singaporesdk.github.io/frontlinedefense/privacy.html
 
+### Koi Drift: Pond Puzzle
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.koidrift)
+- Genre: casual logic puzzle, free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: Each koi swims the way its head faces; tap them in the right order to swim every fish out of the pond without bumping another fish (3 hearts). Long winding eels and lily pads block the way. On shark ponds one to three sharks wander the pond and eat every fish in their path, so the player digs out the glowing gold koi before a shark gets there. Pond creatures change the puzzle: a frog hops between lily pads, a turtle crawls back and forth, a crab grabs a koi until tapped away, and an octopus squirts ink and jumps elsewhere when tapped. Daily pond with streak rewards, up to 3 stars per pond, hints, calm music that turns tense when a shark is near. Optional rewarded ads give an extra heart, double coins or a hint.
+- Privacy policy: https://singaporesdk.github.io/koidrift/privacy.html
+
 ## Apps
 
 ### SchoolPath SG: PSLE & P1
