@@ -87,6 +87,13 @@
 - Summary: Spice jars sit on shelves in a grid. Tapping a knob between four jars rotates them clockwise; swiping around it rotates them the other way. The goal is to sort every shelf so it holds a single spice (turmeric, chili, cardamom, saffron, pea flower, pepper), with a symbol on every label for colour-blind players. 120+ levels grow from 2x3 to 5x5 shelves; from level 12 rusty knobs can't turn. Stars for matching the best move count, undo and restart, hints (free, for coins or an optional rewarded ad), and a daily pot with streak rewards.
 - Privacy policy: https://singaporesdk.github.io/spicetwist/privacy.html
 
+### Lost & Found Desk: Sort Puzzle
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.lostfound)
+- Genre: casual sorting puzzle, free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: A lost-property office desk is piled with lost things. Tapping an item sends it into the open box of its group (rainy day, things that ring, snacks, keys, sparkly, toys, reading, music, sports, warm stuff, art kit, tools); each box takes three and then gets stamped RETURNED. If no open box matches, the item waits on a small shelf; a full shelf loses the round. Items are stacked in layers and covered ones must be freed first, and a "next box" preview lets the player plan. 60+ generated levels, up to 3 stars for keeping the shelf empty, a daily box with streaks, magnet hints, and an optional rewarded ad for two extra shelf slots.
+- Privacy policy: https://singaporesdk.github.io/lostfound/privacy.html
+
 ## Apps
 
 ### SchoolPath SG: PSLE & P1
