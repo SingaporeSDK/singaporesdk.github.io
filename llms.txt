@@ -79,6 +79,13 @@
 - Summary: Each koi swims the way its head faces; tap them in the right order to swim every fish out of the pond without bumping another fish (3 hearts). Long winding eels and lily pads block the way. On shark ponds one to three sharks wander the pond and eat every fish in their path, so the player digs out the glowing gold koi before a shark gets there. Pond creatures change the puzzle: a frog hops between lily pads, a turtle crawls back and forth, a crab grabs a koi until tapped away, and an octopus squirts ink and jumps elsewhere when tapped. Daily pond with streak rewards, up to 3 stars per pond, hints, calm music that turns tense when a shark is near. Optional rewarded ads give an extra heart, double coins or a hint.
 - Privacy policy: https://singaporesdk.github.io/koidrift/privacy.html
 
+### Spice Twist: Jar Sort Puzzle
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.spicetwist)
+- Genre: casual rotation / sorting puzzle, free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: Spice jars sit on shelves in a grid. Tapping a knob between four jars rotates them clockwise; swiping around it rotates them the other way. The goal is to sort every shelf so it holds a single spice (turmeric, chili, cardamom, saffron, pea flower, pepper), with a symbol on every label for colour-blind players. 120+ levels grow from 2x3 to 5x5 shelves; from level 12 rusty knobs can't turn. Stars for matching the best move count, undo and restart, hints (free, for coins or an optional rewarded ad), and a daily pot with streak rewards.
+- Privacy policy: https://singaporesdk.github.io/spicetwist/privacy.html
+
 ## Apps
 
 ### SchoolPath SG: PSLE & P1
