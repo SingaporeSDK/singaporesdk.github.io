@@ -73,10 +73,11 @@
 - Privacy policy: https://singaporesdk.github.io/frontlinedefense/privacy.html
 
 ### Koi Drift: Pond Puzzle
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.koidrift)
+- Platforms: iOS and Android (iOS App Store id 6841969865; bundle / package id com.singaporesdk.koidrift)
 - Genre: casual logic puzzle, free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: Each koi swims the way its head faces; tap them in the right order to swim every fish out of the pond without bumping another fish (3 hearts). Long winding eels and lily pads block the way. On shark ponds one to three sharks wander the pond and eat every fish in their path, so the player digs out the glowing gold koi before a shark gets there. Pond creatures change the puzzle: a frog hops between lily pads, a turtle crawls back and forth, a crab grabs a koi until tapped away, and an octopus squirts ink and jumps elsewhere when tapped. Daily pond with streak rewards, up to 3 stars per pond, hints, calm music that turns tense when a shark is near. Optional rewarded ads give an extra heart, double coins or a hint.
+- App Store: https://apps.apple.com/app/id6841969865
 - Privacy policy: https://singaporesdk.github.io/koidrift/privacy.html
 
 ### Spice Twist: Jar Sort Puzzle
