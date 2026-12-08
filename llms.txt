@@ -108,6 +108,13 @@
 - Summary: Tap the sky to make it rain; a cloud also drips on its own. Each raindrop bounces down through a board of leaves, gaining value on every leaf it touches, and lands in one of five planters that pay x1, x2, x4, x2 or x1, with a "thirsty" planter paying double. The water grows plants: daisies, tomatoes, sunflowers (water their neighbours), strawberries (always return a seed), lotus, pumpkins, cherry and mango trees and a rare golden apple. Harvests pay coins and seeds and grow a big tree through 6 stages, each with a reward; a full-grown tree opens the next of five gardens (Rain Garden, Lotus Pond, Cherry Hill, Mango Grove, Golden Orchard), each with its own scenery, planters, wildlife sounds and music. Buy and merge leaves (levels 1-8), upgrade the cloud and drop size, catch a passing bee for a free seed, and fill a seed book. Optional rewarded ads start a 30-second Monsoon storm or double the coins earned while away.
 - Privacy policy: https://singaporesdk.github.io/raingarden/privacy.html
 
+### Twinkle Tangle
+- Platforms: Android and iOS (bundle / package id com.singaporesdk.twinkletangle)
+- Genre: calm untangle logic puzzle (planarity), free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: Fairy-light wires hang between bulbs. The player drags bulbs until no wires cross; crossing wires glow red and a knot counter falls with a rising chime. With zero knots every string lights up in colour and the bulbs glide into a hidden picture (diamond, sailboat, envelope, star, Christmas tree, heart, bell, gift, moon, house, fish, snowman, candle, crown, kite), which is added to the "My Light Show" album. 40 levels grow from 5 to 24 bulbs; from level 10 gold bulbs are nailed down and the player must build around them. Stars depend on moves versus par. A Daily Tangle with a streak, an optional rewarded-ad hint that moves the most tangled bulb home.
+- Privacy policy: https://singaporesdk.github.io/twinkletangle/privacy.html
+
 ### Reef Census: Logic Puzzle
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.reefcensus)
 - Genre: logic puzzle (star-battle / "queens" family), free with ads, works offline, no account
