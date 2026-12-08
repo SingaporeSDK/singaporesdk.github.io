@@ -101,6 +101,13 @@
 - Summary: A 200 m drag race on a pedal trishaw along a colourful shophouse street. Three red lights, then GO at a random moment: tapping right at GO gives a perfect start, tapping early is a false start. During the race the player taps when the rev needle reaches the green zone to shift gear; perfect shifts give a speed boost, early or late shifts lose time, and over-revving makes the trishaw wobble. The player beats 11 invented street rivals one by one (16.5 s down to 11.7 s) and spends coins on Pedals (faster start), Gears (higher top speed, a 5th gear) and Tyres (bigger green zone). Daily ride bonus with streak, optional rewarded ad for double coins.
 - Privacy policy: https://singaporesdk.github.io/trishawsprint/privacy.html
 
+### Rain Garden
+- Platforms: Android and iOS (bundle / package id com.singaporesdk.raingarden)
+- Genre: casual idle garden game (drop-and-bounce plus merge), free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: Tap the sky to make it rain; a cloud also drips on its own. Each raindrop bounces down through a board of leaves, gaining value on every leaf it touches, and lands in one of five planters that pay x1, x2, x4, x2 or x1, with a "thirsty" planter paying double. The water grows plants: daisies, tomatoes, sunflowers (water their neighbours), strawberries (always return a seed), lotus, pumpkins, cherry and mango trees and a rare golden apple. Harvests pay coins and seeds and grow a big tree through 6 stages, each with a reward; a full-grown tree opens the next of five gardens (Rain Garden, Lotus Pond, Cherry Hill, Mango Grove, Golden Orchard), each with its own scenery, planters, wildlife sounds and music. Buy and merge leaves (levels 1-8), upgrade the cloud and drop size, catch a passing bee for a free seed, and fill a seed book. Optional rewarded ads start a 30-second Monsoon storm or double the coins earned while away.
+- Privacy policy: https://singaporesdk.github.io/raingarden/privacy.html
+
 ### Reef Census: Logic Puzzle
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.reefcensus)
 - Genre: logic puzzle (star-battle / "queens" family), free with ads, works offline, no account
