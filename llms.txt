@@ -115,6 +115,13 @@
 - Summary: Fairy-light wires hang between bulbs. The player drags bulbs until no wires cross; crossing wires glow red and a knot counter falls with a rising chime. With zero knots every string lights up in colour and the bulbs glide into a hidden picture (diamond, sailboat, envelope, star, Christmas tree, heart, bell, gift, moon, house, fish, snowman, candle, crown, kite), which is added to the "My Light Show" album. 40 levels grow from 5 to 24 bulbs; from level 10 gold bulbs are nailed down and the player must build around them. Stars depend on moves versus par. A Daily Tangle with a streak, an optional rewarded-ad hint that moves the most tangled bulb home.
 - Privacy policy: https://singaporesdk.github.io/twinkletangle/privacy.html
 
+### Stitch Hoop: Picture Cross
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.stitchhoop)
+- Genre: picture logic puzzle (nonogram / picross family), free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: A cross-stitch take on nonograms. The numbers beside each row and column say how many stitches sit together; tap or swipe to stitch and mark empty cloth with a cross. Each stitch shows its real thread colour, so the picture grows as you solve, and finished pictures are sewn into a quilt collection. 154 hand-made pictures from 5x5 to 10x10 (animals, food, festivals and Singapore touches like kopi and kaya toast), every one solvable by pure line logic, gentle mistake-free first hoops, 3 threads per picture, hints, endless bonus motifs and a daily hoop with streaks.
+- Privacy policy: https://singaporesdk.github.io/stitchhoop/privacy.html
+
 ### Reef Census: Logic Puzzle
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.reefcensus)
 - Genre: logic puzzle (star-battle / "queens" family), free with ads, works offline, no account
