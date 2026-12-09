@@ -1,12 +1,12 @@
 # SingaporeSDK
 
-> SingaporeSDK is the work of Lalit Kumar Verma, an independent developer based in Singapore. He designs, builds and maintains the products listed here: mobile apps and games on the Apple App Store and Google Play, a web app and Chrome extensions. Contact: singaporeSDK@gmail.com
+> SingaporeSDK is a hobby project by Lalit Kumar Verma in Singapore. He builds the products listed here in his spare time, for fun: mobile apps and games on the Apple App Store and Google Play, a web app and Chrome extensions. Contact: singaporeSDK@gmail.com
 
 ## About the developer
 
 - Name: Lalit Kumar Verma (publishes as SingaporeSDK; some older apps use the package prefix com.lalitkumarverma)
 - Location: Singapore
-- Works as: independent developer
+- About the work: hobby projects, built for fun
 - Scope: 20+ products across iOS apps, Android apps, mobile games, a web app and Chrome extensions
 - Areas of work: iOS and Android development, mobile game design, public API integration (Singapore LTA DataMall), image processing on the web, browser extension development, localisation into up to 19 languages, AdMob monetisation, App Store and Google Play publishing
 - Website: https://singaporesdk.github.io/
