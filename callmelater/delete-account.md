@@ -20,7 +20,7 @@ Email **singaporeSDK@gmail.com** from any address, with the subject "Delete my C
 
 ## What is deleted
 
-- Your profile (name, photo, phone number link)
+- Your profile (name and phone number link)
 - Your contacts list in the app
 - Scheduled calls you made, and calls scheduled to you
 - Call history, voice recordings and your call greeting
