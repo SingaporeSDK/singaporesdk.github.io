@@ -1,0 +1,76 @@
+---
+title: "CallMeLater – Privacy Policy"
+---
+
+# CallMeLater – Privacy Policy
+
+Last updated: 9 December 2026
+
+CallMeLater ("the app", app ID com.singaporesdk.callmelater) is a chat app with scheduled reminder calls, made by SingaporeSDK. This page explains what data the app uses, why, and your choices.
+
+## Account
+
+You sign in with your phone number. Google Firebase Authentication sends a one-time SMS code to confirm the number. We store your phone number, the name you choose, your optional profile icon and your sign-up date. Other users can find you only by typing your exact phone number, and they can only chat with you or call you after you accept their request.
+
+## What you send
+
+- **Messages, stickers and voice notes** you send in chats are stored on our servers (Google Firebase, Singapore region) so the people in the chat can receive them.
+- **Reminder calls** you schedule are stored with their text or your recorded voice message, the time, the repeat setting and who should get them, so our server can ring them at the right time. A record of each call (rung, answered, missed) is kept in the call history of the sender and the receiver.
+- **Voice profile:** your chosen voice settings and an optional short greeting you record in your own voice.
+- Voice recordings are limited to 60 seconds (voice notes), 30 seconds (calls) and 8 seconds (greeting).
+
+## Calendar
+
+If you turn on Calendar calls (CallMeLater Plus), the app reads your phone's calendar events for the next 7 days on your phone. Only for the events you choose (or that contain "#call") does it send a short reminder text (event title, place and notes, cut to 200 characters) to our server, so the reminder call can ring you. Your other events never leave your phone.
+
+## Microphone and photos
+
+The microphone is used only while you record a voice note, a reminder call or your greeting. A photo you pick as a chat background stays on your phone and is not uploaded.
+
+## Notifications
+
+We store a push-notification token for your device so we can ring your phone for reminder calls and tell you about new messages.
+
+## Safety and limits
+
+To prevent spam and abuse we keep counters of how many messages and calls you send and receive each day, reports you make or receive, and blocks. Reports are reviewed, and accounts reported by several people may have calls paused.
+
+## App integrity
+
+Firebase App Check (Google Play Integrity on Android, Apple App Attest on iPhone) confirms that requests come from the genuine app. It does not identify you.
+
+## Purchases
+
+CallMeLater Plus is sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product, the purchase or transaction identifier and the expiry date, so Plus works on your account.
+
+## Advertising (free plan)
+
+The free plan shows a small banner ad from Google AdMob. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland the app asks for consent first, and you can change it any time under Me → Ad privacy options. The app does not track you across other companies' apps or websites. Plus members see no ads.
+
+## Analytics
+
+We use Google Firebase Analytics to understand, in aggregate, how the app is used (for example which screens people use and where they stop) so we can improve it. It uses an app-instance identifier and is not linked to your name or phone number. Learn more: https://firebase.google.com/support/privacy
+
+## Location and contacts
+
+The app does not access your precise location or your phone's contact list.
+
+## Sharing
+
+We do not sell your data. Data is processed by Google (Firebase, AdMob) and by Apple or Google for purchases, only to run the app. We may disclose data if required by law.
+
+## Keeping and deleting data
+
+Your data is kept while your account exists. You can delete your account at any time in the app (Me → Delete account). This deletes your profile, phone-number link, scheduled calls, call history, voice recordings and greeting. Messages you already sent in a chat stay visible to the other people in that chat. You can also email us to ask for a copy or deletion of your data.
+
+## Children
+
+The app is not directed at children under 13, and we do not knowingly collect personal data from children.
+
+## Changes
+
+If this policy changes, the new version will be posted on this page.
+
+## Contact
+
+singaporeSDK@gmail.com
