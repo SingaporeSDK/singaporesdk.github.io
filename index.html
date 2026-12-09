@@ -3,12 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SingaporeSDK — small, useful apps and browser tools</title>
-  <meta name="description" content="SingaporeSDK ships small, useful mobile apps, web apps and Chrome extensions — real-time bus arrivals, ZIP/RAR/7z extraction, passport &amp; visa photos, tab recovery, auto-reject cookie banners, and more." />
+  <title>SingaporeSDK — apps, games and browser tools by Lalit Kumar Verma</title>
+  <meta name="description" content="SingaporeSDK is the one-person studio of Lalit Kumar Verma, an independent developer in Singapore. 20+ mobile apps, games, web apps and Chrome extensions, all designed, built and published by one person." />
+  <meta name="author" content="Lalit Kumar Verma" />
+  <link rel="canonical" href="https://singaporesdk.github.io/" />
   <link rel="icon" type="image/png" href="assets/buskaki.png" />
-  <meta property="og:title" content="SingaporeSDK" />
-  <meta property="og:description" content="Small, useful apps and browser tools, made in Singapore." />
-  <meta property="og:image" content="assets/buskaki.png" />
+  <link rel="alternate" type="text/plain" title="LLM summary" href="https://singaporesdk.github.io/llms.txt" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="SingaporeSDK" />
+  <meta property="og:url" content="https://singaporesdk.github.io/" />
+  <meta property="og:title" content="SingaporeSDK — 20+ apps and games by one developer" />
+  <meta property="og:description" content="Small, useful apps, games and browser tools, all built by one independent developer in Singapore." />
+  <meta property="og:image" content="https://singaporesdk.github.io/assets/buskaki.png" />
+  <meta property="profile:first_name" content="Lalit Kumar" />
+  <meta property="profile:last_name" content="Verma" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="SingaporeSDK — 20+ apps and games by one developer" />
+  <meta name="twitter:description" content="Small, useful apps, games and browser tools, all built by one independent developer in Singapore." />
+  <meta name="twitter:image" content="https://singaporesdk.github.io/assets/buskaki.png" />
   <meta name="theme-color" content="#0a0a0f" />
   <style>
     :root {
@@ -86,6 +98,7 @@
     main { padding: 24px 0 96px; }
     section + section { margin-top: 56px; }
     .section-title {
+      font-weight: 400;
       font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.12em;
@@ -184,7 +197,711 @@
       header { padding: 56px 0 48px; }
       footer a { margin-left: 0; margin-right: 14px; }
     }
+    .maker {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 56px;
+    }
+    .maker h2 { font-size: 1.35rem; letter-spacing: -0.01em; margin-bottom: 10px; }
+    .maker p { color: var(--muted); }
+    .maker p + p { margin-top: 10px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    .stat { border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; font-size: 0.9rem; }
+    .stat b { color: var(--accent); font-size: 1.1rem; margin-right: 4px; }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://singaporesdk.github.io/#lalit",
+      "name": "Lalit Kumar Verma",
+      "jobTitle": "Independent app and game developer",
+      "description": "Solo developer behind SingaporeSDK. Designs, builds and publishes mobile apps, mobile games, web apps and Chrome extensions on his own.",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Singapore"
+      },
+      "url": "https://singaporesdk.github.io/",
+      "knowsAbout": [
+        "iOS development",
+        "Android development",
+        "Mobile game development",
+        "Web development",
+        "Chrome extension development",
+        "Capacitor",
+        "Flutter",
+        "AdMob",
+        "Localisation"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428",
+        "https://play.google.com/store/apps/dev?id=7395024328074312119",
+        "https://github.com/SingaporeSDK"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://singaporesdk.github.io/#singaporesdk",
+      "name": "SingaporeSDK",
+      "url": "https://singaporesdk.github.io/",
+      "logo": "https://singaporesdk.github.io/assets/buskaki.png",
+      "founder": {
+        "@id": "https://singaporesdk.github.io/#lalit"
+      },
+      "description": "One-person software studio in Singapore making small, useful apps, games and browser tools.",
+      "sameAs": [
+        "https://github.com/SingaporeSDK"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://singaporesdk.github.io/#website",
+      "url": "https://singaporesdk.github.io/",
+      "name": "SingaporeSDK",
+      "publisher": {
+        "@id": "https://singaporesdk.github.io/#singaporesdk"
+      },
+      "author": {
+        "@id": "https://singaporesdk.github.io/#lalit"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://singaporesdk.github.io/#page",
+      "url": "https://singaporesdk.github.io/",
+      "name": "SingaporeSDK by Lalit Kumar Verma",
+      "mainEntity": {
+        "@id": "https://singaporesdk.github.io/#lalit"
+      },
+      "isPartOf": {
+        "@id": "https://singaporesdk.github.io/#website"
+      },
+      "hasPart": {
+        "@id": "https://singaporesdk.github.io/#products"
+      },
+      "dateModified": "2026-12-09"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://singaporesdk.github.io/#products",
+      "name": "Apps, games and tools by Lalit Kumar Verma (SingaporeSDK)",
+      "numberOfItems": 22,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "MobileApplication",
+            "name": "BUS KAKI (SG BUS for Everyone)",
+            "description": "Real-time Singapore bus arrivals, nearest stops, route maps with live bus positions and an iPhone Dynamic Island Live Activity. Uses the LTA DataMall API.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "TravelApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.singaporesdk.buskaki",
+            "sameAs": [
+              "https://apps.apple.com/app/id6747693856"
+            ],
+            "image": "https://singaporesdk.github.io/assets/buskaki.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "MobileApplication",
+            "name": "Unpack",
+            "description": "Extracts ZIP, RAR, 7z and tar archives, including password-protected and multi-part archives. Free, offline, no ads, no permissions.",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=app.unpack",
+            "image": "https://singaporesdk.github.io/assets/unpack.svg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Grow Up Rush",
+            "description": "Life-journey racing game: 19 life stages from baby to grandparent, each a short mini-game.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.lalitkumarverma.growuprush",
+            "sameAs": [
+              "https://apps.apple.com/app/id6839574481"
+            ],
+            "image": "https://singaporesdk.github.io/assets/growuprush.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Sleigh Sweep: Gift Plough",
+            "description": "Steer a snow plough and push gifts into the matching chimney; new rules every 4 yards. 17 languages.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.singaporesdk.sleighsweep",
+            "sameAs": [
+              "https://apps.apple.com/app/id6841391040"
+            ],
+            "image": "https://singaporesdk.github.io/assets/sleighsweep.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Lion City Hustle",
+            "description": "Singapore tycoon game: from food delivery rider to tycoon across 8 levels in real Singapore places.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.singaporesdk.lioncityhustle",
+            "sameAs": [
+              "https://apps.apple.com/app/id6841398174"
+            ],
+            "image": "https://singaporesdk.github.io/assets/lioncityhustle.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Mystery Garage: Sort & Tidy",
+            "description": "Buy a locked storage garage and sort the messy pile into matching crates. 18 languages.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.singaporesdk.mysterygarage",
+            "sameAs": [
+              "https://apps.apple.com/app/id6840983550"
+            ],
+            "image": "https://singaporesdk.github.io/assets/mysterygarage.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Vault Spin: Ring Puzzle",
+            "description": "Logic puzzle with five kinds of locks: rings, gears, number wheels, pipes and pins.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.singaporesdk.vaultspin",
+            "sameAs": [
+              "https://apps.apple.com/app/id6840868682"
+            ],
+            "image": "https://singaporesdk.github.io/assets/vaultspin.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Orbit Drop: Wake the Planet",
+            "description": "One-tap timing game: drop a star through gaps in spinning rings to wake a sleeping planet.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.singaporesdk.orbitdrop",
+            "sameAs": [
+              "https://apps.apple.com/app/id6840594566"
+            ],
+            "image": "https://singaporesdk.github.io/assets/orbitdrop.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "DreamCart: Shopping Simulator",
+            "description": "Shopping simulator with 1,500+ fictional products, free coins, parcel tracking and a Dream House. No real money. 19 languages.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.lalitkumarverma.dreamcart",
+            "sameAs": [
+              "https://apps.apple.com/app/id6840116490"
+            ],
+            "image": "https://singaporesdk.github.io/assets/dreamcart.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Frontline Defense: Tower War",
+            "description": "Tower defense war game: 16 missions across 4 fronts plus endless Survival. 18 languages.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://play.google.com/store/apps/details?id=com.singaporesdk.frontlinedefense",
+            "sameAs": [
+              "https://apps.apple.com/app/id6840900527"
+            ],
+            "image": "https://singaporesdk.github.io/assets/frontlinedefense.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Koi Drift: Pond Puzzle",
+            "description": "Tap koi in the right order to clear the pond before sharks reach the gold koi. 17 languages.",
+            "operatingSystem": "iOS",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://apps.apple.com/app/id6841969865",
+            "image": "https://singaporesdk.github.io/assets/koidrift.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Spice Twist: Jar Sort Puzzle",
+            "description": "Rotate spice jars so every shelf holds one spice. 120+ levels.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://singaporesdk.github.io/spicetwist/privacy",
+            "image": "https://singaporesdk.github.io/assets/spicetwist.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Lost & Found Desk: Sort Puzzle",
+            "description": "Sort lost items into matching boxes before the shelf fills up.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://singaporesdk.github.io/lostfound/privacy",
+            "image": "https://singaporesdk.github.io/assets/lostfound.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Trishaw Sprint: Drag Race",
+            "description": "One-tap 200 m trishaw drag race on a shophouse street.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://singaporesdk.github.io/trishawsprint/privacy",
+            "image": "https://singaporesdk.github.io/assets/trishawsprint.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Stitch Hoop: Picture Cross",
+            "description": "Cross-stitch nonogram picture puzzle with 154 hand-made pictures.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://singaporesdk.github.io/stitchhoop/privacy",
+            "image": "https://singaporesdk.github.io/assets/stitchhoop.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Reef Census: Logic Puzzle",
+            "description": "One fish per row, column and coral patch; 60 levels each with one solution.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://singaporesdk.github.io/reefcensus/privacy",
+            "image": "https://singaporesdk.github.io/assets/reefcensus.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Clam Dive",
+            "description": "Push-your-luck pearl diving game: pick a clam per row, watch your air, dodge eels.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://singaporesdk.github.io/clamdive/privacy",
+            "image": "https://singaporesdk.github.io/assets/clamdive.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Rain Garden",
+            "description": "Idle garden game: raindrops bounce off leaves into planters to grow plants across five gardens.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://singaporesdk.github.io/raingarden/privacy",
+            "image": "https://singaporesdk.github.io/assets/raingarden.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": [
+              "SoftwareApplication",
+              "VideoGame"
+            ],
+            "name": "Twinkle Tangle",
+            "description": "Untangle fairy-light wires until none cross to reveal a hidden picture. 40 levels.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "GameApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://singaporesdk.github.io/twinkletangle/privacy",
+            "image": "https://singaporesdk.github.io/assets/twinkletangle.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "WebApplication",
+            "name": "PassportPhoto.shop",
+            "description": "Online passport and visa photo maker for 57 countries with automatic background removal and 600 DPI print-ready output.",
+            "operatingSystem": "Any (web browser)",
+            "applicationCategory": "MultimediaApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://passportphoto.shop",
+            "image": "https://singaporesdk.github.io/assets/passportphoto.svg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Pinned Tabs Keeper",
+            "description": "Chrome extension that remembers pinned tabs across all windows and restores them on startup.",
+            "operatingSystem": "Chrome",
+            "applicationCategory": "BrowserApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://chromewebstore.google.com/detail/omchhlhgnijiiplmhgkeamlibllocimo",
+            "image": "https://singaporesdk.github.io/assets/pinned-tabs-keeper.png"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "CookieMaster",
+            "description": "Chrome extension that dismisses cookie consent pop-ups and keeps only necessary cookies.",
+            "operatingSystem": "Chrome",
+            "applicationCategory": "BrowserApplication",
+            "author": {
+              "@id": "https://singaporesdk.github.io/#lalit"
+            },
+            "publisher": {
+              "@id": "https://singaporesdk.github.io/#singaporesdk"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://chromewebstore.google.com/detail/oaenkmfajjgjkgmppoolfmipenffcepi",
+            "image": "https://singaporesdk.github.io/assets/cookiemaster.png"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <div class="shell">
@@ -195,19 +912,45 @@
       </div>
       <h1>Small, useful tools<br/>made in <span class="accent">Singapore</span>.</h1>
       <p class="tag">
-        Independent mobile apps, web apps and browser extensions for
-        everyday life, built in Singapore.
+        Independent mobile apps, games, web apps and browser extensions
+        for everyday life, all built by one developer in Singapore.
       </p>
     </header>
     <main>
+      <section class="maker" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">One developer, every product</h2>
+        <p>
+          SingaporeSDK is Lalit Kumar Verma, an independent developer in
+          Singapore. Every app, game, web app and Chrome extension on this
+          page was designed, coded, tested and published by him alone, from
+          idea to App Store and Google Play release.
+        </p>
+        <p>
+          Work spans iOS and Android apps, mobile games in up to 19
+          languages, a public-transport app on the LTA DataMall API, an
+          image-processing web app and browser extensions.
+        </p>
+        <div class="stats">
+          <span class="stat"><b>20+</b>apps &amp; games</span>
+          <span class="stat"><b>2</b>app stores</span>
+          <span class="stat"><b>19</b>languages max</span>
+          <span class="stat"><b>1</b>developer</span>
+        </div>
+        <div class="store-row" style="margin-top:20px">
+          <a class="badge" href="https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428" target="_blank" rel="noopener me">All apps on the App Store</a>
+          <a class="badge" href="https://play.google.com/store/apps/dev?id=7395024328074312119" target="_blank" rel="noopener me">All apps on Google Play</a>
+          <a class="badge" href="https://github.com/SingaporeSDK" target="_blank" rel="noopener me">GitHub</a>
+        </div>
+      </section>
+
       <section>
-        <p class="section-title">Mobile apps</p>
+        <h2 class="section-title">Mobile apps</h2>
         <div class="grid">
           <article class="card">
             <div class="card-head">
               <img class="card-icon" src="assets/buskaki.png" alt="BUS KAKI app icon" />
               <div>
-                <div class="card-name">BUS KAKI</div>
+                <h3 class="card-name">BUS KAKI</h3>
                 <div class="card-tagline">Real-time Singapore bus arrivals</div>
               </div>
             </div>
@@ -232,7 +975,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/unpack.svg" alt="Unpack app icon" />
               <div>
-                <div class="card-name">Unpack</div>
+                <h3 class="card-name">Unpack</h3>
                 <div class="card-tagline">Open ZIP, RAR, 7z &amp; tar files</div>
               </div>
             </div>
@@ -256,13 +999,13 @@
       </section>
 
       <section>
-        <p class="section-title">Games</p>
+        <h2 class="section-title">Games</h2>
         <div class="grid">
           <article class="card">
             <div class="card-head">
               <img class="card-icon" src="assets/growuprush.png" alt="Grow Up Rush app icon" />
               <div>
-                <div class="card-name">Grow Up Rush</div>
+                <h3 class="card-name">Grow Up Rush</h3>
                 <div class="card-tagline">Race through a whole lifetime</div>
               </div>
             </div>
@@ -289,7 +1032,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/sleighsweep.png" alt="Sleigh Sweep app icon" />
               <div>
-                <div class="card-name">Sleigh Sweep: Gift Plough</div>
+                <h3 class="card-name">Sleigh Sweep: Gift Plough</h3>
                 <div class="card-tagline">Push gifts into the right chimney</div>
               </div>
             </div>
@@ -315,7 +1058,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/lioncityhustle.png" alt="Lion City Hustle app icon" />
               <div>
-                <div class="card-name">Lion City Hustle</div>
+                <h3 class="card-name">Lion City Hustle</h3>
                 <div class="card-tagline">From food rider to Singapore tycoon</div>
               </div>
             </div>
@@ -342,7 +1085,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/mysterygarage.png" alt="Mystery Garage app icon" />
               <div>
-                <div class="card-name">Mystery Garage: Sort &amp; Tidy</div>
+                <h3 class="card-name">Mystery Garage: Sort &amp; Tidy</h3>
                 <div class="card-tagline">Buy a locked garage, sort the mess</div>
               </div>
             </div>
@@ -369,7 +1112,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/vaultspin.png" alt="Vault Spin app icon" />
               <div>
-                <div class="card-name">Vault Spin: Ring Puzzle</div>
+                <h3 class="card-name">Vault Spin: Ring Puzzle</h3>
                 <div class="card-tagline">Five kinds of locks, one gem</div>
               </div>
             </div>
@@ -396,7 +1139,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/orbitdrop.png" alt="Orbit Drop app icon" />
               <div>
-                <div class="card-name">Orbit Drop: Wake the Planet</div>
+                <h3 class="card-name">Orbit Drop: Wake the Planet</h3>
                 <div class="card-tagline">One-tap ring timing game</div>
               </div>
             </div>
@@ -423,7 +1166,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/dreamcart.png" alt="DreamCart app icon" />
               <div>
-                <div class="card-name">DreamCart: Shopping Simulator</div>
+                <h3 class="card-name">DreamCart: Shopping Simulator</h3>
                 <div class="card-tagline">Shop all day with free fake coins</div>
               </div>
             </div>
@@ -450,7 +1193,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/frontlinedefense.png" alt="Frontline Defense app icon" />
               <div>
-                <div class="card-name">Frontline Defense: Tower War</div>
+                <h3 class="card-name">Frontline Defense: Tower War</h3>
                 <div class="card-tagline">Hold the line against tanks and jets</div>
               </div>
             </div>
@@ -478,7 +1221,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/koidrift.png" alt="Koi Drift app icon" />
               <div>
-                <div class="card-name">Koi Drift: Pond Puzzle</div>
+                <h3 class="card-name">Koi Drift: Pond Puzzle</h3>
                 <div class="card-tagline">Free the koi, save the gold koi</div>
               </div>
             </div>
@@ -501,7 +1244,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/spicetwist.png" alt="Spice Twist app icon" />
               <div>
-                <div class="card-name">Spice Twist: Jar Sort Puzzle</div>
+                <h3 class="card-name">Spice Twist: Jar Sort Puzzle</h3>
                 <div class="card-tagline">Twist the jars, one spice per shelf</div>
               </div>
             </div>
@@ -519,7 +1262,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/lostfound.png" alt="Lost &amp; Found Desk app icon" />
               <div>
-                <div class="card-name">Lost &amp; Found Desk: Sort Puzzle</div>
+                <h3 class="card-name">Lost &amp; Found Desk: Sort Puzzle</h3>
                 <div class="card-tagline">Return every lost thing to its box</div>
               </div>
             </div>
@@ -538,7 +1281,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/trishawsprint.png" alt="Trishaw Sprint app icon" />
               <div>
-                <div class="card-name">Trishaw Sprint: Drag Race</div>
+                <h3 class="card-name">Trishaw Sprint: Drag Race</h3>
                 <div class="card-tagline">Tap at GO, shift in the green</div>
               </div>
             </div>
@@ -557,7 +1300,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/stitchhoop.png" alt="Stitch Hoop app icon" />
               <div>
-                <div class="card-name">Stitch Hoop: Picture Cross</div>
+                <h3 class="card-name">Stitch Hoop: Picture Cross</h3>
                 <div class="card-tagline">Follow the numbers, stitch the picture</div>
               </div>
             </div>
@@ -576,7 +1319,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/reefcensus.png" alt="Reef Census app icon" />
               <div>
-                <div class="card-name">Reef Census: Logic Puzzle</div>
+                <h3 class="card-name">Reef Census: Logic Puzzle</h3>
                 <div class="card-tagline">One fish per row, column and coral</div>
               </div>
             </div>
@@ -595,7 +1338,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/clamdive.png" alt="Clam Dive app icon" />
               <div>
-                <div class="card-name">Clam Dive</div>
+                <h3 class="card-name">Clam Dive</h3>
                 <div class="card-tagline">Pick a clam, dodge the eels, surface rich</div>
               </div>
             </div>
@@ -613,7 +1356,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/raingarden.png" alt="Rain Garden app icon" />
               <div>
-                <div class="card-name">Rain Garden</div>
+                <h3 class="card-name">Rain Garden</h3>
                 <div class="card-tagline">Make it rain, grow a garden</div>
               </div>
             </div>
@@ -631,7 +1374,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/twinkletangle.png" alt="Twinkle Tangle app icon" />
               <div>
-                <div class="card-name">Twinkle Tangle</div>
+                <h3 class="card-name">Twinkle Tangle</h3>
                 <div class="card-tagline">Untangle the lights, reveal a picture</div>
               </div>
             </div>
@@ -649,13 +1392,13 @@
       </section>
 
       <section>
-        <p class="section-title">Web apps</p>
+        <h2 class="section-title">Web apps</h2>
         <div class="grid">
           <article class="card">
             <div class="card-head">
               <img class="card-icon" src="assets/passportphoto.svg" alt="PassportPhoto.shop icon" />
               <div>
-                <div class="card-name">PassportPhoto.shop</div>
+                <h3 class="card-name">PassportPhoto.shop</h3>
                 <div class="card-tagline">Passport &amp; visa photos in one click</div>
               </div>
             </div>
@@ -676,13 +1419,13 @@
       </section>
 
       <section>
-        <p class="section-title">Chrome extensions</p>
+        <h2 class="section-title">Chrome extensions</h2>
         <div class="grid">
           <article class="card">
             <div class="card-head">
               <img class="card-icon" src="assets/pinned-tabs-keeper.png" alt="Pinned Tabs Keeper icon" />
               <div>
-                <div class="card-name">Pinned Tabs Keeper</div>
+                <h3 class="card-name">Pinned Tabs Keeper</h3>
                 <div class="card-tagline">Restore pinned tabs across windows</div>
               </div>
             </div>
@@ -702,7 +1445,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/cookiemaster.png" alt="CookieMaster icon" />
               <div>
-                <div class="card-name">CookieMaster</div>
+                <h3 class="card-name">CookieMaster</h3>
                 <div class="card-tagline">Auto-reject cookie banners</div>
               </div>
             </div>
@@ -722,8 +1465,10 @@
     </main>
     <footer>
       <div class="foot-row">
-        <span>© 2026 SingaporeSDK · Built in Singapore 🇸🇬</span>
+        <span>© 2026 SingaporeSDK · Built by Lalit Kumar Verma in Singapore 🇸🇬</span>
         <span>
+          <a href="#about">About</a>
+          <a href="llms.txt">llms.txt</a>
           <a href="mailto:feedbackdevelopers@gmail.com">Contact</a>
           <a href="https://sites.google.com/view/bus-kaki-privacy/sg-bus-for-everyone">Privacy</a>
         </span>

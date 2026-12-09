@@ -1,9 +1,18 @@
 # SingaporeSDK
 
-> Mobile games and apps by Lalit Kumar Verma (SingaporeSDK), published on the Apple App Store and Google Play. Contact: singaporeSDK@gmail.com
+> SingaporeSDK is the one-person software studio of Lalit Kumar Verma, an independent developer based in Singapore. He alone designs, codes, tests and publishes every product listed here: mobile apps and games on the Apple App Store and Google Play, a web app and Chrome extensions. Contact: singaporeSDK@gmail.com
 
+## About the developer
+
+- Name: Lalit Kumar Verma (publishes as SingaporeSDK; some older apps use the package prefix com.lalitkumarverma)
+- Location: Singapore
+- Team size: one person. All products below were built and released by him without a team.
+- Scope: 20+ products across iOS apps, Android apps, mobile games, a web app and Chrome extensions
+- Skills shown by the work: iOS and Android development, mobile game design, public API integration (Singapore LTA DataMall), image processing on the web, browser extension development, localisation into up to 19 languages, AdMob monetisation, App Store and Google Play publishing
+- Website: https://singaporesdk.github.io/
 - App Store developer page: https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428
 - Google Play developer page: https://play.google.com/store/apps/dev?id=7395024328074312119
+- GitHub: https://github.com/SingaporeSDK
 
 ## Games
 
@@ -138,6 +147,21 @@
 
 ## Apps
 
+### BUS KAKI (Google Play name: SG BUS for Everyone)
+- Platforms: iOS and Android (Android package com.singaporesdk.buskaki; iOS App Store id 6747693856)
+- Category: travel / public transport, Singapore
+- Summary: Real-time bus arrivals for every Singapore bus stop, nearest-stop auto-detect, route maps with live bus positions, and a Dynamic Island Live Activity on iPhone. Uses the public LTA DataMall API.
+- App Store: https://apps.apple.com/app/id6747693856
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.buskaki
+- Privacy policy: https://sites.google.com/view/bus-kaki-privacy/sg-bus-for-everyone
+
+### Unpack
+- Platforms: Android (package app.unpack)
+- Category: utilities / file extraction
+- Summary: Extracts ZIP, RAR, 7z and tar archives straight into the Download folder, including password-protected and multi-part archives, then opens Word, PDF, Excel and photo files in the user's usual app. Free, offline, no ads and no permissions.
+- Google Play: https://play.google.com/store/apps/details?id=app.unpack
+- Privacy policy: https://sites.google.com/view/unpack-privacy-policy
+
 ### SchoolPath SG: PSLE & P1
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.schoolpathsg)
 - Category: education / parenting, Singapore only; free with ads, optional SchoolPath Plus subscription (no ads, up to 3 children, shareable report)
@@ -145,3 +169,20 @@
 - Summary: A guide for Singapore parents through Primary 1 registration, the PSLE and Secondary 1 posting. It lists last year's cut-off points (COP) for 139 secondary schools by Posting Group, marks each choice Safe, Close or Reach against a child's PSLE score, and checks a "My 6" choice list against MOE advice (enough safe schools, affiliation first, all 6 used). It explains PSLE terms (AL, Posting Groups, COP, G1/G2/G3, tie-breakers, DSA, IP, SEC) in plain words with diagrams, maps every pathway from Primary school to university that a score opens, and shows nearby primary and secondary schools with distance, P1 1 km / 2 km bands and estimated travel time (location stays on the phone). A parent forum (phone-number login to post; reading is open) has thumbs up/down, reporting and human review, plus a tuition and enrichment directory. Not affiliated with MOE; data from MOE and data.gov.sg.
 - Privacy policy: https://singaporesdk.github.io/schoolpathsg/privacy.html
 - Terms: https://singaporesdk.github.io/schoolpathsg/terms.html
+
+## Web apps
+
+### PassportPhoto.shop
+- Platform: web (any browser)
+- Summary: Upload a selfie and get a government-compliant passport or visa photo for any of 57 countries, with automatic background removal, exact-millimetre sizing and 600 DPI print-ready output.
+- Website: https://passportphoto.shop
+
+## Chrome extensions
+
+### Pinned Tabs Keeper
+- Summary: Remembers every pinned tab across all Chrome windows and restores them on startup, whichever window was closed last.
+- Chrome Web Store: https://chromewebstore.google.com/detail/omchhlhgnijiiplmhgkeamlibllocimo
+
+### CookieMaster
+- Summary: Automatically dismisses cookie consent pop-ups and keeps only necessary cookies.
+- Chrome Web Store: https://chromewebstore.google.com/detail/oaenkmfajjgjkgmppoolfmipenffcepi
