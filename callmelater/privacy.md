@@ -6,7 +6,7 @@ title: "CallMeLater – Privacy Policy"
 
 Last updated: 9 December 2026
 
-CallMeLater ("the app", app ID com.singaporesdk.callmelater) is a chat app with scheduled reminder calls, made by SingaporeSDK. This page explains what data the app uses, why, and your choices.
+CallMeLater ("the app", app ID com.singaporesdk.callmelater) is a chat app with scheduled reminder calls. This page explains what data the app uses, why, and your choices.
 
 ## Account
 

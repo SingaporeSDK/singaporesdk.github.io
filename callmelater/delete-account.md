@@ -4,8 +4,6 @@ title: "CallMeLater – Delete your account"
 
 # CallMeLater – Delete your account and data
 
-CallMeLater: Reminder Calls is made by SingaporeSDK.
-
 ## Delete in the app
 
 1. Open CallMeLater.
