@@ -41,11 +41,15 @@ Firebase App Check (Google Play Integrity on Android, Apple App Attest on iPhone
 
 ## Purchases
 
-CallMeLater Plus is sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product, the purchase or transaction identifier and the expiry date, so Plus works on your account.
+CallMeLater Plus is sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product, the purchase or transaction identifier and the expiry date, so Plus works on your account. One-time support tips are also sold by Apple or Google; if you tip, we store the amount you picked and how many times you tipped.
+
+## Survey
+
+On the Me page you can tell us how you would like the app to be paid for (support us, ads, or no preference). We store your answer, your app language and your phone platform with your account, only to decide how to run the app. Other users cannot see it.
 
 ## Advertising (free plan)
 
-The free plan shows a small banner ad from Google AdMob. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland the app asks for consent first, and you can change it any time under Me → Ad privacy options. The app does not track you across other companies' apps or websites. Plus members see no ads.
+The free plan shows a small banner ad from Google AdMob, starting 30 days after you first open the app. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland the app asks for consent first, and you can change it any time under Me → Ad privacy options. The app does not track you across other companies' apps or websites. Plus members see no ads.
 
 ## Analytics
 
