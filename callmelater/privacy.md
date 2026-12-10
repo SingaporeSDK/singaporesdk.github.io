@@ -41,11 +41,11 @@ Firebase App Check (Google Play Integrity on Android, Apple App Attest on iPhone
 
 ## Purchases
 
-CallMeLater Plus is sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product, the purchase or transaction identifier and the expiry date, so Plus works on your account. One-time support tips are also sold by Apple or Google; if you tip, we store the amount you picked and how many times you tipped.
+CallMeLater Plus is a one-time purchase sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product, the amount you picked, the purchase or transaction identifier and, for older subscriptions, the expiry date, so Plus works on your account.
 
 ## Survey
 
-On the Me page you can tell us how you would like the app to be paid for (support us, ads, or no preference). We store your answer, your app language and your phone platform with your account, only to decide how to run the app. Other users cannot see it.
+On the Me page you can tell us how you would like the app to be paid for (support us once, ads, or no preference). We store your answer, your app language and your phone platform with your account, only to decide how to run the app. Other users cannot see it.
 
 ## Advertising (free plan)
 
