@@ -21,7 +21,7 @@ Calls are delivered as in-app calls and notifications over the internet. They ca
 
 ## CallMeLater Plus
 
-- Plus is a one-time purchase: you choose US$10, US$30 or US$50 (or the local price shown in the store). Every amount unlocks the same Plus features for the life of your account. There is no subscription and nothing renews.
+- Plus is a one-time purchase: you choose US$10, US$30, US$50, US$100 or US$200 (or the local price shown in the store). Every amount unlocks the same Plus features for the life of your account. There is no subscription and nothing renews.
 - Payment is charged to your Apple ID or Google Play account when you confirm the purchase. You can restore it on a new phone from Me → CallMeLater Plus → Restore purchases.
 - "For life" means for as long as we run CallMeLater. If a purchase is refunded, Plus ends.
 - People who bought the earlier monthly or yearly subscription keep Plus until it ends, and can manage or cancel it in their App Store or Google Play account settings.
