@@ -4,7 +4,7 @@ title: "CallMeLater – Privacy Policy"
 
 # CallMeLater – Privacy Policy
 
-Last updated: 9 December 2026
+Last updated: 10 December 2026
 
 CallMeLater ("the app", app ID com.singaporesdk.callmelater) is a chat app with scheduled reminder calls. This page explains what data the app uses, why, and your choices.
 
@@ -25,11 +25,11 @@ If you turn on Calendar calls (CallMeLater Plus), the app reads your phone's cal
 
 ## Microphone and photos
 
-The microphone is used only while you record a voice note, a reminder call or your greeting. A photo you pick as a chat background stays on your phone and is not uploaded.
+The microphone is used only during a voice call, or while you record a voice note, a reminder call or your greeting. A photo you pick as a chat background stays on your phone and is not uploaded.
 
 ## Notifications
 
-We store a push-notification token for your device so we can ring your phone for reminder calls and tell you about new messages.
+We store a push-notification token for your device so we can ring your phone for reminder calls and voice calls and tell you about new messages.
 
 ## Safety and limits
 
@@ -54,6 +54,10 @@ We use Google Firebase Analytics to understand, in aggregate, how the app is use
 ## Find friends (your phone's contacts)
 
 Find friends is optional. If you tap **Find friends** and allow it, the app reads the phone numbers in your phone's contact list and uploads them to our server over an encrypted connection. The server only compares them with the numbers of CallMeLater accounts, to show you which of your contacts already use the app. The uploaded numbers are not saved, not shared and not used for anything else. Names, emails, photos and other contact details never leave your phone. We never message, call or invite your contacts on your behalf: the app shows you the list, and only you decide whom to invite. You can turn the permission off at any time in your phone's Settings; adding people by typing a number still works.
+
+## Voice calls
+
+You can call your contacts by voice. The sound goes directly between the two phones and is always encrypted. When phones can't reach each other directly, the encrypted sound passes through Cloudflare's relay servers, which cannot listen to it. Calls are never recorded. Our server only sets the call up: it keeps who called whom, when, and how long the call lasted, so the call can be shown in your chat. Only people who accepted you as a contact can call you, and blocking someone stops their calls.
 
 ## Location
 
