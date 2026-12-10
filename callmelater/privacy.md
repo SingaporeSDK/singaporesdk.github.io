@@ -53,7 +53,7 @@ We use Google Firebase Analytics to understand, in aggregate, how the app is use
 
 ## Find friends (your phone's contacts)
 
-Find friends is optional. If you tap **Find friends** and allow it, the app reads the phone numbers in your phone's contact list and uploads them to our server over an encrypted connection. The server only compares them with the numbers of CallMeLater accounts, to show you which of your contacts already use the app. The uploaded numbers are not saved, not shared and not used for anything else. Names, emails, photos and other contact details never leave your phone. You can turn the permission off at any time in your phone's Settings; adding people by typing a number still works.
+Find friends is optional. If you tap **Find friends** and allow it, the app reads the phone numbers in your phone's contact list and uploads them to our server over an encrypted connection. The server only compares them with the numbers of CallMeLater accounts, to show you which of your contacts already use the app. The uploaded numbers are not saved, not shared and not used for anything else. Names, emails, photos and other contact details never leave your phone. We never message, call or invite your contacts on your behalf: the app shows you the list, and only you decide whom to invite. You can turn the permission off at any time in your phone's Settings; adding people by typing a number still works.
 
 ## Location
 
