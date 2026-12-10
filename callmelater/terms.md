@@ -32,7 +32,7 @@ You own what you send. You give us permission to store and deliver it to the peo
 
 ## Liability
 
-The app is provided "as is", without warranties. To the extent the law allows, SingaporeSDK is not liable for missed reminders or indirect losses.
+The app is provided "as is", without warranties. To the extent the law allows, we are not liable for missed reminders or indirect losses.
 
 ## Changes
 
