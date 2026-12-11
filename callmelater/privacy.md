@@ -49,7 +49,7 @@ On the Me page you can tell us how you would like the app to be paid for (suppor
 
 ## Advertising (free plan)
 
-The free plan shows a small banner ad from Google AdMob only if you choose ads (the app asks you once a week, starting on day 2, until you choose ads or support us). The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland the app asks for consent first, and you can change it any time under Me → Ad privacy options. The app does not track you across other companies' apps or websites. Plus members see no ads.
+The free plan shows a small banner ad from Google AdMob only if you choose ads or "I don't mind" (the app asks you once a week, starting on day 2, until you choose one of these or support us). The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland the app asks for consent first, and you can change it any time under Me → Ad privacy options. The app does not track you across other companies' apps or websites. Plus members see no ads.
 
 ## Analytics
 
