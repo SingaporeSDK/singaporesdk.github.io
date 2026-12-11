@@ -10,4 +10,4 @@ Chat with friends. Send reminder calls. The app calls you (or someone you love) 
 - [User guide – iPhone](guide-iphone)
 - [Privacy Policy](privacy) · [Terms](terms) · [Delete your account](delete-account)
 
-Questions: dr.lalit@gmail.com
+Questions: singaporeSDK@gmail.com

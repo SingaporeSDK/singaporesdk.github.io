@@ -105,4 +105,4 @@ Free plan: 1 event at a time. Plus: a call before every event.
 
 ## Help
 
-Still stuck? Email **dr.lalit@gmail.com** with your phone model and what happened.
+Still stuck? Email **singaporeSDK@gmail.com** with your phone model and what happened.
