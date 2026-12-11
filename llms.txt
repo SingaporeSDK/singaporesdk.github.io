@@ -169,6 +169,7 @@
 - Summary: A chat app with scheduled reminder calls. People sign in with their phone number, add contacts who must accept them, and chat with text, voice notes and stickers (cute profile icons, custom chat backgrounds). Any chat or contact can be sent a reminder call: type a message that a chosen voice reads aloud, or record one in your own voice, pick the time and repeat (once, daily, weekdays, weekly, monthly). At that time the person's phone rings with a full-screen call they can answer, replay or decline. Calls to yourself work as personal reminders. Calendar calls read the phone's calendar and ring before chosen events or any event containing "#call". Built-in abuse limits (consent, daily call caps per sender and receiver, quiet hours, link blocking in calls, reporting and blocking) keep it spam-free.
 - Privacy policy: https://singaporesdk.github.io/callmelater/privacy.html
 - Terms: https://singaporesdk.github.io/callmelater/terms.html
+- User guide: https://singaporesdk.github.io/callmelater/guide-android.html (Android), https://singaporesdk.github.io/callmelater/guide-iphone.html (iPhone)
 
 ### SchoolPath SG: PSLE & P1
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.schoolpathsg)
