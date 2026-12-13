@@ -159,6 +159,13 @@
 - Summary: A grid of coloured coral patches. The player places exactly one fish in every row, every column and every coral patch, and no two fish may touch, not even diagonally. Tap once to mark a cell with a cross, twice to place a fish, swipe to mark many cells; conflicts glow red. Every patch has its own species (clownfish, crab, octopus, turtle...). 60 levels from 4x4 to 9x9, each checked to have exactly one solution, "training fins" auto-marking on the first 10 levels, a daily 7x7 reef with streaks, hints that first remove a wrong fish, undo and stars.
 - Privacy policy: https://singaporesdk.github.io/reefcensus/privacy.html
 
+### Colors of Singapore
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.colorsofsingapore)
+- Genre: colour-by-number / pixel-art painting game, free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: 50 hand-made pixel pictures of Singapore landmarks, food, transport and nature (Merlion, Singapore Flyer, Marina Bay Sands, MRT train, yellow taxi, HDB block, dragon playground, chilli crab, roti prata, ice kachang, Changi, Jewel and more). Pick a colour and tap or swipe its numbered cells; pinch to zoom. Tools: bucket fills a patch, bomb paints a square, hint finds a missing cell. Finishing a picture unlocks the next. Every picture can be saved as a printable A4 PDF: the numbered grid, a small colour reference picture and a colour key, so it can be coloured at home with real pencils or crayons. Interactive how-to-play at the start.
+- Privacy policy: https://singaporesdk.github.io/colorsofsingapore/privacy.html
+
 ## Apps
 
 ### BUS KAKI (Google Play name: SG BUS for Everyone)
