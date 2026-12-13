@@ -145,6 +145,13 @@
 - Summary: A bakery game themed on kueh lapis (layer cake). A cake layer slides back and forth above the stack; tap to drop it and the overhang is sliced off, so the cake gets narrower, while three perfect drops in a row widen it again. Each level is a customer order with a target number of layers (40 orders, 1 to 3 stars). Twists: wobbly plate (pendulum motion), two-speed layers, mixed orders, and "bad batter" layers the player must not tap: too soft (wobbly jelly) makes the whole cake sway for the next drops, too hard (burnt) bounces off and crushes the top layer. Every finished cake is saved as a polaroid "trophy photo" on a shelf. Endless mode, a daily order with streaks, cosmetic flavours (pandan, ube, chocolate, rainbow), interactive How to play.
 - Privacy policy: https://singaporesdk.github.io/lapisstack/privacy.html
 
+### Cube Coach: Step Solver
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.cubecoach)
+- Genre: utility / puzzle-cube solver, free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: Solves a scrambled 3x3 or 2x2 puzzle cube. The user paints each side on a large tappable grid; for every side the app says how to hold the cube (which centre colour faces you and which is on top) and shows coloured bars with the neighbouring stickers, plus a live 3D preview. A check finds mistakes and names them precisely (wrong colour count, impossible corner or edge, twisted corner, flipped edge, swapped pieces) and highlights where. The solution (about 20 turns for 3x3 via a two-phase solver, the optimal 11 or fewer for 2x2) plays on an animated 3D cube with an arrow on the turning side, the camera turning to show hidden sides, and every move in plain words ("Right side up"); next, back, replay, auto-play, three speeds. Also a speed timer (scrambles, best, average of 5 and 12) and a moves guide for cube notation. Interactive how-to on first start.
+- Privacy policy: https://singaporesdk.github.io/cubecoach/privacy.html
+
 ### Color City
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.colorcity)
 - Genre: paint-by-number / colour-by-number relaxing game, free with ads, works offline, no account
