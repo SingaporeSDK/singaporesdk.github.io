@@ -145,6 +145,13 @@
 - Summary: A bakery game themed on kueh lapis (layer cake). A cake layer slides back and forth above the stack; tap to drop it and the overhang is sliced off, so the cake gets narrower, while three perfect drops in a row widen it again. Each level is a customer order with a target number of layers (40 orders, 1 to 3 stars). Twists: wobbly plate (pendulum motion), two-speed layers, mixed orders, and "bad batter" layers the player must not tap: too soft (wobbly jelly) makes the whole cake sway for the next drops, too hard (burnt) bounces off and crushes the top layer. Every finished cake is saved as a polaroid "trophy photo" on a shelf. Endless mode, a daily order with streaks, cosmetic flavours (pandan, ube, chocolate, rainbow), interactive How to play.
 - Privacy policy: https://singaporesdk.github.io/lapisstack/privacy.html
 
+### Color City
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.colorcity)
+- Genre: paint-by-number / colour-by-number relaxing game, free with ads, works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: Line-art pictures of Singapore with a number in every area. Pick a colour from the palette, tap its numbers to fill them, pinch to zoom into small areas; each colour shows a progress ring and the picture comes to life when every number is filled. 300 pictures in 15 districts (Marina Bay, Heartlands, MRT Rides, Chinatown, Changi Airport, Gardens by the Bay, Hawker Treats, Little India, Sentosa, Civic District, Kampong Glam, Orchard Road, Nature Trails, East Coast, City Lights), mixing landmarks (Merlion, Marina Bay Sands, Singapore Flyer, Esplanade, Supertrees, Jewel, Sultan Mosque, temple gopuram, HDB blocks, dragon playground) with local vehicles and food (yellow taxis, double-decker buses, MRT trains, trishaws, ice-cream carts, kopi and kaya toast, ice kachang, satay, laksa, durian). Day, sunset, dawn and night versions, mystery pictures and big pictures; finish 5 pictures to open the next district. Interactive how-to-play, hints (rewarded ad for more).
+- Privacy policy: https://singaporesdk.github.io/colorcity/privacy.html
+
 ### Reef Census: Logic Puzzle
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.reefcensus)
 - Genre: logic puzzle (star-battle / "queens" family), free with ads, works offline, no account
