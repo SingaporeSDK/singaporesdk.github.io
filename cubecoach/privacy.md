@@ -4,7 +4,7 @@ title: "Cube Coach – Privacy Policy"
 
 # Cube Coach – Privacy Policy
 
-Last updated: 13 December 2026
+Last updated: 14 December 2026
 
 Cube Coach is a free puzzle-cube solver app by SingaporeSDK (app ID com.singaporesdk.cubecoach). This page explains what data the app uses.
 
@@ -22,9 +22,13 @@ In the EEA, the UK and Switzerland, the app asks for your consent before showing
 
 We use Google Firebase Analytics to understand, in aggregate, how the app is used (for example how many people finish a solve or leave while painting) so we can improve it. It uses an app-instance identifier and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
 
-## Location, camera and contacts
+## Camera
 
-The app does not access your precise location, camera, microphone, photos or contacts.
+If you choose "Scan with camera", the app uses your camera to read the colours of your cube. The picture is processed on your phone, only while you scan. No photo or video is saved, uploaded or shared. You can deny or turn off camera access in your phone's settings and paint the colours by tapping instead.
+
+## Location and contacts
+
+The app does not access your precise location, microphone, photo library or contacts.
 
 ## Children
 
