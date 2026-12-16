@@ -21,7 +21,7 @@ You sign in with your phone number. Google Firebase Authentication sends a one-t
 
 ## Calendar
 
-If you turn on Calendar calls (CallMeLater Plus), the app reads your phone's calendar events for the next 7 days on your phone. Only for the events you choose (or that contain "#call") does it send a short reminder text (event title, place and notes, cut to 200 characters) to our server, so the reminder call can ring you. Your other events never leave your phone.
+If you turn on Calendar calls, the app reads your phone's calendar events for the next 7 days on your phone. Only for the events you choose (or that contain "#call") does it send a short reminder text (event title, place and notes, cut to 200 characters) to our server, so the reminder call can ring you. Your other events never leave your phone.
 
 ## Microphone and photos
 
@@ -33,7 +33,7 @@ We store a push-notification token for your device so we can ring your phone for
 
 ## Safety and limits
 
-To prevent spam and abuse we keep counters of how many messages and calls you send and receive each day, reports you make or receive, and blocks. Reports are reviewed, and accounts reported by several people may have calls paused.
+To prevent spam and abuse we keep counters of how many messages and calls you send and receive each day and each month, reports you make or receive, and blocks. Reports are reviewed, and accounts reported by several people may have calls paused. In case of misuse we may also set a lower call limit for one account.
 
 ## App integrity
 
@@ -41,7 +41,7 @@ Firebase App Check (Google Play Integrity on Android, Apple App Attest on iPhone
 
 ## Purchases
 
-CallMeLater Plus is a one-time purchase sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product you bought, the purchase or transaction identifier and, for older subscriptions, the expiry date, so your plan works on your account. To apply the monthly limit on calls to friends, we also count those calls per month for your account and your phone number (stored as a one-way hash).
+CallMeLater Plus is a one-time purchase sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product you bought (Plus or a tip), the purchase or transaction identifier and, for older subscriptions, the expiry date, so your plan works on your account. To apply the monthly limit on calls to friends, we also count those calls per month for your account and your phone number (stored as a one-way hash).
 
 ## Advertising
 
@@ -75,7 +75,7 @@ We do not sell your data. Data is processed by Google (Firebase; AdMob only in v
 
 ## Keeping and deleting data
 
-Your data is kept while your account exists. You can delete your account at any time in the app (Me → Delete account). This deletes your profile, phone-number link, scheduled calls, call history, voice recordings and greeting. Messages you already sent in a chat stay visible to the other people in that chat. You can also email us to ask for a copy or deletion of your data.
+Your data is kept while your account exists. You can delete your account at any time in the app (Me → Delete account). This deletes your profile, phone-number link, scheduled calls, call history, voice recordings and greeting. Messages you already sent in a chat stay visible to the other people in that chat. A one-way hash of your phone number and this month's count of calls to friends are kept after deletion, so the monthly limit cannot be reset by making a new account. You can also email us to ask for a copy or deletion of your data.
 
 ## Children
 
