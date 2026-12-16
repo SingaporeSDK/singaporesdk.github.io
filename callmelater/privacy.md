@@ -4,7 +4,7 @@ title: "CallMeLater – Privacy Policy"
 
 # CallMeLater – Privacy Policy
 
-Last updated: 10 December 2026
+Last updated: 16 December 2026
 
 CallMeLater ("the app", app ID com.singaporesdk.callmelater) is a chat app with scheduled reminder calls. This page explains what data the app uses, why, and your choices.
 
@@ -41,15 +41,13 @@ Firebase App Check (Google Play Integrity on Android, Apple App Attest on iPhone
 
 ## Purchases
 
-CallMeLater Plus is a one-time purchase sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product, the amount you picked, the purchase or transaction identifier and, for older subscriptions, the expiry date, so Plus works on your account.
+CallMeLater Plus is a one-time purchase sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product you bought, the purchase or transaction identifier and, for older subscriptions, the expiry date, so your plan works on your account. To apply the monthly limit on calls to friends, we also count those calls per month for your account and your phone number (stored as a one-way hash).
 
-## Survey
+## Advertising
 
-On the Me page you can tell us how you would like the app to be paid for (support us once, ads, or no preference). We store your answer, your app language and your phone platform with your account, only to decide how to run the app. Other users cannot see it.
+From version 1.0.2, CallMeLater shows no ads and contains no advertising SDK.
 
-## Advertising (free plan)
-
-The free plan shows a small banner ad from Google AdMob only if you choose ads or "I don't mind" (the app asks you once a week, starting on day 2, until you choose one of these or support us). The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland the app asks for consent first, and you can change it any time under Me → Ad privacy options. The app does not track you across other companies' apps or websites. Plus members see no ads.
+Older versions (1.0.1 and earlier) could show a small banner ad from Google AdMob, only if you chose ads or "I don't mind" in a question on the Me page (we stored that answer, your app language and phone platform with your account; other users cannot see it). In those versions the Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland those versions ask for consent first (Me → Ad privacy options). Update the app to stop all ads. The app never tracks you across other companies' apps or websites.
 
 ## Analytics
 
@@ -73,7 +71,7 @@ The app does not access your precise location.
 
 ## Sharing
 
-We do not sell your data. Data is processed by Google (Firebase, AdMob) and by Apple or Google for purchases, only to run the app. We may disclose data if required by law.
+We do not sell your data. Data is processed by Google (Firebase; AdMob only in versions before 1.0.2) and by Apple or Google for purchases, only to run the app. We may disclose data if required by law.
 
 ## Keeping and deleting data
 
