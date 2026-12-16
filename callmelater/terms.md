@@ -4,7 +4,7 @@ title: "CallMeLater – Terms of Use"
 
 # CallMeLater – Terms of Use
 
-Last updated: 9 December 2026
+Last updated: 16 December 2026
 
 By using CallMeLater (app ID com.singaporesdk.callmelater) you agree to these terms.
 
@@ -21,7 +21,10 @@ Calls are delivered as in-app calls and notifications over the internet. They ca
 
 ## CallMeLater Plus
 
-- Plus is a one-time purchase: you choose US$10, US$30, US$50, US$100 or US$200 (or the local price shown in the store). Every amount unlocks the same Plus features for the life of your account. There is no subscription and nothing renews.
+- The free plan includes 30 reminder calls to friends a month (each person and each repeat counts as one call). Reminder calls to yourself, chats and calls you receive are free.
+- Plus is a one-time purchase that raises your monthly calls to friends for the life of your account: US$10 for 300 a month, US$30 for 1,000, US$50 for 5,000, US$100 for 10,000 (or the local price shown in the store; not every option is sold in every store). There is no subscription and nothing renews. An earlier US$200 purchase keeps 10,000 a month.
+- Tips are a one-time thank-you and do not unlock Plus or extra calls.
+- On every plan, one person can ring the same person at most 10 times a day. To stop misuse we may lower limits for everyone or for one account; the current numbers are always shown in the app.
 - Payment is charged to your Apple ID or Google Play account when you confirm the purchase. You can restore it on a new phone from Me → CallMeLater Plus → Restore purchases.
 - "For life" means for as long as we run CallMeLater. If a purchase is refunded, Plus ends.
 - People who bought the earlier monthly or yearly subscription keep Plus until it ends, and can manage or cancel it in their App Store or Google Play account settings.
