@@ -4,7 +4,7 @@ title: "CallMeLater – Privacy Policy"
 
 # CallMeLater – Privacy Policy
 
-Last updated: 16 December 2026
+Last updated: 17 December 2026
 
 CallMeLater ("the app", app ID com.singaporesdk.callmelater) is a chat app with scheduled reminder calls. This page explains what data the app uses, why, and your choices.
 
@@ -17,6 +17,10 @@ You sign in with your phone number. Google Firebase Authentication sends a one-t
 - **Messages, stickers and voice notes** you send in chats are stored on our servers (Google Firebase, Singapore region) so the people in the chat can receive them.
 - **Reminder calls** you schedule are stored with their text or your recorded voice message, the time, the repeat setting and who should get them, so our server can ring them at the right time. A record of each call (rung, answered, missed) is kept in the call history of the sender and the receiver.
 - **Voice profile:** your chosen voice settings and an optional short greeting you record in your own voice.
+- **Place:** if you add a place to a typed reminder call, it is stored with the call and read out in it.
+- **Groups:** a group's name, info text, emoji icon, members and admins are stored so the members can see them. People you invite to a group by phone number are kept as a pending invite until they join or the invite expires.
+- **Group events:** an event an admin creates (title, time, optional place and note) is stored in the group so every member can see it. If you choose **Add to my calendar**, the app writes the group's upcoming events into your phone's calendar on your phone; we never read your calendar for this. When you leave a group or an event is cancelled, only upcoming events are removed from your calendar.
+- **Ideas (Suggest a feature):** ideas you send, with an optional voice note, are stored with your account and read only by the developer, who may react to them. Other users never see them.
 - Voice recordings are limited to 60 seconds (voice notes), 30 seconds (calls) and 8 seconds (greeting).
 
 ## Calendar
@@ -29,7 +33,12 @@ The microphone is used only during a voice call, or while you record a voice not
 
 ## Notifications
 
-We store a push-notification token for your device so we can ring your phone for reminder calls and voice calls and tell you about new messages.
+We store a push-notification token for your device so we can ring your phone for reminder calls and voice calls and tell you about new messages, contact requests and group invites.
+
+- **Service notices** (for example planned maintenance) may be shown to everyone as a notification or an in-app message.
+- **News & offers** are sent only if you turn on Me → News & offers (off by default). You can turn it off at any time.
+- We store which notices you have seen or dismissed, so they are not shown again.
+- **Stay connected:** if you label contacts (for example "Mum") and turn on the daily nudge, we store the labels, the time you chose, your time zone and app language, so the reminder reaches you at the right time. The nudge looks only at chats and calls inside CallMeLater.
 
 ## Safety and limits
 
@@ -41,7 +50,7 @@ Firebase App Check (Google Play Integrity on Android, Apple App Attest on iPhone
 
 ## Purchases
 
-CallMeLater Plus is a one-time purchase sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product you bought (Plus or a tip), the purchase or transaction identifier and, for older subscriptions, the expiry date, so your purchases work on your account. To apply the monthly limit on calls to friends, we also count those calls per month for your account and your phone number (stored as a one-way hash).
+CallMeLater Plus is a one-time purchase sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product you bought (Plus or a tip), its price, the purchase or transaction identifier and, for older subscriptions, the expiry date, so your purchases work on your account. To apply the monthly limit on calls to friends, we also count those calls per month for your account and your phone number (stored as a one-way hash).
 
 ## Advertising
 
@@ -75,7 +84,7 @@ We do not sell your data. Data is processed by Google (Firebase; AdMob only in v
 
 ## Keeping and deleting data
 
-Your data is kept while your account exists. You can delete your account at any time in the app (Me → Delete account). This deletes your profile, phone-number link, scheduled calls, call history, voice recordings and greeting. Messages you already sent in a chat stay visible to the other people in that chat. A one-way hash of your phone number and this month's count of calls to friends are kept after deletion, so the monthly limit cannot be reset by making a new account. You can also email us to ask for a copy or deletion of your data.
+Your data is kept while your account exists. You can delete your account at any time in the app (Me → Delete account). This deletes your profile, phone-number link, contact labels, scheduled calls, call history, voice recordings and greeting, your ideas and their voice notes, and removes you from your groups (a group you created stays for its other members, and events you created stay in it). Messages you already sent in a chat stay visible to the other people in that chat. A one-way hash of your phone number and this month's count of calls to friends are kept after deletion, so the monthly limit cannot be reset by making a new account. Purchase records (product, price, date, store transaction ID) are kept for accounting. You can also email us to ask for a copy or deletion of your data.
 
 ## Children
 
