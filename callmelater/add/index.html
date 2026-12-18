@@ -25,6 +25,7 @@
   <img src="/assets/callmelater.png" alt="CallMeLater">
   <h1>Add me on CallMeLater</h1>
   <p>Get the app, then scan my QR code again to add me.</p>
+  <a class="btn" id="open" href="#" style="display:none">Open CallMeLater</a>
   <a class="btn" id="ios" href="https://apps.apple.com/app/id6845065695">Download on the App Store</a>
   <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.singaporesdk.callmelater">Get it on Google Play</a>
 </main>
@@ -34,7 +35,7 @@
 (function () {
   var code = (new URLSearchParams(location.search).get('c') || '').replace(/[^A-Za-z0-9]/g, '').slice(0, 24);
   var ua = navigator.userAgent || '';
-  var play = 'https://play.google.com/store/apps/details?id=com.singaporesdk.callmelater' + (code ? '&referrer=' + encodeURIComponent('qr=' + code) : '');
+  var play = 'https://play.google.com/store/apps/details?id=com.singaporesdk.callmelater';
   var appStore = 'https://apps.apple.com/app/id6845065695';
   document.getElementById('android').href = play;
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
@@ -42,8 +43,12 @@
   if (ios) { document.getElementById('android').style.display = 'none'; location.replace(appStore); }
   else if (android) {
     document.getElementById('ios').style.display = 'none';
-    location.replace('intent://singaporesdk.github.io/callmelater/add/' + (code ? '?c=' + code : '') +
-      '#Intent;scheme=https;package=com.singaporesdk.callmelater;S.browser_fallback_url=' + encodeURIComponent(play) + ';end');
+    // the app if it's installed, Play if not (a button too: some browsers only follow it after a tap)
+    var intent = 'intent://singaporesdk.github.io/callmelater/add/' + (code ? '?c=' + code : '') +
+      '#Intent;scheme=https;package=com.singaporesdk.callmelater;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+    var open = document.getElementById('open'); open.href = intent; open.style.display = 'block';
+    document.getElementById('android').className = 'btn alt';
+    location.replace(intent);
   }
 })();
 </script>

@@ -33,7 +33,7 @@ The microphone is used only during a voice call, or while you record a voice not
 
 ## My QR code
 
-Your QR code is a link with a random code that our server links to your account. Anyone who scans it can add you to their contacts (and you to theirs), so share it only with people you want to talk to. You can make a new code at any time (Me → My QR → Reset QR code); the old one stops working. The code is deleted when you delete your account.
+Your QR code is a link with a random code that our server links to your account. Anyone who scans it is added to your contacts and you to theirs, so they can see your phone number and call or message you; share it only with people you want to talk to. One code can add at most 30 people a day. You can make a new code at any time (Me → My QR → Reset QR code); the old one stops working. The code is deleted when you delete your account.
 
 ## Notifications
 
