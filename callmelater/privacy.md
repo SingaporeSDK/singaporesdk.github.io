@@ -31,6 +31,10 @@ If you turn on Calendar calls, the app reads your phone's calendar events for th
 
 The microphone is used only during a voice call, or while you record a voice note, a reminder call or your greeting. The camera is used only while you scan a friend's QR code to add them; the picture is read on your phone and nothing is recorded, saved or uploaded. A photo you pick as a chat background stays on your phone and is not uploaded.
 
+## Ask if it's done
+
+A reminder call can ask if it's done. Your answer (Done or Not yet), or that you didn't answer, is saved with that call, shown to the person who set it, and used to ring you again if it's not done. It is deleted with the call history.
+
 ## Names and notes for your contacts
 
 A name or note you add to a contact (Edit contact) is kept with your account so it is there on a new phone. Only you can see it; the other person is never told.
