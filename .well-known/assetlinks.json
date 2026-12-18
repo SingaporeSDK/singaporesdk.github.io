@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.singaporesdk.callmelater",
+      "sha256_cert_fingerprints": ["81:AB:D1:F4:F1:F3:23:A9:17:01:24:46:F9:83:0A:92:34:8D:A3:52:6A:6C:60:4B:47:27:84:4C:58:9C:29:50"]
+    }
+  }
+]

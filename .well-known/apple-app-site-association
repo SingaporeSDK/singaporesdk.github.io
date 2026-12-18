@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "D3FJVR82M8.com.singaporesdk.callmelater",
+        "appIDs": ["D3FJVR82M8.com.singaporesdk.callmelater"],
+        "paths": ["/callmelater/add", "/callmelater/add/*"],
+        "components": [{ "/": "/callmelater/add*" }]
+      }
+    ]
+  }
+}

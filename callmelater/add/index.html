@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Add me on CallMeLater</title>
+<meta property="og:title" content="Add me on CallMeLater">
+<meta property="og:description" content="Chat and reminder calls. Get the app to add me.">
+<meta property="og:image" content="https://singaporesdk.github.io/assets/callmelater.png">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f4f3fb; color: #1d1b2c; }
+  @media (prefers-color-scheme: dark) { body { background: #111019; color: #f1f0f7; } .card { background: #1c1a29 !important; } }
+  .card { background: #fff; border-radius: 24px; padding: 28px 24px; max-width: 360px; width: calc(100% - 32px); text-align: center; box-shadow: 0 8px 30px rgba(40, 20, 120, .12); }
+  img { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { font-size: 22px; margin: 14px 0 6px; }
+  p { margin: 0 0 18px; color: #6b6880; }
+  a.btn { display: block; margin: 10px 0; padding: 14px; border-radius: 14px; background: #5b3df5; color: #fff; font-weight: 700; text-decoration: none; }
+  a.btn.alt { background: transparent; color: #5b3df5; border: 2px solid #5b3df5; }
+</style>
+</head>
+<body>
+<main class="card">
+  <img src="/assets/callmelater.png" alt="CallMeLater">
+  <h1>Add me on CallMeLater</h1>
+  <p>Get the app, then scan my QR code again to add me.</p>
+  <a class="btn" id="open" href="#" style="display:none">Open CallMeLater</a>
+  <a class="btn" id="ios" href="https://apps.apple.com/app/id6845065695">Download on the App Store</a>
+  <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.singaporesdk.callmelater">Get it on Google Play</a>
+</main>
+<script>
+// Phone with the app: the link already opened the app (universal link / app link) and this page isn't shown.
+// Otherwise: straight to the right store. Android: try the app first (an "intent:" link), the store if it isn't installed.
+(function () {
+  var code = (new URLSearchParams(location.search).get('c') || '').replace(/[^A-Za-z0-9]/g, '').slice(0, 24);
+  var ua = navigator.userAgent || '';
+  var play = 'https://play.google.com/store/apps/details?id=com.singaporesdk.callmelater';
+  var appStore = 'https://apps.apple.com/app/id6845065695';
+  document.getElementById('android').href = play;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(ua);
+  if (ios) { document.getElementById('android').style.display = 'none'; location.replace(appStore); }
+  else if (android) {
+    document.getElementById('ios').style.display = 'none';
+    // the app if it's installed, Play if not (a button too: some browsers only follow it after a tap)
+    var intent = 'intent://singaporesdk.github.io/callmelater/add/' + (code ? '?c=' + code : '') +
+      '#Intent;scheme=https;package=com.singaporesdk.callmelater;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+    var open = document.getElementById('open'); open.href = intent; open.style.display = 'block';
+    document.getElementById('android').className = 'btn alt';
+    location.replace(intent);
+  }
+})();
+</script>
+</body>
+</html>

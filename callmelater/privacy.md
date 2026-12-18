@@ -4,7 +4,7 @@ title: "CallMeLater – Privacy Policy"
 
 # CallMeLater – Privacy Policy
 
-Last updated: 17 December 2026
+Last updated: 18 December 2026
 
 CallMeLater ("the app", app ID com.singaporesdk.callmelater) is a chat app with scheduled reminder calls. This page explains what data the app uses, why, and your choices.
 
@@ -27,9 +27,17 @@ You sign in with your phone number. Google Firebase Authentication sends a one-t
 
 If you turn on Calendar calls, the app reads your phone's calendar events for the next 7 days on your phone. Only for the events you choose (or that contain "#call") does it send a short reminder text (event title, place and notes, cut to 200 characters) to our server, so the reminder call can ring you. Your other events never leave your phone.
 
-## Microphone and photos
+## Microphone, camera and photos
 
-The microphone is used only during a voice call, or while you record a voice note, a reminder call or your greeting. A photo you pick as a chat background stays on your phone and is not uploaded.
+The microphone is used only during a voice call, or while you record a voice note, a reminder call or your greeting. The camera is used only while you scan a friend's QR code to add them; the picture is read on your phone and nothing is recorded, saved or uploaded. A photo you pick as a chat background stays on your phone and is not uploaded.
+
+## Names and notes for your contacts
+
+A name or note you add to a contact (Edit contact) is kept with your account so it is there on a new phone. Only you can see it; the other person is never told.
+
+## My QR code
+
+Your QR code is a link with a random code that our server links to your account. Anyone who scans it is added to your contacts and you to theirs, so they can see your phone number and call or message you; share it only with people you want to talk to. One code can add at most 30 people a day. You can make a new code at any time (Me → My QR → Reset QR code); the old one stops working. The code is deleted when you delete your account.
 
 ## Notifications
 
