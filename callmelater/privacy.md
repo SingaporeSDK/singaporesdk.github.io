@@ -35,6 +35,10 @@ The microphone is used only during a voice call, or while you record a voice not
 
 A reminder call can ask if it's done. Your answer (Done or Not yet), or that you didn't answer, is saved with that call, shown to the person who set it, and used to ring you again if it's not done. It is deleted with the call history.
 
+## Feature tips
+
+In your first 30 days, we may send up to 5 short notifications about free features you haven't used yet, such as reminder calls or My QR. We decide this from what you have already set up in the app, never from your messages. Turn them off any time in Me → Tips (on Android, also in the system notification settings under "Tips").
+
 ## Names and notes for your contacts
 
 A name or note you add to a contact (Edit contact) is kept with your account so it is there on a new phone. Only you can see it; the other person is never told.
