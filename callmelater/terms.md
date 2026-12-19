@@ -22,7 +22,9 @@ Calls are delivered as in-app calls and notifications over the internet. They ca
 ## CallMeLater Plus
 
 - The free plan includes 20 reminder calls to friends a month (each person and each repeat counts as one call). Reminder calls to yourself, chats and calls you receive are free.
-- Plus is a one-time purchase that raises your monthly calls to friends for the life of your account: US$10 for 300 a month, US$30 for 1,000, US$50 for 5,000, US$100 for 10,000 (or the local price shown in the store; not every option is sold in every store). There is no subscription and nothing renews. An earlier US$200 purchase keeps 10,000 a month.
+- Plus is a one-time purchase that raises your monthly calls to friends for the life of your account: US$2.99 for 60 a month, US$4.99 for 100, US$10 for 300, US$30 for 1,000, US$50 for 5,000, US$100 for 10,000 (or the local price shown in the store; not every option is sold in every store). There is no subscription and nothing renews. An earlier US$200 purchase keeps 10,000 a month.
+- New phone numbers get 60 reminder calls to friends a month for their first 30 days, then the free plan's 20. A new account on the same number does not start this again.
+- Plus as a gift: you can buy any Plus option for one of your contacts. They get that plan for life on their account; it is not transferable and cannot be exchanged for money. If the payment is refunded, the gift ends.
 - Tips are a one-time thank-you and do not unlock Plus or extra calls.
 - On every plan, one person can ring the same person at most 10 times a day. To stop misuse we may lower limits for everyone or for one account; the current numbers are always shown in the app.
 - Payment is charged to your Apple ID or Google Play account when you confirm the purchase. You can restore it on a new phone from Me → CallMeLater Plus → Restore purchases.
