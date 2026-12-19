@@ -35,6 +35,12 @@ The microphone is used only during a voice call, or while you record a voice not
 
 A reminder call can ask if it's done. Your answer (Done or Not yet), or that you didn't answer, is saved with that call, shown to the person who set it, and used to ring you again if it's not done. It is deleted with the call history.
 
+## Group tasks and location
+
+A group admin can give members a task, with a time and an optional place. The task, each person's answer (Done, Not yet, Can't do it and an optional reason) and when they answered are shown to the people in that group. To find the place on a map, its name is looked up once with OpenStreetMap search.
+
+Location is used only when you tap "I'm here" on a task, and only once at that moment; the app never tracks you in the background. If the place is on the map, only your distance from it is saved and shown to the group. If it isn't, the spot where you tapped, rounded to about 100 metres, is shown to the group. Tasks are deleted automatically 60 days after their time.
+
 ## Feature tips
 
 In your first 30 days, we may send up to 5 short notifications about free features you haven't used yet, such as reminder calls or My QR. We decide this from what you have already set up in the app, never from your messages. Turn them off any time in Me → Tips (on Android, also in the system notification settings under "Tips").
