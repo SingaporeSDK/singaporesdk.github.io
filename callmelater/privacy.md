@@ -37,7 +37,7 @@ A reminder call can ask if it's done. Your answer (Done or Not yet), or that you
 
 ## Group tasks and location
 
-A group admin can give members a task, with a time and an optional place. The task, each person's answer (Done, Not yet, Can't do it and an optional reason) and when they answered are shown to the people in that group. To find the place on a map, its name is looked up once with OpenStreetMap search.
+A group admin can give members a task, with a time and an optional place. The task, each person's answer (Done, Not yet, Can't do it and an optional reason) and when they answered are shown to the people in that group. To find the place on a map, the admin can pick it from suggestions while typing: on iPhone and iPad these come from Apple Maps on the phone; on Android, the typed text goes through our server to Photon (an OpenStreetMap search by komoot), without your name or number. A place typed without picking a suggestion is looked up once with OpenStreetMap search.
 
 Location is used only when you tap "I'm here" on a task, and only once at that moment; the app never tracks you in the background. If you are near the place on the map, only your distance from it is saved and shown to the group. If the place isn't on the map, or you choose "Share where I am" when the app says you are far from it, the spot where you tapped, rounded to about 100 metres, and your distance are shown to the group. Tasks are deleted automatically 60 days after their time.
 
