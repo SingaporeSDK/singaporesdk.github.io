@@ -98,15 +98,15 @@ You can call your contacts by voice. The sound goes directly between the two pho
 
 ## Location
 
-The app does not access your precise location.
+The app reads your location only when you tap "I'm here" on a group task, once, while you use the app; it never tracks you in the background. Your phone sends that one location to our server to check your distance from the task's place. What is kept and shown to the group is described under Group tasks and location above.
 
 ## Sharing
 
-We do not sell your data. Data is processed by Google (Firebase; AdMob only in versions before 1.0.2) and by Apple or Google for purchases, only to run the app. We may disclose data if required by law.
+We do not sell your data. Data is processed by Google (Firebase; AdMob only in versions before 1.0.2) and by Apple or Google for purchases, only to run the app. For group tasks, the place names you type are looked up with Apple Maps (on iPhone, on your phone) or sent from our server, without your name or number, to OpenStreetMap search (Nominatim, run by the OpenStreetMap Foundation) and Photon (run by komoot). We may disclose data if required by law.
 
 ## Keeping and deleting data
 
-Your data is kept while your account exists. You can delete your account at any time in the app (Me → Delete account). This deletes your profile, phone-number link, contact labels, scheduled calls, call history, voice recordings and greeting, your ideas and their voice notes, and removes you from your groups (a group you created stays for its other members, and events you created stay in it). Messages you already sent in a chat stay visible to the other people in that chat. A one-way hash of your phone number and this month's count of calls to friends are kept after deletion, so the monthly limit cannot be reset by making a new account. Purchase records (product, price, date, store transaction ID) are kept for accounting. You can also email us to ask for a copy or deletion of your data.
+Your data is kept while your account exists. You can delete your account at any time in the app (Me → Delete account). This deletes your profile, phone-number link, contact labels, scheduled calls, call history, voice recordings and greeting, your ideas and their voice notes, and removes you from your groups (a group you created stays for its other members, and events you created stay in it), takes you off group tasks and deletes your answers to them (with any shared spot or reason), and stops tasks you gave. Messages you already sent in a chat stay visible to the other people in that chat. A one-way hash of your phone number and this month's count of calls to friends are kept after deletion, so the monthly limit cannot be reset by making a new account. Purchase records (product, price, date, store transaction ID) are kept for accounting. You can also email us to ask for a copy or deletion of your data.
 
 ## Children
 
