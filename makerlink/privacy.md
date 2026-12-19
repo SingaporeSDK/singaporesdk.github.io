@@ -22,7 +22,7 @@ If you choose "Scan with camera", the app uses your camera to read QR codes and 
 
 ## Advertising
 
-The app shows ads from Google AdMob (a banner at the top of the screen and an occasional full-screen ad when you leave the scan or board-code screen). The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. Learn how Google uses this data: https://policies.google.com/technologies/partner-sites
+The app shows ads from Google AdMob: a banner at the top of the screen. It shows no full-screen ads. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. Learn how Google uses this data: https://policies.google.com/technologies/partner-sites
 
 In the EEA, the UK and Switzerland, the app asks for your consent before showing personalised ads. You can change your choice at any time in Settings → Privacy options. The app does not track you across other companies' apps or websites, so on iPhone ads are not personalised. You can also reset or limit your advertising ID in your phone's settings.
 
