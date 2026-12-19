@@ -98,7 +98,7 @@ Free plan: 1 event at a time. Plus: a call before every event.
 - All chats are free. No ads.
 - Max 10 calls a day to the same person, on every plan.
 
-**Plus** is a **one-time payment** for more calls to friends each month: 300, 1,000 or 5,000. No subscription, yours for life. Go to **Me → CallMeLater Plus**. Moving to a new phone? Tap **Restore purchases**.
+**Plus** is a **one-time payment** for more calls to friends each month: 60, 100, 300, 1,000 or 5,000. You can also give Plus to someone in your People (**Plus → 🎁 Give Plus**). No subscription, yours for life. Go to **Me → CallMeLater Plus**. Moving to a new phone? Tap **Restore purchases**.
 
 ## 10. Account and privacy
 
