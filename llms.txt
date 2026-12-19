@@ -152,6 +152,13 @@
 - Summary: Solves a scrambled 3x3 or 2x2 puzzle cube. The user paints each side on a large tappable grid; for every side the app says how to hold the cube (which centre colour faces you and which is on top) and shows coloured bars with the neighbouring stickers, plus a live 3D preview. A check finds mistakes and names them precisely (wrong colour count, impossible corner or edge, twisted corner, flipped edge, swapped pieces) and highlights where. The solution (about 20 turns for 3x3 via a two-phase solver, the optimal 11 or fewer for 2x2) plays on an animated 3D cube with an arrow on the turning side, the camera turning to show hidden sides, and every move in plain words ("Right side up"); next, back, replay, auto-play, three speeds. Also a speed timer (scrambles, best, average of 5 and 12) and a moves guide for cube notation. Interactive how-to on first start.
 - Privacy policy: https://singaporesdk.github.io/cubecoach/privacy.html
 
+### MakerLink: ESP32 & Arduino
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.makerlink)
+- Genre: utility / electronics and STEM tool for students, free with ads, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: Connects a phone to ESP32 and Arduino boards for school and group projects. Links: Bluetooth Low Energy (ESP32 Nordic UART service, HM-10 / AT-09 FFE0/FFE1 modules, any writable characteristic), classic Bluetooth serial for HC-05 / HC-06 / ESP32 BluetoothSerial (Android only; iPhone does not allow it), Wi-Fi via HTTP (GET /send?msg=) or WebSocket including the ESP32's own hotspot at 192.168.4.1, and a built-in demo board that answers without hardware. Send typed text or four editable quick buttons; replies appear as a chat; line ending none / LF / CR+LF. Scans QR codes and barcodes (camera, or type / paste) and reads Wi-Fi, links, contacts (vCard / MECARD), email, SMS, phone, places, events, JSON, EAN / UPC with GS1 country and check digit, and ISBN; sends the whole code, one field, or everything as JSON. The app title, subtitle and colour on the main screen can be renamed so a group can present it as its own project. Includes ready Arduino sketches (ESP32 BLE, ESP32 classic Bluetooth, ESP32 Wi-Fi, Arduino Uno/Nano + HC-05) with a Copy button, and an interactive how-to.
+- Privacy policy: https://singaporesdk.github.io/makerlink/privacy.html
+
 ### Color City
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.colorcity)
 - Genre: paint-by-number / colour-by-number relaxing game, free with ads, works offline, no account
