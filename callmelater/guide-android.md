@@ -94,7 +94,7 @@ Free plan: 1 event at a time. Plus: a call before every event.
 
 - Incoming reminder calls are always free.
 - Reminder calls to yourself are free (daily limit).
-- Calls to friends: **60 a month free** (each person and each repeat counts as one call).
+- Calls to friends: **20 a month free** (each person and each repeat counts as one call).
 - All chats are free. No ads.
 - Max 10 calls a day to the same person, on every plan.
 
