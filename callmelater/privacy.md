@@ -72,7 +72,7 @@ Firebase App Check (Google Play Integrity on Android, Apple App Attest on iPhone
 
 ## Purchases
 
-CallMeLater Plus is a one-time purchase sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product you bought (Plus or a tip), its price, the purchase or transaction identifier and, for older subscriptions, the expiry date, so your purchases work on your account. When you give Plus as a gift, we store who bought it and which of your contacts received it, so the plan works on their account and ends if the payment is refunded; the person you gave it to is told who it is from. To apply the monthly limit on calls to friends, we also count those calls per month for your account and your phone number (stored as a one-way hash).
+CallMeLater Plus is a subscription sold by Apple (App Store) or Google (Google Play). We never see your card details. We receive and store the product you bought (and, for earlier purchases, one-time Plus or a tip), its price, the purchase or transaction identifier and the subscription's expiry or renewal date, so your purchases work on your account. For Plus given as a gift before gifts stopped being sold, we store who bought it and which of your contacts received it, so the plan works on their account and ends if the payment is refunded; the person you gave it to is told who it is from. To apply the monthly limit on calls to friends, we also count those calls per month for your account and your phone number (stored as a one-way hash).
 
 ## Advertising
 

@@ -4,7 +4,7 @@ title: "CallMeLater – Terms of Use"
 
 # CallMeLater – Terms of Use
 
-Last updated: 16 December 2026
+Last updated: 20 December 2026
 
 By using CallMeLater (app ID com.singaporesdk.callmelater) you agree to these terms.
 
@@ -22,15 +22,19 @@ Calls are delivered as in-app calls and notifications over the internet. They ca
 ## CallMeLater Plus
 
 - The free plan includes 20 reminder calls to friends a month (each person and each repeat counts as one call). Reminder calls to yourself, chats and calls you receive are free.
-- Plus is a one-time purchase that raises your monthly calls to friends for the life of your account: US$2.99 for 60 a month, US$4.99 for 100, US$10 for 300, US$30 for 1,000, US$50 for 5,000, US$100 for 10,000 (or the local price shown in the store; not every option is sold in every store). There is no subscription and nothing renews. An earlier US$200 purchase keeps 10,000 a month.
 - New phone numbers get 60 reminder calls to friends a month for their first 30 days, then the free plan's 20. A new account on the same number does not start this again.
-- Plus as a gift: you can buy any Plus option for one of your contacts. They get that plan for life on their account; it is not transferable and cannot be exchanged for money. If the payment is refunded, the gift ends.
-- Tips are a one-time thank-you and do not unlock Plus or extra calls.
+- Plus is an auto-renewing subscription:
+  - **Family**: 150 reminder calls to friends a month, US$2.99 a month or US$24.99 a year.
+  - **Organization**: 10,000 reminder calls to friends a month, US$29.99 a month or US$249.99 a year.
+  - Prices may differ in your country; the price shown in the store applies.
+- **Free trial**: the Family monthly plan may include a 7-day free trial for people who have not had one. If you don't cancel at least 24 hours before the trial ends, the subscription starts and you are charged.
+- **Payment and renewal**: payment is charged to your Apple ID or Google Play account when you confirm the purchase. The subscription renews automatically at the same price and period unless you cancel at least 24 hours before the end of the current period; your account is charged for the renewal within 24 hours before that.
+- **Cancel or change plan** any time in your App Store or Google Play account settings (in the app: Me → CallMeLater Plus → Manage subscription). Cancelling stops the next renewal; Plus stays on until the end of the period you paid for. Any unused part of a free trial ends when you subscribe.
+- You can restore your subscription on a new phone from Me → CallMeLater Plus → Restore purchases.
 - On every plan, one person can ring the same person at most 10 times a day. To stop misuse we may lower limits for everyone or for one account; the current numbers are always shown in the app.
-- Payment is charged to your Apple ID or Google Play account when you confirm the purchase. You can restore it on a new phone from Me → CallMeLater Plus → Restore purchases.
-- "For life" means for as long as we run CallMeLater. If a purchase is refunded, Plus ends.
-- People who bought the earlier monthly or yearly subscription keep Plus until it ends, and can manage or cancel it in their App Store or Google Play account settings.
+- **Earlier purchases**: one-time Plus purchases, Plus given as a gift, and tips are no longer sold. Anything bought earlier keeps working as it was sold ("for life" means for as long as we run CallMeLater; if a purchase is refunded, Plus ends).
 - Refunds are handled by Apple or Google under their rules.
+- On iPhone, Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
 ## Your content
 
