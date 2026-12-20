@@ -98,7 +98,7 @@ Free plan: 1 event at a time. Plus: a call before every event.
 - All chats are free. No ads.
 - Max 10 calls a day to the same person, on every plan.
 
-**Plus** is a **one-time payment** for more calls to friends each month: 60, 100, 300, 1,000 or 5,000. You can also give Plus to someone in your People (**Plus → 🎁 Give Plus**). No subscription, yours for life. Go to **Me → CallMeLater Plus**. Moving to a new phone? Tap **Restore purchases**.
+**Plus** is a subscription for more calls to friends each month: **Family** (150 a month, US$2.99/month with a 7-day free trial, or US$24.99/year) or **Organization** (10,000 a month, US$29.99/month or US$249.99/year). Go to **Me → CallMeLater Plus**. Cancel or change it any time with **Manage subscription** (your Google Play subscriptions). Moving to a new phone? Tap **Restore purchases**.
 
 ## 10. Account and privacy
 
