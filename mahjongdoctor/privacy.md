@@ -14,7 +14,7 @@ Mahjong Hand Doctor (麻将手牌医生 / 麻將手牌醫生) is a free mahjong 
 
 ### Data on your device
 
-Your level progress, stars, coins, hints, daily-puzzle streak and settings (language, sound, classic tiles) are stored only on your phone. There is no account and no sign-in, and nothing you play is uploaded. Deleting the app deletes this data.
+Your level progress, stars, coins, hints, daily-puzzle streak and settings (language, sound, classic tiles) are stored only on your phone. There is no account and no sign-in. Your progress is not uploaded, apart from the anonymous usage statistics described under Analytics. Deleting the app deletes this data.
 
 ### Advertising
 
@@ -24,7 +24,7 @@ In the EEA, the UK and Switzerland, the game asks for your consent before showin
 
 ### Analytics
 
-We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach and where they stop) so we can make it better. It uses an app-instance identifier and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
+We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach and where they stop) so we can make it better. It uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
 
 ### Permissions
 
@@ -32,7 +32,7 @@ The game does not access your camera, microphone, precise location, photo librar
 
 ### No gambling
 
-The game is for entertainment and learning only. There is no real-money gambling and there are no cash prizes; coins can't be bought out of or exchanged for money.
+The game is for entertainment and learning only. There is no real-money gambling and there are no cash prizes; coins have no cash value and can't be exchanged for money.
 
 ### Children
 
@@ -52,7 +52,7 @@ singaporeSDK@gmail.com
 
 ### 保存在你手机上的数据
 
-关卡进度、星星、金币、提示、每日一题连续天数和设置（语言、声音、传统牌面）只保存在你的手机里。不需要注册或登录，你的游戏内容不会上传。删除应用即会删除这些数据。
+关卡进度、星星、金币、提示、每日一题连续天数和设置（语言、声音、传统牌面）只保存在你的手机里。不需要注册或登录。除了下文「统计分析」所述的匿名使用统计，你的进度不会上传。删除应用即会删除这些数据。
 
 ### 广告
 
@@ -62,7 +62,7 @@ singaporeSDK@gmail.com
 
 ### 统计分析
 
-我们使用 Google Firebase Analytics 以汇总方式了解大家怎么玩（例如玩家玩到哪一关、在哪里停下），以便改进游戏。它使用应用实例标识符，不会与你的身份关联。了解更多：https://firebase.google.com/support/privacy
+我们使用 Google Firebase Analytics 以汇总方式了解大家怎么玩（例如玩家玩到哪一关、在哪里停下），以便改进游戏。它只使用应用实例标识符（不使用广告标识符），不会与你的身份关联。了解更多：https://firebase.google.com/support/privacy
 
 ### 权限
 
@@ -70,7 +70,7 @@ singaporeSDK@gmail.com
 
 ### 不涉及赌博
 
-本游戏只用于娱乐和学习，不涉及任何真钱赌博，也没有现金奖励；金币不能兑换成钱。
+本游戏只用于娱乐和学习，不涉及任何真钱赌博，也没有现金奖励；金币没有现金价值，也不能兑换成钱。
 
 ### 儿童
 
@@ -90,7 +90,7 @@ singaporeSDK@gmail.com
 
 ### 儲存在你手機上的資料
 
-關卡進度、星星、金幣、提示、每日一題連續天數和設定（語言、聲音、傳統牌面）只儲存在你的手機裡。不需要註冊或登入，你的遊戲內容不會上傳。刪除應用程式即會刪除這些資料。
+關卡進度、星星、金幣、提示、每日一題連續天數和設定（語言、聲音、傳統牌面）只儲存在你的手機裡。不需要註冊或登入。除了下文「統計分析」所述的匿名使用統計，你的進度不會上傳。刪除應用程式即會刪除這些資料。
 
 ### 廣告
 
@@ -100,7 +100,7 @@ singaporeSDK@gmail.com
 
 ### 統計分析
 
-我們使用 Google Firebase Analytics 以彙總方式了解大家怎麼玩（例如玩家玩到哪一關、在哪裡停下），以便改進遊戲。它使用應用程式實例識別碼，不會與你的身分連結。了解更多：https://firebase.google.com/support/privacy
+我們使用 Google Firebase Analytics 以彙總方式了解大家怎麼玩（例如玩家玩到哪一關、在哪裡停下），以便改進遊戲。它只使用應用程式實例識別碼（不使用廣告識別碼），不會與你的身分連結。了解更多：https://firebase.google.com/support/privacy
 
 ### 權限
 
@@ -108,7 +108,7 @@ singaporeSDK@gmail.com
 
 ### 不涉及賭博
 
-本遊戲只用於娛樂和學習，不涉及任何真錢賭博，也沒有現金獎勵；金幣不能兌換成錢。
+本遊戲只用於娛樂和學習，不涉及任何真錢賭博，也沒有現金獎勵；金幣沒有現金價值，也不能兌換成錢。
 
 ### 兒童
 
