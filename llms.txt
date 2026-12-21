@@ -204,6 +204,14 @@
 - Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.buskaki
 - Privacy policy: https://sites.google.com/view/bus-kaki-privacy/sg-bus-for-everyone
 
+### CountEveryPenny
+- Platforms: iOS and Android, named CountEveryPenny on both (the Android app was called Spendle before Dec 2026); bundle / package id com.singaporesdk.spendle
+- Category: finance / expense tracker, free with ads
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
+- Summary: An expense tracker that looks like an old handwritten expense notebook: ruled paper, a red margin and handwriting. Each entry is an amount plus a few words, with a category picked in one tap (guessed from English words). Entries are written day by day under the month, with search and a month switcher, and the bottom of the page always shows the total spent (plus income and net) for what is on screen, underlined twice like a hand-added sum. Monthly or weekly PDF reports with category breakdown can be shared. 26 currencies including Tanzanian Shilling (TZS). No account or sign-in; entries stay on the device; ads by Google AdMob.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.spendle
+- Privacy policy: https://singaporesdk.github.io/counteverypenny/privacy.html
+
 ### Unpack
 - Platforms: Android (package app.unpack)
 - Category: utilities / file extraction
