@@ -187,6 +187,13 @@
 - Summary: A level-based puzzle that teaches real (simplified, 13-tile, no scoring) mahjong. Each level is a "patient" with a sick hand: each turn a tile arrives and the player taps one tile to discard, aiming for 4 sets (chows or pungs) + 1 pair within a draw limit. The doctor's X-ray groups the hand into sets, pairs and almost-sets and shows "tiles away"; hints show the best discard. New rules every 2-3 levels (bamboo, characters, runs-only, triples-only, seven pairs, one-suit hands, Pung! calls, power cuts, glass wall, quick hands, flipped table, gold-dragon bosses). 50 handcrafted levels, a daily puzzle and an endless ward. Optional classic tiles (Chinese numerals over 萬, 東南西北, 中發白), on by default for Chinese players. Interactive how-to with a practice discard. Mandarin-first: real mahjong terms (顺子/刻子/将/碰/听牌/自摸), auto-detects Traditional for Taiwan, Hong Kong and Macau.
 - Privacy policy: https://singaporesdk.github.io/mahjongdoctor/privacy.html
 
+### Ghost Line
+- Platforms: iOS and Android (bundle / package id com.singaporesdk.ghostline)
+- Genre: physics puzzle / draw-a-line game, free and ad-supported (banner, between-level and optional rewarded ads), optional in-app purchases (one-time Remove ads, coin packs), works offline, no account
+- Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Chinese (Traditional), Tamil
+- Summary: Draw one line with your finger; when you lift it the ball drops and rolls along the line into the cup. Another player's best run rolls beside you as a "ghost" to race, and using less ink earns more stars. 50 levels with something new every few levels: big and tiny cups, two balls at once, sliding and spinning spikes, trampolines, portals, strong headwinds, moving platforms and cups, mirror and upside-down gravity, power cuts. No level can be passed without drawing. Smart help gives a small nudge after repeated fails (never in the daily challenge); continue, hint and skip are optional rewarded ads. Interactive how-to at the start.
+- Privacy policy: https://singaporesdk.github.io/ghostline/privacy.html
+
 ## Apps
 
 ### BUS KAKI (Google Play name: SG BUS for Everyone)
