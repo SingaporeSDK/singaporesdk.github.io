@@ -182,7 +182,7 @@
 
 ### Mahjong Hand Doctor (麻将手牌医生：学打麻将 / 麻將手牌醫生：學打麻將)
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.mahjongdoctor)
-- Genre: mahjong puzzle / learn-mahjong game, free and ad-supported (banner, between-level and optional rewarded ads), works offline, no account; not real-money gambling
+- Genre: mahjong puzzle / learn-mahjong game, free and ad-supported (banner, between-level and optional rewarded ads), optional in-app purchases (one-time Remove ads, hint packs), works offline, no account; not real-money gambling
 - Languages: Chinese (Simplified), Chinese (Traditional), English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Tamil
 - Summary: A level-based puzzle that teaches real (simplified, 13-tile, no scoring) mahjong. Each level is a "patient" with a sick hand: each turn a tile arrives and the player taps one tile to discard, aiming for 4 sets (chows or pungs) + 1 pair within a draw limit. The doctor's X-ray groups the hand into sets, pairs and almost-sets and shows "tiles away"; hints show the best discard. New rules every 2-3 levels (bamboo, characters, runs-only, triples-only, seven pairs, one-suit hands, Pung! calls, power cuts, glass wall, quick hands, flipped table, gold-dragon bosses). 50 handcrafted levels, a daily puzzle and an endless ward. Optional classic tiles (Chinese numerals over 萬, 東南西北, 中發白), on by default for Chinese players. Interactive how-to with a practice discard. Mandarin-first: real mahjong terms (顺子/刻子/将/碰/听牌/自摸), auto-detects Traditional for Taiwan, Hong Kong and Macau.
 - Privacy policy: https://singaporesdk.github.io/mahjongdoctor/privacy.html
