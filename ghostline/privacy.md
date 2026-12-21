@@ -6,13 +6,13 @@ title: "Ghost Line – Privacy Policy"
 
 Last updated: 21 December 2026
 
-Ghost Line is a free puzzle game by SingaporeSDK (app ID com.singaporesdk.ghostline): draw one line, the ball rolls along it into the cup, and you race another player's "ghost" run. This page explains what data the game uses.
+Ghost Line is a free puzzle game by SingaporeSDK (app ID com.singaporesdk.ghostline): draw one line, the ball rolls along it into the cup, and you race a computer-generated "ghost" ball. This page explains what data the game uses.
 
 ## Data on your device
 
 Your level progress, stars, coins, extra-ink boosters, daily-challenge streak and settings (language, sound, vibration, smart help) are stored only on your phone. There is no account and no sign-in. Your progress is not uploaded, apart from the anonymous usage statistics described under Analytics. Deleting the app deletes this data.
 
-The "ghost" you race is a recorded run that ships inside the game. The game does not upload your own runs or lines.
+The "ghost" you race is a winning path made by the game itself and built into the app; it is not another player. The game does not upload your own runs or lines.
 
 ## Advertising
 
