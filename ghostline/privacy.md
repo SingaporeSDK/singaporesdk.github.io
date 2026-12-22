@@ -18,7 +18,7 @@ The "ghost" you race is a winning path made by the game itself and built into th
 
 The game shows ads from Google AdMob: a banner on the menu screens, an occasional full-screen ad between levels (never right after you lose a level, and not in the first levels), and video ads that you choose to watch for a reward such as a continue, a hint, extra ink or double coins. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
-To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). When one of them serves an ad, it may collect the same kinds of data (advertising ID, approximate location from your IP address, app interactions and diagnostic data) to show and measure ads:
+On Android, to fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Their SDKs are included in the game and may collect the same kinds of data (advertising ID, approximate location from your IP address, app interactions and diagnostic data) when ads are requested and shown, to show and measure ads:
 
 - Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
 - Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
@@ -27,7 +27,7 @@ In the EEA, the UK and Switzerland, the game asks for your consent before showin
 
 ## Purchases
 
-You can buy "Remove ads" (one-time) and a coin pack inside the game. Payments are handled entirely by Apple (App Store) or Google (Google Play); we never see your card or payment details. We only receive confirmation of which item was bought, so the game can unlock it and restore it on a new phone.
+You can buy "Remove ads" (one-time) and a coin pack inside the game. Payments are handled entirely by Apple (App Store) or Google (Google Play); we never see your card or payment details. We only receive confirmation of which item was bought, so the game can unlock it (and restore Remove ads on a new phone).
 
 ## Analytics
 
