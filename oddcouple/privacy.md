@@ -4,7 +4,7 @@ title: "Odd Couple – Privacy Policy"
 
 # Odd Couple – Privacy Policy
 
-Last updated: 21 December 2026
+Last updated: 22 December 2026
 
 Odd Couple: Pair Puzzle is a free puzzle game by SingaporeSDK (app ID com.singaporesdk.oddcouple): tap tiles that belong together (a lock and its key, salt and pepper) to clear the board, and leave the odd ones out. This page explains what data the game uses.
 
@@ -16,11 +16,16 @@ Your level progress, stars, coins, boosters, daily-challenge streak and settings
 
 The game shows ads from Google AdMob: a banner on the menu screens, an occasional full-screen ad between levels (never right after you lose a level, and not in the first levels), and video ads that you choose to watch for a reward such as a continue, a hint or double coins. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
+To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation), on both iPhone and Android. Their SDKs are included in the game and may collect the same kinds of data (advertising ID where allowed, approximate location from your IP address, app interactions and diagnostic data) when ads are requested and shown, to show and measure ads:
+
+- Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
+- Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
+
 In the EEA, the UK and Switzerland, the game asks for your consent before showing personalised ads. You can change your choice at any time in Settings → Privacy choices. The game does not track you across other companies' apps or websites, so on iPhone ads are not personalised. You can also reset or limit your advertising ID in your phone's settings.
 
 ## Purchases
 
-You can buy "Remove ads" (one-time) and coin packs inside the game. Payments are handled entirely by Apple (App Store) or Google (Google Play); we never see your card or payment details. We only receive confirmation of which item was bought, so the game can unlock it and restore it on a new phone.
+You can buy "Remove ads" (one-time) and a pack of 500 coins inside the game. Payments are handled entirely by Apple (App Store) or Google (Google Play); we never see your card or payment details. We only receive confirmation of which item was bought, so the game can unlock it (and restore Remove ads on a new phone). The game also records in Analytics, without your identity, that an item was bought.
 
 ## Analytics
 
