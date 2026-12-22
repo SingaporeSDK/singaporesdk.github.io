@@ -10,7 +10,7 @@ Trap Lane is a free platform game by SingaporeSDK (app ID com.singaporesdk.trapl
 
 ## Data on your device
 
-Your level progress, stars, coins, hats and colours, daily streak and settings (language, music, sound, vibration, button side) are stored only on your phone. There is no account and no sign-in. Your progress is not uploaded, apart from the anonymous usage statistics described under Analytics. Deleting the app deletes this data.
+Your level progress, stars, coins, hats and colours, daily streak and settings (language, music, sound, vibration, button side) are stored only on your phone. There is no account and no sign-in. Your progress is not uploaded, apart from the anonymous usage statistics described under Analytics. Deleting the app deletes this data from your phone. If you use your phone's own backup (Google or iCloud), that backup may include it.
 
 The "ghost" in a hint is a winning run made by the game itself and built into the app; it is not another player.
 
