@@ -1,12 +1,12 @@
 ---
-title: "Monster Forge – Privacy Policy"
+title: "Forgebots – Privacy Policy"
 ---
 
-# Monster Forge – Privacy Policy
+# Forgebots – Privacy Policy
 
 Last updated: 22 December 2026
 
-Monster Forge is a game by SingaporeSDK (app ID com.singaporesdk.monsterforge): build your own robot and alien monsters from parts, then take them into battle on the road. This page explains what data the game uses.
+Forgebots: Build & Battle is a game by SingaporeSDK (app ID com.singaporesdk.forgebots): build your own robot and alien monsters from parts, then take them into battle on the road. This page explains what data the game uses.
 
 ## Data on your device
 
