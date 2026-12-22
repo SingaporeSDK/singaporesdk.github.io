@@ -4,7 +4,7 @@ title: "Trap Lane – Privacy Policy"
 
 # Trap Lane – Privacy Policy
 
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
 Trap Lane is a free platform game by SingaporeSDK (app ID com.singaporesdk.traplane): run, jump and reach the door through short levels full of surprise traps. This page explains what data the game uses.
 
@@ -40,6 +40,21 @@ The Share button opens your phone's own share sheet with a short message and a l
 ## Permissions
 
 The game does not access your camera, microphone, precise location, photo library or contacts.
+
+## Keeping and deleting data
+
+- **On your phone:** your progress and settings stay until you delete the app or clear its data.
+- **Analytics:** Firebase deletes usage data tied to an app-instance identifier automatically, after 14 months at most. Totals that do not relate to any single player may be kept longer. Deleting the app ends this collection, and a new installation gets a new identifier.
+- **Ads:** Google, Liftoff and Unity keep advertising data for as long as their own policies, linked above, say.
+- **Purchases:** Apple or Google keeps your purchase record under its own policy.
+
+To withdraw your consent to personalised ads, open Settings → Privacy choices in the game (shown in the EEA, the UK and Switzerland). To disconnect your device from earlier ad data, reset or delete the advertising ID in your phone's settings.
+
+If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. We hold no name, email or account for players, so we usually cannot tell which analytics data came from you; we will explain what can be removed and how.
+
+## Security
+
+Data that the game and its partners' SDKs send is encrypted on the way (HTTPS). We do not run our own server for the game, and only the developer can open the analytics reports.
 
 ## Children
 
