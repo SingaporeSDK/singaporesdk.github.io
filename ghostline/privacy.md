@@ -4,7 +4,7 @@ title: "Ghost Line – Privacy Policy"
 
 # Ghost Line – Privacy Policy
 
-Last updated: 21 December 2026
+Last updated: 22 December 2026
 
 Ghost Line is a free puzzle game by SingaporeSDK (app ID com.singaporesdk.ghostline): draw one line, the ball rolls along it into the cup, and you race a computer-generated "ghost" ball. This page explains what data the game uses.
 
@@ -18,15 +18,20 @@ The "ghost" you race is a winning path made by the game itself and built into th
 
 The game shows ads from Google AdMob: a banner on the menu screens, an occasional full-screen ad between levels (never right after you lose a level, and not in the first levels), and video ads that you choose to watch for a reward such as a continue, a hint, extra ink or double coins. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
+To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). When one of them serves an ad, it may collect the same kinds of data (advertising ID, approximate location from your IP address, app interactions and diagnostic data) to show and measure ads:
+
+- Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
+- Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
+
 In the EEA, the UK and Switzerland, the game asks for your consent before showing personalised ads. You can change your choice at any time in Settings → Privacy choices. The game does not track you across other companies' apps or websites, so on iPhone ads are not personalised. You can also reset or limit your advertising ID in your phone's settings.
 
 ## Purchases
 
-You can buy "Remove ads" (one-time) and coin packs inside the game. Payments are handled entirely by Apple (App Store) or Google (Google Play); we never see your card or payment details. We only receive confirmation of which item was bought, so the game can unlock it and restore it on a new phone.
+You can buy "Remove ads" (one-time) and a coin pack inside the game. Payments are handled entirely by Apple (App Store) or Google (Google Play); we never see your card or payment details. We only receive confirmation of which item was bought, so the game can unlock it and restore it on a new phone.
 
 ## Analytics
 
-We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach and where they stop) so we can make it better. It uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
+We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, where they stop and which in-game items are bought) so we can make it better. It uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
 
 ## Sharing
 
