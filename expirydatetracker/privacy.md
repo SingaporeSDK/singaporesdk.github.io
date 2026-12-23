@@ -12,9 +12,9 @@ Expiry Date Tracker Pro ("the app", app ID com.singaporesdk.expirydatetrackerpro
 
 You can use the app without an account. Your items (names, dates and photos) are then kept only on your phone, and in your phone's own backup if you use one.
 
-## Backup and account (optional)
+## Backup and account (optional, iPhone only)
 
-If you turn on backup, you sign in with Apple. We then store in Google Firebase:
+The Android app has no account and no backup of its own for now. On iPhone, if you turn on backup, you sign in with Apple. We then store in Google Firebase:
 
 - your account ID, and the name and email address Apple shares with us (you can choose to hide your email)
 - a device ID, the type of device, your time zone and the time you last signed in
@@ -26,7 +26,7 @@ This is used only to back up your items and restore them on a new phone. We don'
 
 ## Camera
 
-The camera is used only when you scan a barcode, scan a printed date or take a photo of an item. Printed dates are read on your phone, and that photo is deleted right after. Item photos are saved on your phone.
+The camera is used only when you scan a barcode, scan a printed date or take a photo of an item. Barcodes and printed dates are read on your phone, and the photo of a date is deleted right after. On Android this uses Google ML Kit, which doesn't send your pictures anywhere but does send Google technical data about how it runs: the phone model, app version, an ID for this installation, speed and errors. Item photos are saved on your phone.
 
 ## Barcodes
 
@@ -48,13 +48,14 @@ The app shows no ads and does not track you across other apps or websites.
 
 "Email expired items" opens your own email app with a message for you to send. We don't receive it.
 
-## Delete your account
+## Delete your account (iPhone)
 
 Open Settings → Delete account. This permanently deletes your account and the items stored with it. Items on your phone stay until you delete them or the app. Deleting your account doesn't cancel Premium; cancel it in the store where you bought it. If you can't use the app, email us and we'll delete your account for you.
 
 ## Services we use
 
-- [Google Firebase](https://firebase.google.com/support/privacy) – sign-in and backup
+- [Google Firebase](https://firebase.google.com/support/privacy) – sign-in and backup on iPhone
+- [Google ML Kit](https://developers.google.com/ml-kit/terms) – reads barcodes and dates on Android
 - [Apple](https://www.apple.com/legal/privacy/) – Sign in with Apple and purchases
 - [Open Food Facts](https://world.openfoodfacts.org/privacy) – product names from barcodes
 
