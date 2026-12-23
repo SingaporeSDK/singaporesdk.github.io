@@ -4,7 +4,7 @@ title: "Vault Spin: Ring Puzzle – Privacy Policy"
 
 # Vault Spin: Ring Puzzle – Privacy Policy
 
-**Effective date:** 30 November 2026
+**Effective date:** 23 December 2026
 **Developer:** SingaporeSDK
 **Contact:** singaporeSDK@gmail.com
 
@@ -16,7 +16,7 @@ We do not ask for, collect or store any personal information such as your name, 
 
 ## Information stored on your device
 
-Your level progress, stars and sound setting are saved only on your device. They are never sent to us. Deleting the app deletes this data.
+Your level progress, stars, language and sound setting are saved on your device. Deleting the app deletes this data. Usage statistics are described below.
 
 ## Advertising
 
@@ -29,10 +29,18 @@ The app shows ads served by Google AdMob. To show ads, measure them and prevent 
 
 On iOS the app does not track you across other companies' apps or websites and does not ask for tracking permission; ads on iOS are non-personalised.
 
-If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent through Google's consent message before personalised ads are shown. You can change your choice at any time with **Privacy options** on the app's start screen.
+If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent through Google's consent message before personalised ads are shown. You can change your choice at any time with **Ad choices** in the app's Settings.
 
 How Google uses this information: https://policies.google.com/technologies/partner-sites
 Google privacy policy: https://policies.google.com/privacy
+
+## Usage statistics
+
+The app uses Google Analytics for Firebase to see which levels are played, won or left, so we can improve the game. This covers in-app events (such as a level started or won), an app instance ID, the device type, and the approximate region. It is not linked to your name or used to track you across other apps.
+
+Where consent for statistics is required (such as the European Economic Area, the United Kingdom and Switzerland), these statistics stay switched off.
+
+How Firebase handles data: https://firebase.google.com/support/privacy
 
 ## Children
 
@@ -40,7 +48,7 @@ The app is not directed at children under 13, and we do not knowingly collect pe
 
 ## Data sharing and selling
 
-We do not sell or share your personal information. Information collected by Google AdMob is handled under Google's privacy policy.
+We do not sell or share your personal information. Information collected by Google AdMob and Firebase is handled under Google's privacy policy.
 
 ## Security and retention
 
