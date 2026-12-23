@@ -235,6 +235,14 @@
 - Terms: https://singaporesdk.github.io/callmelater/terms.html
 - User guide: https://singaporesdk.github.io/callmelater/guide-android.html (Android), https://singaporesdk.github.io/callmelater/guide-iphone.html (iPhone)
 
+### Expiry Date Tracker Pro
+- Platforms: iOS (App Store id 6748999550); Android version in Google Play review since 23 Dec 2026 (bundle / package id com.singaporesdk.expirydatetrackerpro)
+- Category: productivity / expiry reminders; free, optional yearly Premium subscription for unlimited items
+- Languages: English; version 3.0.1 adds Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified) and Tamil
+- Summary: Keeps the expiry dates of food, medicine, passports and other documents in one list and reminds the user before things expire. A photo of the printed date fills in the date. Version 3.0.1 (in review at both stores since 23 Dec 2026) is redesigned: a barcode scan fills in the name of many foods using Open Food Facts, each item can have a photo, the day of each reminder can be chosen, and daily reminders about expired items can run for 3, 7 or 14 days. 3.0.1 has no ads and its free version holds 2 items. No account is needed; on iPhone an optional backup uses Sign in with Apple.
+- App Store: https://apps.apple.com/app/id6748999550
+- Privacy policy: https://singaporesdk.github.io/expirydatetracker/privacy
+
 ### SchoolPath SG: PSLE & P1
 - Platforms: iOS and Android (bundle / package id com.singaporesdk.schoolpathsg)
 - Category: education / parenting, Singapore only; free with ads, optional SchoolPath Plus subscription (no ads, up to 3 children, shareable report)
