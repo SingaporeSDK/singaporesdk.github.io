@@ -48,11 +48,15 @@ The app is not directed at children under 13, and we do not knowingly collect pe
 
 ## Data sharing and selling
 
-We do not sell or share your personal information. Information collected by Google AdMob and Firebase is handled under Google's privacy policy.
+We do not sell your personal information. Google AdMob and Firebase process the data described above under Google's privacy policy.
 
 ## Security and retention
 
 We hold no personal data on our servers. Data collected by Google is retained according to Google's policies.
+
+## Deleting your data
+
+Deleting the app removes everything saved on your device. To ask for advertising or statistics data linked to your device to be deleted, email singaporeSDK@gmail.com and we will help you with the request.
 
 ## Changes to this policy
 
