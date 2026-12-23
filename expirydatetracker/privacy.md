@@ -26,11 +26,11 @@ This is used only to back up your items and restore them on a new phone. We don'
 
 ## Camera
 
-The camera is used only when you scan a barcode, scan a printed date or take a photo of an item. Barcodes and printed dates are read on your phone, and the photo of a date is deleted right after. On Android this uses Google ML Kit, which doesn't send your pictures anywhere but does send Google technical data about how it runs: the phone model, app version, an ID for this installation, speed and errors. Item photos are saved on your phone.
+The camera is used only when you scan a barcode, scan a printed date or take a photo of an item. Barcodes and printed dates are read on your phone, and the photo of a date is deleted right after. On Android this uses Google ML Kit, which doesn't send your pictures anywhere but does send Google technical data about how it runs: the phone model, Android and app version, which reading feature ran, an ID for this installation, speed and errors. Item photos are saved on your phone.
 
 ## Barcodes
 
-When you scan a product barcode, the app sends only the barcode number to [Open Food Facts](https://world.openfoodfacts.org/privacy) to find the product's name. As with any website, their server also sees your internet (IP) address. Anything else you scan, such as a web link, is not sent.
+When you scan a product barcode, the app sends only the barcode number to [Open Food Facts](https://world.openfoodfacts.org/privacy) to find the product's name. As with any website, their server also sees your internet (IP) address. Anything else you scan, such as a web link or a member number, is not sent.
 
 ## Reminders
 
@@ -57,6 +57,7 @@ Open Settings → Delete account. This permanently deletes your account and the 
 - [Google Firebase](https://firebase.google.com/support/privacy) – sign-in and backup on iPhone
 - [Google ML Kit](https://developers.google.com/ml-kit/terms) – reads barcodes and dates on Android
 - [Apple](https://www.apple.com/legal/privacy/) – Sign in with Apple and purchases
+- [Google Play](https://policies.google.com/privacy) – purchases on Android
 - [Open Food Facts](https://world.openfoodfacts.org/privacy) – product names from barcodes
 
 ## Children
