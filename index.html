@@ -193,6 +193,8 @@
     }
     footer a { color: var(--muted); text-decoration: none; margin-left: 18px; }
     footer a:hover { color: var(--accent); }
+    .visits { margin-top: 12px; text-align: center; }
+    .visits strong { color: var(--text); }
     @media (max-width: 480px) {
       header { padding: 56px 0 48px; }
       footer a { margin-left: 0; margin-right: 14px; }
@@ -1928,7 +1930,22 @@
           <a href="https://sites.google.com/view/bus-kaki-privacy/sg-bus-for-everyone">Privacy</a>
         </span>
       </div>
+      <p class="visits" id="visits" hidden><span aria-hidden="true">👀</span> <strong id="visit-count"></strong> visits · no cookies</p>
     </footer>
   </div>
+  <!-- Cookie-free visitor counter (GoatCounter) -->
+  <script id="goatcounter" data-goatcounter="https://singaporesdk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+    // Stays hidden if the count is unavailable. Totals can lag by up to 4 hours.
+    var countUrl = document.getElementById('goatcounter').dataset.goatcounter;
+    fetch(countUrl.replace(/count$/, 'counter/') + encodeURIComponent('/') + '.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.count) return;
+        document.getElementById('visit-count').textContent = d.count;
+        document.getElementById('visits').hidden = false;
+      })
+      .catch(function () {});
+  </script>
 </body>
 </html>
