@@ -1934,10 +1934,10 @@
     </footer>
   </div>
   <!-- Cookie-free visitor counter (GoatCounter) -->
-  <script id="goatcounter" data-goatcounter="https://singaporesdk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://singaporesdk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   <script>
     // Stays hidden if the count is unavailable. Totals can lag by up to 4 hours.
-    var countUrl = document.getElementById('goatcounter').dataset.goatcounter;
+    var countUrl = document.querySelector('[data-goatcounter]').dataset.goatcounter;
     fetch(countUrl.replace(/count$/, 'counter/') + encodeURIComponent('/') + '.json')
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
