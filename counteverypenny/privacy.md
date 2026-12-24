@@ -4,13 +4,13 @@ title: CountEveryPenny – Privacy Policy
 
 # CountEveryPenny – Privacy Policy
 
-Last updated: 21 December 2026
+Last updated: 24 December 2026
 
 CountEveryPenny is an expense notebook for iPhone and Android (on Google Play it was called Spendle before December 2026). This policy covers both.
 
 ## What stays on your device
 
-The amounts, notes, categories and dates you enter, your currency and your settings are stored only on your phone. You do not need an account. We do not receive your entries. Deleting the app deletes them.
+The amounts, notes, categories and dates you enter, your currency and your settings are stored on your phone and are never sent to us. You do not need an account. If you back up your phone (for example with iCloud or Google), that backup may include them. Deleting the app removes them from the phone; you can delete backups in your phone's settings.
 
 PDF reports are made on your phone. They leave your phone only if you choose to share them.
 
@@ -22,11 +22,19 @@ If you are in the EEA, UK or Switzerland, the app asks for your consent before p
 
 ## Usage statistics
 
-We use Google Analytics for Firebase to count how many people open the app, which screens they use and when they stop using it. This data is not linked to your name or your entries, and the amounts you type are never sent.
+We use Google Analytics for Firebase to count how many people open the app, which screens they use and when they stop using it. Firebase uses a random app identifier and collects app interactions, device type, approximate region and diagnostic data. This data is not linked to your name or your entries, and the amounts you type are never sent.
+
+## Keeping and deleting data
+
+- Your entries: kept on your phone until you delete them or the app.
+- Usage statistics: user-level data is kept by Google Analytics for no longer than 14 months after your last use, then deleted.
+- Advertising data: kept by Google under its own policy, https://policies.google.com/technologies/retention
+
+We share data only with Google and, for ads, its advertising partners as described above. Google must protect it at least as well as this policy describes. To withdraw consent, open Settings, Privacy options (shown where the law requires it). Deleting the app stops all collection; reinstalling creates a new random identifier. To ask for deletion of data, or with any request, write to singaporeSDK@gmail.com.
 
 ## Location
 
-The app does not access your location.
+The app does not ask for or read your phone's precise location (GPS).
 
 ## Children
 
