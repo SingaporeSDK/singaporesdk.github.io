@@ -23,7 +23,7 @@ Ads may also be served through Google's ad partners **Liftoff Monetize (Vungle)*
 - [Unity privacy policy](https://unity.com/legal/privacy-policy)
 
 ## Statistics
-Google Firebase Analytics records how the game is used (for example levels started, won or left), with a random app-instance ID. We do not use it with your advertising ID, and there are no session recordings. These statistics are switched off for players under 16, and in the European Economic Area, the UK and Switzerland. They are kept for up to 14 months.
+Google Firebase Analytics records how the game is used (for example levels started, won or left, and whether Remove Ads was bought), with a random app-instance ID. We do not use it with your advertising ID, and there are no session recordings. These statistics are switched off for players under 16, and in the European Economic Area, the UK and Switzerland. They are kept for up to 14 months.
 
 ## Keeping and deleting data
 Delete the app to remove everything stored on your phone. Because there is no account, we cannot link statistics to your name. To ask about data or request deletion, email us. Google, Liftoff and Unity keep ad data under their own policies.
