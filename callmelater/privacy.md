@@ -4,7 +4,7 @@ title: "CallMeLater – Privacy Policy"
 
 # CallMeLater – Privacy Policy
 
-Last updated: 18 December 2026
+Last updated: 26 December 2026
 
 CallMeLater ("the app", app ID com.singaporesdk.callmelater) is a chat app with scheduled reminder calls. This page explains what data the app uses, why, and your choices.
 
@@ -76,9 +76,13 @@ CallMeLater Plus is a subscription sold by Apple (App Store) or Google (Google P
 
 ## Advertising
 
-From version 1.0.2, CallMeLater shows no ads and contains no advertising SDK.
+From version 1.0.2, CallMeLater shows no ads inside the app.
 
-Older versions (1.0.1 and earlier) could show a small banner ad from Google AdMob, only if you chose ads or "I don't mind" in a question on the Me page (we stored that answer, your app language and phone platform with your account; other users cannot see it). In those versions the Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland those versions ask for consent first (Me → Ad privacy options). Update the app to stop all ads. The app never tracks you across other companies' apps or websites.
+Older versions (1.0.1 and earlier) could show a small banner ad from Google AdMob, only if you chose ads or "I don't mind" in a question on the Me page (we stored that answer, your app language and phone platform with your account; other users cannot see it). In those versions the Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its partners to show and measure ads. Learn more: https://policies.google.com/technologies/partner-sites. In the EEA, the UK and Switzerland those versions ask for consent first (Me → Ad privacy options). Update the app to stop all ads.
+
+## Measuring our own ads (TikTok)
+
+We advertise CallMeLater on TikTok. To know whether those ads lead to installs, newer versions of the app include the TikTok App Events SDK. When you open the app, it sends TikTok events such as "app installed", "app opened" and "opened again the next day", together with technical device information (app version, device model, operating system, language, IP address and, on Android, your device's advertising ID unless you have deleted or limited it in your phone's settings). On iPhone the app does not ask to track you and does not use the advertising identifier (IDFA); installs are counted through Apple's privacy-preserving SKAdNetwork. TikTok uses this only to measure and improve our ads. It never receives your name, phone number, messages, voice recordings, contacts or calls. You can limit it on Android in Settings → Google → Ads (delete advertising ID). Learn more: https://www.tiktok.com/legal/page/row/privacy-policy/en
 
 ## Analytics
 
@@ -102,7 +106,7 @@ The app reads your location only when you tap "I'm here" on a group task, once, 
 
 ## Sharing
 
-We do not sell your data. Data is processed by Google (Firebase; AdMob only in versions before 1.0.2) and by Apple or Google for purchases, only to run the app. For group tasks, the place names you type are looked up with Apple Maps (on iPhone, on your phone) or sent from our server, without your name or number, to OpenStreetMap search (Nominatim, run by the OpenStreetMap Foundation) and Photon (run by komoot). We may disclose data if required by law.
+We do not sell your data. Data is processed by Google (Firebase; AdMob only in versions before 1.0.2), by TikTok (only to measure our own TikTok ads, as described above) and by Apple or Google for purchases. For group tasks, the place names you type are looked up with Apple Maps (on iPhone, on your phone) or sent from our server, without your name or number, to OpenStreetMap search (Nominatim, run by the OpenStreetMap Foundation) and Photon (run by komoot). We may disclose data if required by law.
 
 ## Keeping and deleting data
 
