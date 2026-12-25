@@ -14,7 +14,7 @@ Your level, stars, crumbs, upgrades and settings (language, music, sound) are st
 
 ## Advertising
 
-The game shows ads from Google AdMob: a banner on the home, levels and upgrade screens (never during a level), an occasional full-screen ad between levels (from level 4), and video ads that you choose to watch for a reward: to keep going after a loss, to double the crumbs you earned or to get 60 free crumbs. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
+The game shows ads from Google AdMob: a banner on the home, levels and upgrade screens (never during a level), an occasional full-screen ad between levels or before a retry (from level 4), and video ads that you choose to watch for a reward: to keep going after a loss, to double the crumbs you earned or to get 60 free crumbs. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
 To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data (advertising ID where allowed, approximate location from your IP address, app interactions and diagnostic data) when ads are requested and shown, to show and measure ads:
 
@@ -25,7 +25,7 @@ In the EEA, the UK and Switzerland, the game asks for your consent before showin
 
 ## Analytics
 
-We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take and where they stop) so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
+We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take and where they stop) and to receive technical error messages so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
 
 ## Sharing
 
