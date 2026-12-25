@@ -4,7 +4,7 @@ title: "Wheel of Life – Privacy Policy"
 
 # Wheel of Life – Privacy Policy
 
-Last updated: 23 December 2026
+Last updated: 25 December 2026
 
 Wheel of Life ("the app", app ID com.singaporesdk.wheellife) by SingaporeSDK lets you rate the parts of your life and see them as a wheel. **The app does not collect any data.**
 
@@ -33,6 +33,8 @@ The app may show your phone's own rating window. "More apps" opens our page in t
 ## Deleting your data
 
 In the app, open Settings and tap "Delete everything", or remove the app from your phone. Copies in your phone's own backup are managed in your iCloud or Google settings.
+
+If you used version 1.0.0 (2025) on Android, it could be used with a Google account. To have data from that version deleted, email singaporeSDK@gmail.com.
 
 ## Children
 
