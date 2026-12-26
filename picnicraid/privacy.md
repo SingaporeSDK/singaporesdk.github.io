@@ -10,7 +10,7 @@ Picnic Raid is a free game by SingaporeSDK (app ID com.singaporesdk.picnicraid):
 
 ## Data on your device
 
-Your level, stars, crumbs, upgrades and settings (language, music, sound) are stored only on your phone. No account is needed; signing in to Game Center or Play Games is optional. Your progress is not uploaded, apart from the anonymous usage statistics described under Analytics. Deleting the app deletes this data from your phone. If you use your phone's own backup (such as iCloud or Google's Android backup), that backup may include it.
+Your level, stars, crumbs, upgrades and settings (language, music, sound) are stored only on your phone. No account is needed; signing in to Game Center or Play Games is optional. Your progress is not uploaded, apart from your total stars if you use the leaderboard (see Leaderboard) and the anonymous usage statistics described under Analytics. Deleting the app deletes this data from your phone. If you use your phone's own backup (such as iCloud or Google's Android backup), that backup may include it.
 
 ## Advertising
 
