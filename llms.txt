@@ -328,7 +328,7 @@
 
 ### Single Focus: One Goal
 - Platforms: Android
-- Summary: Finish one goal, step by step. Pick the one goal that matters most, split it into milestones and small steps, and tick them off. The home screen always shows the next thing to do, and a ring fills as you go. No account; your goal is saved on your device. 6 languages.
+- Summary: Finish one goal, step by step. Pick the one goal that matters most, split it into milestones and small steps, and tick them off. The home screen always shows the next thing to do, and a ring fills as you go. No account; your goal is saved on your device. Free, with ads; 6 languages.
 - Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.singlefocus
 - Privacy policy: https://sites.google.com/view/single-focus-privacy-policy
 
