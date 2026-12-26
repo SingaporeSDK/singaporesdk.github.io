@@ -7,7 +7,7 @@
 - Name: Lalit Kumar Verma (publishes as SingaporeSDK; some older apps use the package prefix com.lalitkumarverma)
 - Location: Singapore
 - About the work: hobby projects, built for fun
-- Scope: 20+ products across iOS apps, Android apps, mobile games, a web app and Chrome extensions
+- Scope: 40+ products across iOS apps, Android apps, mobile games, a web app and Chrome extensions
 - Areas of work: iOS and Android development, mobile game design, public API integration (Singapore LTA DataMall), image processing on the web, browser extension development, localisation into up to 19 languages, AdMob monetisation, App Store and Google Play publishing
 - Website: https://singaporesdk.github.io/
 - App Store developer page: https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428
@@ -17,19 +17,19 @@
 ## Games
 
 ### Grow Up Rush
-- Platforms: iOS and Android (iOS App Store id 6839574481; Android package com.lalitkumarverma.growuprush)
+- Platforms: Android (Android package com.lalitkumarverma.growuprush)
 - Genre: casual arcade / racing, life-journey game; free with ads; age 9+
 - Languages: English
 - Summary: The player grows up one race at a time, from a baby crawling for fruit to a grandparent, across 19 life stages, each with several levels ending in a harder one. Each stage is a short one-finger mini-game: feeding as a baby, a bath-time duck race, a kids' running race, a paper plane race through a classroom, kung fu belt tests (break boards with kicks and punches), a bicycle race, a pizza scooter rush, running a car park, 3D chase-camera car races on 6 tracks with 9 cars, a fire truck rescue, a harbour crane stacking containers onto ships, steam and bullet train races, running an airport control tower, a vintage plane race, captaining a jumbo jet, a fighter jet race through a skyscraper city, a Moon buggy race and a final alien attack. Coins unlock cars, ducks and character outfits. No account or sign-in; progress stays on the device; ads by Google AdMob (on Android also Liftoff and Unity Ads).
-- App Store: https://apps.apple.com/app/id6839574481
 - Google Play: https://play.google.com/store/apps/details?id=com.lalitkumarverma.growuprush
 - Privacy policy: https://singaporesdk.github.io/growuprush/privacy.html
 
 ### Lion City Hustle
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.lioncityhustle)
+- Platforms: Android (bundle / package id com.singaporesdk.lioncityhustle)
 - Genre: casual tycoon / life simulation set in Singapore, free with ads
 - Languages: English
 - Summary: The player starts as a food delivery rider in Singapore and works up to tycoon across 8 levels in real places (Punggol, Chinatown, Jurong, Tiong Bahru, Bishan, one-north, Orchard, Marina Bay). Each level is a short mini-game shift: riding deliveries with a dial and brake (stopping at a traffic light), cooking hawker orders, matching stock, seating diners and more. Points buy vans, fleets, cafes, shophouses and towers that earn while away; a skill course at a sound-alike institute unlocks each next level. Life choices change the path: marriage under money pressure, kids versus business, a gold tooth after an accident, plus spend-only fun such as supper with friends, karaoke, soccer and trips around the world. The goal is a bungalow, a fast car, buildings, restaurants and 1 million points.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.lioncityhustle
 - Privacy policy: https://singaporesdk.github.io/lioncityhustle/privacy.html
 
 ### Sleigh Sweep: Gift Plough
@@ -37,23 +37,23 @@
 - Genre: casual physics game, free with ads
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: The player steers a remote-controlled snow plough with an on-screen dial and pushes gifts into the chimney of the matching colour before time runs out. Snowballs grow as they are pushed and give bonus points; coal costs points. A new rule arrives every 4 yards: ice patches, conveyor belts and a snowman, night yards lit only by the drone light with a radar, chimneys that open and close, rooftop blocks, then pairs of rules mixed. Tap-to-use power-ups (Turbo, Magnet blast), upgrades bought with coins, and a daily December calendar door.
+- App Store: https://apps.apple.com/app/id6841391040
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.sleighsweep
 - Privacy policy: https://singaporesdk.github.io/sleighsweep/privacy
 
 ### Mystery Garage: Sort & Tidy
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.mysterygarage)
+- Platforms: Android (bundle / package id com.singaporesdk.mysterygarage)
 - Genre: casual sorting puzzle game, free with ads
 - Languages: English, Chinese (Simplified), Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Korean, Turkish, Vietnamese, Italian, Thai
 - Summary: The player buys a locked storage garage with in-game coins without knowing what is inside, taps the padlock three times to cut it open and tidies the messy pile by sending each item into its matching crate. Items without an open crate wait in a 7-slot tray; if the tray fills up the round is lost (retry, or continue with an optional rewarded ad). A timer counts up for a speed bonus, and hidden treasures add loot value. Profit from each garage buys bigger garages (small, medium, large) with more crates. Magnet and undo helpers cost coins. Works offline; progress is stored on the device; no account or in-app purchases.
-- App Store: https://apps.apple.com/app/id6840983550
 - Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.mysterygarage
 - Privacy policy: https://singaporesdk.github.io/mysterygarage/privacy
 
 ### Vault Spin: Ring Puzzle
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.vaultspin)
+- Platforms: Android (bundle / package id com.singaporesdk.vaultspin)
 - Genre: casual logic puzzle, free with ads
 - Languages: English
 - Summary: Each vault is a different kind of lock, and a new vault starts every 5 levels: rings to spin until every gap lines up under the exit, meshed gears where a small gear turns twice as far as its big partner, number wheels to roll to a code, pipe tiles to turn until water flows from the source to the gem, and lock pins to push until every split sits on the gold line. Twists are added along the way: linked pieces that turn together (pink links turn the other way), x2 pieces, locked pieces that move only through links, reverse spins and a moving exit; later vaults mix every lock and rule. Every tap plays part of a melody that changes each level. Par moves and 3 stars per level; hints show which piece to tap and how many times; undo and retry; plays offline.
-- App Store: https://apps.apple.com/app/id6840868682
 - Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.vaultspin
 - Privacy policy: https://singaporesdk.github.io/vaultspin/privacy
 
@@ -62,16 +62,17 @@
 - Genre: casual one-tap timing / arcade game, free with ads, works offline, no account
 - Languages: English
 - Summary: A little star sits above a stack of spinning rings around a sleeping planet. The player taps when a gap in the current ring is right under the star to drop through it; a tap on a wall costs a heart. Getting through every ring wakes the planet. A tap in the centre of a gap scores a Perfect, and Perfects chain into combos. Levels are endless and grouped into four themed worlds (Night, Sunset, Ocean, Candy) that cycle; every 10th level adds a red boss ring with one small gap that flips direction on each tap. Early levels are gentle; later ones add more rings and gaps, wobbling and reversing rings. After a few misses on the same level the game quietly widens the gaps. Coins, up to three stars per level, unlockable star skins, a level map and a free daily gift. Rewarded ads are optional (slow-motion retry, double coins).
-- Privacy policy: https://singaporesdk.github.io/orbitdrop/privacy.html
 - App Store: https://apps.apple.com/app/id6840594566
 - Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.orbitdrop
+- Privacy policy: https://singaporesdk.github.io/orbitdrop/privacy.html
 
 ### DreamCart: Shopping Simulator
 - Platforms: iOS and Android (bundle / package id com.lalitkumarverma.dreamcart)
-- Store links: https://play.google.com/store/apps/details?id=com.lalitkumarverma.dreamcart and https://apps.apple.com/app/id6840116490
 - Genre: shopping simulation game, free with ads; no real money is used and nothing is shipped
 - Languages: English, Chinese (Simplified), Chinese (Traditional), Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Korean, Turkish, Vietnamese, Italian, Thai
 - Summary: An online-shopping simulator. The player starts with 10,000 free coins and browses 1,500+ fictional products in 26 categories (fashion, bags, shoes, watches, gadgets, beauty, toys, home, Christmas gifts), each drawn in the colour picked. Reviews, flash sales, weekend deals, auctions with last-second snipes and mystery boxes (odds shown). Checkout has delivery choices (instant drone, express, standard, economy), parcel protection and vouchers. Each parcel is tracked through warehouse, sorting, customs and delivery by van, scooter, train, ship, plane, rocket or UFO, with sounds for each vehicle; accidents can mean a refund or free reship. The courier brings the parcel to a bungalow door, the player unboxes it in 3 taps and places it in a Dream House that grows from a Tiny Studio to a Royal Palace. Coins come from daily check-in, a spin wheel, missions and optional ads; coins cannot be bought or cashed out.
+- App Store: https://apps.apple.com/app/id6840116490
+- Google Play: https://play.google.com/store/apps/details?id=com.lalitkumarverma.dreamcart
 - Privacy policy: https://sites.google.com/view/dreamcart-privacy-policy
 
 ### Frontline Defense: Tower War
@@ -79,6 +80,8 @@
 - Genre: tower defense / strategy war game, free with ads (optional rewarded ads for bonus medals)
 - Languages: English, Chinese (Simplified), Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Korean, Turkish, Vietnamese, Italian, Thai
 - Summary: Enemy armies roll out of a mountain tunnel and follow the road; the player places soldiers, tanks, rocket launchers and anti-air guns beside it and stops every wave before it reaches the base. Enemies include infantry, fast jeeps, armoured tanks, attack helicopters, fighter jets and huge boss tanks. 16 missions across 4 fronts (desert canyons, green forest, snowfields and a two-road city), then endless Survival. Each unit upgrades up to 3 ranks in battle; medals buy permanent power, extra cash, extra lives and a stronger air strike in the Armory. Defences carry over between missions on the same front. Camera switches between a classic top view and a 3D view; 2x/3x speed, daily gift, plays offline.
+- App Store: https://apps.apple.com/app/id6840900527
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.frontlinedefense
 - Privacy policy: https://singaporesdk.github.io/frontlinedefense/privacy.html
 
 ### Koi Drift: Pond Puzzle
@@ -87,6 +90,7 @@
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: Each koi swims the way its head faces; tap them in the right order to swim every fish out of the pond without bumping another fish (3 hearts). Long winding eels and lily pads block the way. On shark ponds one to three sharks wander the pond and eat every fish in their path, so the player digs out the glowing gold koi before a shark gets there. Pond creatures change the puzzle: a frog hops between lily pads, a turtle crawls back and forth, a crab grabs a koi until tapped away, and an octopus squirts ink and jumps elsewhere when tapped. Daily pond with streak rewards, up to 3 stars per pond, hints, calm music that turns tense when a shark is near. Optional rewarded ads give an extra heart, double coins or a hint.
 - App Store: https://apps.apple.com/app/id6841969865
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.koidrift
 - Privacy policy: https://singaporesdk.github.io/koidrift/privacy.html
 
 ### Spice Twist: Jar Sort Puzzle
@@ -115,6 +119,7 @@
 - Genre: casual push-your-luck diving game, free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: A pearl diver goes down the sea floor one row at a time. Each row holds 4 clams; the player opens one to dive 1 m deeper and finds a pearl, a golden pearl (every 7th row), an air bubble (+3 air), sand or an eel (-1 heart). Each row shows how many eels hide in it and some clams are already open a crack. Every row costs 1 air; the player can surface at any time to bank the pearls carried (plus a depth bonus), but blacking out from no air or no hearts drops half of them. Every 10 m a rock shelf gives +2 air and a choice of gift (Shell Armor, Lucky Lens, Big Lungs, Pearl Magnet, Heart Kelp). Pearls buy gear upgrades (Air Tank, Sonar, Tough Suit, Lucky Charm). A seeded Daily Dive with a streak, best-depth record, and optional rewarded ads to keep diving after a blackout or double the pearls from a dive.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.clamdive
 - Privacy policy: https://singaporesdk.github.io/clamdive/privacy.html
 
 ### Rain Garden
@@ -122,6 +127,7 @@
 - Genre: casual idle garden game (drop-and-bounce plus merge), free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: Tap the sky to make it rain; a cloud also drips on its own. Each raindrop bounces down through a board of leaves, gaining value on every leaf it touches, and lands in one of five planters that pay x1, x2, x4, x2 or x1, with a "thirsty" planter paying double. The water grows plants: daisies, tomatoes, sunflowers (water their neighbours), strawberries (always return a seed), lotus, pumpkins, cherry and mango trees and a rare golden apple. Harvests pay coins and seeds and grow a big tree through 6 stages, each with a reward; a full-grown tree opens the next of five gardens (Rain Garden, Lotus Pond, Cherry Hill, Mango Grove, Golden Orchard), each with its own scenery, planters, wildlife sounds and music. Buy and merge leaves (levels 1-8), upgrade the cloud and drop size, catch a passing bee for a free seed, and fill a seed book. Optional rewarded ads start a 30-second Monsoon storm or double the coins earned while away.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.raingarden
 - Privacy policy: https://singaporesdk.github.io/raingarden/privacy.html
 
 ### Twinkle Tangle
@@ -129,13 +135,16 @@
 - Genre: calm untangle logic puzzle (planarity), free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: Fairy-light wires hang between bulbs. The player drags bulbs until no wires cross; crossing wires glow red and a knot counter falls with a rising chime. With zero knots every string lights up in colour and the bulbs glide into a hidden picture (diamond, sailboat, envelope, star, Christmas tree, heart, bell, gift, moon, house, fish, snowman, candle, crown, kite), which is added to the "My Light Show" album. 40 levels grow from 5 to 24 bulbs; from level 10 gold bulbs are nailed down and the player must build around them. Stars depend on moves versus par. A Daily Tangle with a streak, an optional rewarded-ad hint that moves the most tangled bulb home.
+- App Store: https://apps.apple.com/app/id6844680246
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.twinkletangle
 - Privacy policy: https://singaporesdk.github.io/twinkletangle/privacy.html
 
 ### Stitch Hoop: Picture Cross
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.stitchhoop)
+- Platforms: Android (bundle / package id com.singaporesdk.stitchhoop)
 - Genre: picture logic puzzle (nonogram / picross family), free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: A cross-stitch take on nonograms. The numbers beside each row and column say how many stitches sit together; tap or swipe to stitch and mark empty cloth with a cross. Each stitch shows its real thread colour, so the picture grows as you solve, and finished pictures are sewn into a quilt collection. 154 hand-made pictures from 5x5 to 10x10 (animals, food, festivals and Singapore touches like kopi and kaya toast), every one solvable by pure line logic, gentle mistake-free first hoops, 3 threads per picture, hints, endless bonus motifs and a daily hoop with streaks.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.stitchhoop
 - Privacy policy: https://singaporesdk.github.io/stitchhoop/privacy.html
 
 ### Lapis Stack: Cake Tower
@@ -146,69 +155,121 @@
 - Privacy policy: https://singaporesdk.github.io/lapisstack/privacy.html
 
 ### Cube Coach: Step Solver
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.cubecoach)
+- Platforms: Android (bundle / package id com.singaporesdk.cubecoach)
 - Genre: utility / puzzle-cube solver, free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: Solves a scrambled 3x3 or 2x2 puzzle cube. The user paints each side on a large tappable grid; for every side the app says how to hold the cube (which centre colour faces you and which is on top) and shows coloured bars with the neighbouring stickers, plus a live 3D preview. A check finds mistakes and names them precisely (wrong colour count, impossible corner or edge, twisted corner, flipped edge, swapped pieces) and highlights where. The solution (about 20 turns for 3x3 via a two-phase solver, the optimal 11 or fewer for 2x2) plays on an animated 3D cube with an arrow on the turning side, the camera turning to show hidden sides, and every move in plain words ("Right side up"); next, back, replay, auto-play, three speeds. Also a speed timer (scrambles, best, average of 5 and 12) and a moves guide for cube notation. Interactive how-to on first start.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.cubecoach
 - Privacy policy: https://singaporesdk.github.io/cubecoach/privacy.html
 
 ### MakerLink: ESP32 & Arduino
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.makerlink)
+- Platforms: Android (bundle / package id com.singaporesdk.makerlink)
 - Genre: utility / electronics and STEM tool for students, free with ads, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: Connects a phone to ESP32 and Arduino boards for school and group projects. Links: Bluetooth Low Energy (ESP32 Nordic UART service, HM-10 / AT-09 FFE0/FFE1 modules, any writable characteristic), classic Bluetooth serial for HC-05 / HC-06 / ESP32 BluetoothSerial (Android only; iPhone does not allow it), Wi-Fi via HTTP (GET /send?msg=) or WebSocket including the ESP32's own hotspot at 192.168.4.1, and a built-in demo board that answers without hardware. Send typed text or four editable quick buttons; replies appear as a chat; line ending none / LF / CR+LF. Scans QR codes and barcodes (camera, or type / paste) and reads Wi-Fi, links, contacts (vCard / MECARD), email, SMS, phone, places, events, JSON, EAN / UPC with GS1 country and check digit, and ISBN; sends the whole code, one field, or everything as JSON. The app title, subtitle and colour on the main screen can be renamed so a group can present it as its own project. Includes ready Arduino sketches (ESP32 BLE, ESP32 classic Bluetooth, ESP32 Wi-Fi, Arduino Uno/Nano + HC-05) with a Copy button, and an interactive how-to.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.makerlink
 - Privacy policy: https://singaporesdk.github.io/makerlink/privacy.html
 
 ### Color City
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.colorcity)
+- Platforms: Android (bundle / package id com.singaporesdk.colorcity)
 - Genre: paint-by-number / colour-by-number relaxing game, free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: Line-art pictures of Singapore with a number in every area. Pick a colour from the palette, tap its numbers to fill them, pinch to zoom into small areas; each colour shows a progress ring and the picture comes to life when every number is filled. 300 pictures in 15 districts (Marina Bay, Heartlands, MRT Rides, Chinatown, Changi Airport, Gardens by the Bay, Hawker Treats, Little India, Sentosa, Civic District, Kampong Glam, Orchard Road, Nature Trails, East Coast, City Lights), mixing landmarks (Merlion, Marina Bay Sands, Singapore Flyer, Esplanade, Supertrees, Jewel, Sultan Mosque, temple gopuram, HDB blocks, dragon playground) with local vehicles and food (yellow taxis, double-decker buses, MRT trains, trishaws, ice-cream carts, kopi and kaya toast, ice kachang, satay, laksa, durian). Day, sunset, dawn and night versions, mystery pictures and big pictures; finish 5 pictures to open the next district. Interactive how-to-play, hints (rewarded ad for more).
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.colorcity
 - Privacy policy: https://singaporesdk.github.io/colorcity/privacy.html
 
 ### Reef Census: Logic Puzzle
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.reefcensus)
+- Platforms: Android (bundle / package id com.singaporesdk.reefcensus)
 - Genre: logic puzzle (star-battle / "queens" family), free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: A grid of coloured coral patches. The player places exactly one fish in every row, every column and every coral patch, and no two fish may touch, not even diagonally. Tap once to mark a cell with a cross, twice to place a fish, swipe to mark many cells; conflicts glow red. Every patch has its own species (clownfish, crab, octopus, turtle...). 60 levels from 4x4 to 9x9, each checked to have exactly one solution, "training fins" auto-marking on the first 10 levels, a daily 7x7 reef with streaks, hints that first remove a wrong fish, undo and stars.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.reefcensus
 - Privacy policy: https://singaporesdk.github.io/reefcensus/privacy.html
 
 ### Colors of Singapore
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.colorsofsingapore)
+- Platforms: Android (bundle / package id com.singaporesdk.colorsofsingapore)
 - Genre: colour-by-number / pixel-art painting game, free with ads, works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: 50 hand-made pixel pictures of Singapore landmarks, food, transport and nature (Merlion, Singapore Flyer, Marina Bay Sands, MRT train, yellow taxi, HDB block, dragon playground, chilli crab, roti prata, ice kachang, Changi, Jewel and more). Pick a colour and tap or swipe its numbered cells; pinch to zoom. Tools: bucket fills a patch, bomb paints a square, hint finds a missing cell. Finishing a picture unlocks the next. Every picture can be saved as a printable A4 PDF: the numbered grid, a small colour reference picture and a colour key, so it can be coloured at home with real pencils or crayons. Interactive how-to-play at the start.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.colorsofsingapore
 - Privacy policy: https://singaporesdk.github.io/colorsofsingapore/privacy.html
 
 ### Mahjong Hand Doctor (麻将手牌医生：学打麻将 / 麻將手牌醫生：學打麻將)
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.mahjongdoctor)
+- Platforms: iOS (bundle / package id com.singaporesdk.mahjongdoctor)
 - Genre: mahjong puzzle / learn-mahjong game, free and ad-supported (banner, between-level and optional rewarded ads), optional in-app purchases (one-time Remove ads, hint packs), works offline, no account; not real-money gambling
 - Languages: Chinese (Simplified), Chinese (Traditional), English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Tamil
 - Summary: A level-based puzzle that teaches real (simplified, 13-tile, no scoring) mahjong. Each level is a "patient" with a sick hand: each turn a tile arrives and the player taps one tile to discard, aiming for 4 sets (chows or pungs) + 1 pair within a draw limit. The doctor's X-ray groups the hand into sets, pairs and almost-sets and shows "tiles away"; hints show the best discard. New rules every 2-3 levels (bamboo, characters, runs-only, triples-only, seven pairs, one-suit hands, Pung! calls, power cuts, glass wall, quick hands, flipped table, gold-dragon bosses). 50 handcrafted levels, a daily puzzle and an endless ward. Optional classic tiles (Chinese numerals over 萬, 東南西北, 中發白), on by default for Chinese players. Interactive how-to with a practice discard. Mandarin-first: real mahjong terms (顺子/刻子/将/碰/听牌/自摸), auto-detects Traditional for Taiwan, Hong Kong and Macau.
+- App Store: https://apps.apple.com/app/id6850045708
 - Privacy policy: https://singaporesdk.github.io/mahjongdoctor/privacy.html
 
 ### Ghost Line
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.ghostline)
+- Platforms: iOS (bundle / package id com.singaporesdk.ghostline)
 - Genre: physics puzzle / draw-a-line game, free and ad-supported (banner, between-level and optional rewarded ads), optional in-app purchases (one-time Remove ads, coin packs), works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Chinese (Traditional), Tamil
 - Summary: Draw one line with your finger; when you lift it the ball drops and rolls along the line into the cup. A computer-generated "ghost" ball rolls a winning path beside your ball to race, and using less ink earns more stars. 50 levels with something new every few levels: big and tiny cups, two balls at once, sliding and spinning spikes, trampolines, portals, strong headwinds, moving platforms and cups, mirror and upside-down gravity, power cuts. No level can be passed without drawing. Smart help gives a small nudge after repeated fails (never in the daily challenge); continue, hint and skip are optional rewarded ads. Interactive how-to at the start.
+- App Store: https://apps.apple.com/app/id6850152791
 - Privacy policy: https://singaporesdk.github.io/ghostline/privacy.html
 
 ### Odd Couple: Pair Puzzle
-- Platforms: iOS and Android (bundle / package id com.singaporesdk.oddcouple)
+- Platforms: iOS (bundle / package id com.singaporesdk.oddcouple)
 - Genre: association / pairs tile puzzle, free and ad-supported (banner, between-level and optional rewarded ads), optional in-app purchases (one-time Remove ads, coin packs), works offline, no account
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: Layered tiles show everyday things. Tap two that belong together (lock and key, salt and pepper, sock and shoe) and they fly into a small tray and pop as a couple. Only uncovered tiles can be picked, and the tray fills up if you pick tiles whose partner you can't reach. Some tiles are odd ones with no partner and some come in threes. 50 levels on board shapes such as hearts, flowers, butterflies and hourglasses, a daily challenge with streaks, hints, coins and the Pip and Bo mascots in a soft dusk colour scheme. Interactive how-to at the start.
+- App Store: https://apps.apple.com/app/id6850217048
 - Privacy policy: https://singaporesdk.github.io/oddcouple/privacy.html
+
+### Arrow Pop: Archery Shooter
+- Platforms: iOS and Android
+- Summary: Aim, release, pop the targets. Touch to aim, let go to shoot. Pop every target and stay away from the bombs across 50 levels, from a balloon meadow to a dragon's lair, with gravity, wind, mirrors, portals and moving bows along the way. Free, with ads.
+- App Store: https://apps.apple.com/app/id6839997882
+- Google Play: https://play.google.com/store/apps/details?id=com.lalitkumarverma.arrowpop
+- Privacy policy: https://sites.google.com/view/arrowpop-game
+
+### Tricky Prank Puzzles
+- Platforms: iOS and Android
+- Summary: Prank the boss, think sideways. 50 one-screen brain teasers where the obvious answer is wrong. Drag the word out of the question, move the shelf instead of yourself, or wait instead of pressing the button. Hints when you are stuck. Free, with ads.
+- App Store: https://apps.apple.com/app/id6840264308
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.trickypranks
+- Privacy policy: https://singaporesdk.github.io/trickypranks/privacy
+
+### Going Viral: Office Pranks
+- Platforms: Android
+- Summary: Prank the office, don't get caught. Your best buddy is filming and the boss is watching. Smash printers, prank coworkers, hide in boxes and talk your way out when you are caught, over 10 crazy office days in 3D with 5 camera views. Free, with ads.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.goingviral
+- Privacy policy: https://singaporesdk.github.io/goingviral/privacy
+
+### Singapore Bus Driving Sim
+- Platforms: Android
+- Summary: Drive a 3D bus across Singapore. Pick up passengers on 14 scenic routes based on real Singapore roads, from Marina Bay and Orchard to Sentosa. Stop in the yellow box, open the doors, and keep under the speed limit by day, at sunset, in rain or at night. 6 buses; 17 languages. Free, with ads.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.singaporebus
+- Privacy policy: https://singaporesdk.github.io/singaporebus/privacy
+
+### Forgebots: Build & Battle
+- Platforms: iOS
+- Summary: Build robots, lead an army. Drag heads, arms, wings and weapons together to make your own robot or alien, then lead its army down Monster Road: pick the better gate, clash with enemies and dodge the boss at the end. 200 ready-made monsters to start from. Free, with ads and an optional unlock; 18 languages.
+- App Store: https://apps.apple.com/app/id6850546814
+- Privacy policy: https://singaporesdk.github.io/forgebots/privacy
+
+### Trap Lane: Troll Platformer
+- Platforms: iOS
+- Summary: Run, jump, trust nothing. A cute platformer where the level lies: floors vanish, ceilings fall and the door runs away. Learn the trick, laugh and beat it on the next try. 30 levels plus 30 hard ones, and a new trap every day. Free, with ads; 18 languages; works offline.
+- App Store: https://apps.apple.com/app/id6850750030
+- Privacy policy: https://singaporesdk.github.io/traplane/privacy
+
+### Night Market Rush: Food Merge
+- Platforms: iOS
+- Summary: Merge, cook and serve fast. Run a Singapore night market food truck. Tap your stoves, merge two of the same into a better dish, and serve teh tarik, satay and laksa before the clock runs out. 5 markets, 20 dishes and a daily rush. Free, with ads; 18 languages; works offline.
+- App Store: https://apps.apple.com/app/id6851611876
+- Privacy policy: https://singaporesdk.github.io/nightmarketrush/privacy
 
 ## Apps
 
 ### BUS KAKI (Google Play name: SG BUS for Everyone)
-- Platforms: iOS and Android (Android package com.singaporesdk.buskaki; iOS App Store id 6747693856)
+- Platforms: iOS and Android (Android package com.singaporesdk.sgbus; iOS App Store id 6747693856)
 - Category: travel / public transport, Singapore
 - Summary: Real-time bus arrivals for every Singapore bus stop, nearest-stop auto-detect, route maps with live bus positions, and a Dynamic Island Live Activity on iPhone. Uses the public LTA DataMall API.
 - App Store: https://apps.apple.com/app/id6747693856
-- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.buskaki
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.sgbus
 - Privacy policy: https://sites.google.com/view/bus-kaki-privacy/sg-bus-for-everyone
 
 ### CountEveryPenny
@@ -216,7 +277,6 @@
 - Category: finance / expense tracker, free with ads
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: An expense tracker that looks like an old handwritten expense notebook: ruled paper, a red margin and handwriting. Each entry is an amount plus a few words, with a category picked in one tap (guessed from English words). Entries are written day by day under the month, with search and a month switcher, and the bottom of the page always shows the total spent (plus income and net) for what is on screen, underlined twice like a hand-added sum. Monthly or weekly PDF reports with category breakdown can be shared. 32 currencies including Tanzanian Shilling (TZS). No account or sign-in; entries stay on the device; ads by Google AdMob.
-- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.spendle
 - Privacy policy: https://singaporesdk.github.io/counteverypenny/privacy.html
 
 ### Unpack
@@ -231,6 +291,8 @@
 - Category: communication / productivity; free with a small banner ad, optional CallMeLater Plus subscription (US$0.99/month or US$7.99/year: 100 calls a day, calendar calls, no ads)
 - Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil
 - Summary: A chat app with scheduled reminder calls. People sign in with their phone number, add contacts who must accept them, and chat with text, voice notes and stickers (cute profile icons, custom chat backgrounds). Any chat or contact can be sent a reminder call: type a message that a chosen voice reads aloud, or record one in your own voice, pick the time and repeat (once, daily, weekdays, weekly, monthly). At that time the person's phone rings with a full-screen call they can answer, replay or decline. Calls to yourself work as personal reminders. Calendar calls read the phone's calendar and ring before chosen events or any event containing "#call". Built-in abuse limits (consent, daily call caps per sender and receiver, quiet hours, link blocking in calls, reporting and blocking) keep it spam-free.
+- App Store: https://apps.apple.com/app/id6845065695
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.callmelater
 - Privacy policy: https://singaporesdk.github.io/callmelater/privacy.html
 - Terms: https://singaporesdk.github.io/callmelater/terms.html
 - User guide: https://singaporesdk.github.io/callmelater/guide-android.html (Android), https://singaporesdk.github.io/callmelater/guide-iphone.html (iPhone)
@@ -250,6 +312,24 @@
 - Summary: A guide for Singapore parents through Primary 1 registration, the PSLE and Secondary 1 posting. It lists last year's cut-off points (COP) for 139 secondary schools by Posting Group, marks each choice Safe, Close or Reach against a child's PSLE score, and checks a "My 6" choice list against MOE advice (enough safe schools, affiliation first, all 6 used). It explains PSLE terms (AL, Posting Groups, COP, G1/G2/G3, tie-breakers, DSA, IP, SEC) in plain words with diagrams, maps every pathway from Primary school to university that a score opens, and shows nearby primary and secondary schools with distance, P1 1 km / 2 km bands and estimated travel time (location stays on the phone). A parent forum (phone-number login to post; reading is open) has thumbs up/down, reporting and human review, plus a tuition and enrichment directory. Not affiliated with MOE; data from MOE and data.gov.sg.
 - Privacy policy: https://singaporesdk.github.io/schoolpathsg/privacy.html
 - Terms: https://singaporesdk.github.io/schoolpathsg/terms.html
+
+### Lunar Sync: Moon & Mood
+- Platforms: Android
+- Summary: Moon phases, festivals and a mood journal. See the moon as it is today or on any date, with a countdown to the next full or new moon, moonrise and moonset for your city, eclipses and supermoons through 2040, and lunar festival dates. Log your mood in three taps and compare it across moon phases. No account; your journal stays on your phone.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.lunarsync
+- Privacy policy: https://singaporesdk.github.io/lunarsync/privacy
+
+### Wheel of Life: Balance Check
+- Platforms: Android
+- Summary: See your life, take one step. Drag each slice to show how full that part of life feels, watch your wheel roll (uneven wheels bump along), then pick one small step to do next. Check in again later and compare then and now. No ads, no account, works offline; 17 languages.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.wheellife
+- Privacy policy: https://singaporesdk.github.io/wheeloflife/privacy
+
+### Single Focus: One Goal
+- Platforms: Android
+- Summary: Finish one goal, step by step. Pick the one goal that matters most, split it into milestones and small steps, and tick them off. The home screen always shows the next thing to do, and a ring fills as you go. No account; your goal is saved on your device. 6 languages.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.singlefocus
+- Privacy policy: https://sites.google.com/view/single-focus-privacy-policy
 
 ## Web apps
 
