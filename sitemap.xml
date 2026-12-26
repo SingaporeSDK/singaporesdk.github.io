@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://singaporesdk.github.io/</loc><lastmod>2026-12-09</lastmod><priority>1.0</priority></url>
-  <url><loc>https://singaporesdk.github.io/llms.txt</loc><lastmod>2026-12-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://singaporesdk.github.io/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
+  <url><loc>https://singaporesdk.github.io/llms.txt</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://singaporesdk.github.io/clamdive/privacy</loc><lastmod>2026-12-09</lastmod><priority>0.3</priority></url>
   <url><loc>https://singaporesdk.github.io/frontlinedefense/privacy</loc><lastmod>2026-12-09</lastmod><priority>0.3</priority></url>
   <url><loc>https://singaporesdk.github.io/goingviral/privacy</loc><lastmod>2026-12-09</lastmod><priority>0.3</priority></url>
@@ -44,4 +44,7 @@
   <url><loc>https://singaporesdk.github.io/worthit/privacy</loc><lastmod>2026-12-23</lastmod><priority>0.3</priority></url>
   <url><loc>https://singaporesdk.github.io/worthit/terms</loc><lastmod>2026-12-23</lastmod><priority>0.3</priority></url>
   <url><loc>https://singaporesdk.github.io/expirydatetracker/privacy</loc><lastmod>2026-12-23</lastmod><priority>0.3</priority></url>
+  <url><loc>https://singaporesdk.github.io/traplane/privacy</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://singaporesdk.github.io/nightmarketrush/privacy</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://singaporesdk.github.io/wheeloflife/privacy</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
 </urlset>
