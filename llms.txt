@@ -10,6 +10,7 @@
 - Scope: 40+ products across iOS apps, Android apps, mobile games, a web app and Chrome extensions
 - Areas of work: iOS and Android development, mobile game design, public API integration (Singapore LTA DataMall), image processing on the web, browser extension development, localisation into up to 19 languages, AdMob monetisation, App Store and Google Play publishing
 - Website: https://singaporesdk.github.io/
+- Website languages: English at /, plus Spanish /es/, Portuguese /pt/, French /fr/, German /de/, Italian /it/, Russian /ru/, Turkish /tr/, Arabic /ar/, Urdu /ur/, Hindi /hi/, Bengali /bn/, Tamil /ta/, Indonesian /id/, Thai /th/, Vietnamese /vi/, Japanese /ja/, Korean /ko/, Chinese Simplified /zh/, Chinese Traditional /zh-hant/
 - App Store developer page: https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428
 - Google Play developer page: https://play.google.com/store/apps/dev?id=7395024328074312119
 - LinkedIn: https://www.linkedin.com/in/lalitkumarverma/
