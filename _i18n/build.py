@@ -25,7 +25,7 @@ LANGS = {
 FACTS = {
     'buskaki': '', 'expirydatetracker': '', 'passportphoto': '', 'pinned-tabs-keeper': '', 'cookiemaster': '',
     'counteverypenny': 'N', 'unpack': 'f a O', 'callmelater': '17', 'cubecoach': 'F 17 O', 'makerlink': 'F 17',
-    'lunarsync': 'N', 'wheeloflife': 'a N 17 O', 'singlefocus': 'N 6', 'growuprush': 'F', 'sleighsweep': 'F 17',
+    'lunarsync': 'N', 'wheeloflife': 'a N 17 O', 'singlefocus': 'F N 6', 'growuprush': 'F', 'sleighsweep': 'F 17',
     'lioncityhustle': 'F', 'mysterygarage': 'F 18', 'vaultspin': 'F', 'orbitdrop': 'F O', 'dreamcart': 'F 19',
     'frontlinedefense': 'F 18', 'mahjongdoctor': 'F P 18 O', 'ghostline': 'F P 18 O', 'oddcouple': 'F P 17 O',
     'arrowpop': 'F', 'trickypranks': 'F', 'goingviral': 'F', 'singaporebus': 'F 17', 'forgebots': 'F P 18',
