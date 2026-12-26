@@ -119,6 +119,11 @@
       display: flex;
       flex-direction: column;
     }
+
+    .card-video { position: relative; margin: 18px auto 4px; width: 100%; max-width: 240px; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: #0d1020; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+    .card-video video { width: 100%; height: 100%; object-fit: cover; display: block; cursor: pointer; }
+    .vsound { position: absolute; right: 10px; bottom: 10px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(0,0,0,.55); color: #fff; font-size: 18px; cursor: pointer; }
+    .vsound:active { transform: scale(.92); }
     .card:hover {
       border-color: var(--accent);
       transform: translateY(-2px);
@@ -1369,6 +1374,10 @@
                 <div class="card-tagline">Push gifts into the right chimney</div>
               </div>
             </div>
+            <div class="card-video">
+              <video src="assets/video/sleighsweep.mp4" poster="assets/video/sleighsweep.jpg" muted loop playsinline preload="none" aria-label="Sleigh Sweep: Gift Plough gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
+            </div>
             <p class="card-desc">
               Steer a remote snow plough with an on-screen dial and shove each
               gift into the chimney of the same colour. A new rule every 4
@@ -1476,6 +1485,10 @@
                 <div class="card-tagline">One-tap ring timing game</div>
               </div>
             </div>
+            <div class="card-video">
+              <video src="assets/video/orbitdrop.mp4" poster="assets/video/orbitdrop.jpg" muted loop playsinline preload="none" aria-label="Orbit Drop: Wake the Planet gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
+            </div>
             <p class="card-desc">
               A little star sits above spinning rings. Tap when a gap is right
               under it to drop through, and wake the sleepy planet at the
@@ -1530,6 +1543,10 @@
                 <div class="card-tagline">Hold the line against tanks and jets</div>
               </div>
             </div>
+            <div class="card-video">
+              <video src="assets/video/frontlinedefense.mp4" poster="assets/video/frontlinedefense.jpg" muted loop playsinline preload="none" aria-label="Frontline Defense: Tower War gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
+            </div>
             <p class="card-desc">
               A tower defense war game: place soldiers, tanks, rocket
               launchers and anti-air guns along the road and stop enemy
@@ -1557,6 +1574,10 @@
                 <h3 class="card-name">Koi Drift: Pond Puzzle</h3>
                 <div class="card-tagline">Free the koi, save the gold koi</div>
               </div>
+            </div>
+            <div class="card-video">
+              <video src="assets/video/koidrift.mp4" poster="assets/video/koidrift.jpg" muted loop playsinline preload="none" aria-label="Koi Drift: Pond Puzzle gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
             </div>
             <p class="card-desc">
               Every koi swims the way it faces: tap them in the right order to
@@ -1637,6 +1658,10 @@
                 <div class="card-tagline">Follow the numbers, stitch the picture</div>
               </div>
             </div>
+            <div class="card-video">
+              <video src="assets/video/stitchhoop.mp4" poster="assets/video/stitchhoop.jpg" muted loop playsinline preload="none" aria-label="Stitch Hoop: Picture Cross gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
+            </div>
             <p class="card-desc">
               A cosy cross-stitch picture puzzle (nonogram family): the numbers
               beside each row and column tell you how many stitches sit
@@ -1674,6 +1699,10 @@
                 <h3 class="card-name">Color City</h3>
                 <div class="card-tagline">Paint Singapore, number by number</div>
               </div>
+            </div>
+            <div class="card-video">
+              <video src="assets/video/colorcity.mp4" poster="assets/video/colorcity.jpg" muted loop playsinline preload="none" aria-label="Color City gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
             </div>
             <p class="card-desc">
               A relaxing paint-by-number game: pick a colour, tap its numbers
@@ -1714,6 +1743,10 @@
                 <div class="card-tagline">One fish per row, column and coral</div>
               </div>
             </div>
+            <div class="card-video">
+              <video src="assets/video/reefcensus.mp4" poster="assets/video/reefcensus.jpg" muted loop playsinline preload="none" aria-label="Reef Census: Logic Puzzle gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
+            </div>
             <p class="card-desc">
               A calm logic puzzle on a coral reef: place exactly one fish in
               every row, column and coral patch, and fish never touch, not even
@@ -1732,6 +1765,10 @@
                 <h3 class="card-name">Clam Dive</h3>
                 <div class="card-tagline">Pick a clam, dodge the eels, surface rich</div>
               </div>
+            </div>
+            <div class="card-video">
+              <video src="assets/video/clamdive.mp4" poster="assets/video/clamdive.jpg" muted loop playsinline preload="none" aria-label="Clam Dive gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
             </div>
             <p class="card-desc">
               A push-your-luck pearl dive: pick 1 of 4 clams per row, watch
@@ -1769,6 +1806,10 @@
                 <div class="card-tagline">Untangle the lights, reveal a picture</div>
               </div>
             </div>
+            <div class="card-video">
+              <video src="assets/video/twinkletangle.mp4" poster="assets/video/twinkletangle.jpg" muted loop playsinline preload="none" aria-label="Twinkle Tangle gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
+            </div>
             <p class="card-desc">
               Drag the bulbs until no fairy-light wires cross. Solve a level
               and the strings light up and glide into a hidden picture. 40
@@ -1786,6 +1827,10 @@
                 <h3 class="card-name">Mahjong Hand Doctor</h3>
                 <div class="card-tagline">麻将手牌医生 · 学打麻将 — learn real mahjong by playing</div>
               </div>
+            </div>
+            <div class="card-video">
+              <video src="assets/video/mahjongdoctor.mp4" poster="assets/video/mahjongdoctor.jpg" muted loop playsinline preload="none" aria-label="Mahjong Hand Doctor gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
             </div>
             <p class="card-desc">
               Every level is a patient with a sick mahjong hand: draw one tile,
@@ -1810,6 +1855,10 @@
                 <div class="card-tagline">Draw it. Roll it. Beat the ghost.</div>
               </div>
             </div>
+            <div class="card-video">
+              <video src="assets/video/ghostline.mp4" poster="assets/video/ghostline.jpg" muted loop playsinline preload="none" aria-label="Ghost Line gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
+            </div>
             <p class="card-desc">
               Draw one line and lift your finger: the ball rolls along it into
               the cup while a ghost ball races you along a winning path.
@@ -1831,6 +1880,10 @@
                 <h3 class="card-name">Odd Couple: Pair Puzzle</h3>
                 <div class="card-tagline">Pairs that belong. Leave the odd ones out.</div>
               </div>
+            </div>
+            <div class="card-video">
+              <video src="assets/video/oddcouple.mp4" poster="assets/video/oddcouple.jpg" muted loop playsinline preload="none" aria-label="Odd Couple: Pair Puzzle gameplay video"></video>
+              <button class="vsound" type="button" aria-label="Turn sound on">🔇</button>
             </div>
             <p class="card-desc">
               Tap two tiles that belong together, like a lock and its key, and
@@ -1946,6 +1999,30 @@
         document.getElementById('visits').hidden = false;
       })
       .catch(function () {});
+  </script>
+
+  <script>
+    // Product videos: play (muted) only while on screen; tap the video or the speaker for sound.
+    (function () {
+      var vids = document.querySelectorAll('.card-video video');
+      var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting && !calm) { v.preload = 'auto'; v.play().catch(function () {}); } else { v.pause(); }
+        });
+      }, { threshold: 0.5 }) : null;
+      vids.forEach(function (v) {
+        var b = v.parentNode.querySelector('.vsound');
+        function sound() {
+          vids.forEach(function (o) { if (o !== v) { o.muted = true; var ob = o.parentNode.querySelector('.vsound'); ob.textContent = '🔇'; ob.setAttribute('aria-label', 'Turn sound on'); } });
+          v.muted = !v.muted; if (!v.muted) v.play().catch(function () {});
+          b.textContent = v.muted ? '🔇' : '🔊'; b.setAttribute('aria-label', v.muted ? 'Turn sound on' : 'Turn sound off');
+        }
+        b.addEventListener('click', sound); v.addEventListener('click', sound);
+        if (io) io.observe(v);
+      });
+    })();
   </script>
 </body>
 </html>
