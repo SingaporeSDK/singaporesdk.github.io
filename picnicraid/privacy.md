@@ -4,13 +4,13 @@ title: "Picnic Raid – Privacy Policy"
 
 # Picnic Raid – Privacy Policy
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
 Picnic Raid is a free game by SingaporeSDK (app ID com.singaporesdk.picnicraid): pour a stream of ants through gates and raid the picnic basket. This page explains what data the game uses.
 
 ## Data on your device
 
-Your level, stars, crumbs, upgrades and settings (language, music, sound) are stored only on your phone. There is no account and no sign-in. Your progress is not uploaded, apart from the anonymous usage statistics described under Analytics. Deleting the app deletes this data from your phone. If you use your phone's own backup (such as iCloud), that backup may include it.
+Your level, stars, crumbs, upgrades and settings (language, music, sound) are stored only on your phone. No account is needed; signing in to Game Center or Play Games is optional. Your progress is not uploaded, apart from the anonymous usage statistics described under Analytics. Deleting the app deletes this data from your phone. If you use your phone's own backup (such as iCloud or Google's Android backup), that backup may include it.
 
 ## Advertising
 
@@ -21,7 +21,11 @@ To fill more ad requests, AdMob may also serve ads through these ad networks (Ad
 - Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
 - Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
-In the EEA, the UK and Switzerland, the game asks for your consent before showing personalised ads. You can change your choice at any time in Settings → Privacy choices. The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised.
+In the EEA, the UK and Switzerland, the game asks for your consent before showing personalised ads. You can change your choice at any time in Settings → Privacy choices. The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised. On Android, the ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
+
+## Leaderboard
+
+Versions of the game that have a leaderboard use Apple Game Center (iPhone and iPad) or Google Play Games (Android). If you are signed in there, your total number of stars and your player profile (name and picture you chose there) are sent to Apple or Google and can be seen by other players. We receive no email address. If you are not signed in, nothing is sent and the game plays normally. You can manage or delete this data in your Game Center or Play Games settings. Policies: https://www.apple.com/legal/privacy/ and https://policies.google.com/privacy
 
 ## Analytics
 
