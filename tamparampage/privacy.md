@@ -10,7 +10,7 @@ Tampa Rampage is a free game by SingaporeSDK (app ID com.singaporesdk.tamparampa
 
 ## Data on your device
 
-Your levels, coins, vehicles, weapons and settings (music, sound) are stored only on your phone. No account is needed; signing in to Game Center is optional. Your progress is not uploaded, apart from the number of races you have won if the leaderboard is switched on (see Leaderboard) and the anonymous usage statistics described under Analytics. Deleting the app deletes this data from your phone. If you use your phone's own backup (such as iCloud or Google's Android backup), that backup may include it.
+Your levels, coins, vehicles, weapons and settings (music, sound) are stored only on your phone. No account is needed. Your progress is not uploaded, apart from the number of races you have won if the leaderboard is switched on (see Leaderboard) and the anonymous usage statistics described under Analytics. Deleting the app deletes this data from your phone. If you use your phone's own backup (such as iCloud or Google's Android backup), that backup may include it.
 
 ## Advertising
 
@@ -26,8 +26,6 @@ In the EEA, the UK and Switzerland, the game asks for your consent before showin
 ## Leaderboard
 
 Versions of the game that have a leaderboard keep one shared list of the number of races won. While it is switched on, the game sends our server your score and a random number made on your phone. Our server turns that number into a scrambled ID and gives you a made-up nickname that other players can see. We never receive your name, email address or advertising ID. Your internet address is used only for a short time, in the server's working memory, to stop abuse, and is not saved with your score. To remove your score, open the leaderboard and press "Delete my score". The server runs on Google Firebase in the United States.
-
-On iPhone and iPad, if you are signed in to Apple Game Center, your number of races won and your Game Center profile are also shown there. You can manage that data in your Game Center settings: https://www.apple.com/legal/privacy/
 
 ## Analytics
 
