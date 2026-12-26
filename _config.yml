@@ -1,2 +1,5 @@
 # GitHub Pages (Jekyll): publish .well-known (app links for CallMeLater's My QR codes)
 include: [".well-known"]
+
+# Not part of the published site
+exclude: ["CLAUDE.md"]

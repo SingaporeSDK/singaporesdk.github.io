@@ -1,0 +1,74 @@
+@read|Bu sayfayı Türkçe oku →
+@title|SingaporeSDK: Lalit Kumar Verma'nın uygulamaları, oyunları ve araçları
+@meta|SingaporeSDK, Lalit Kumar Verma'nın Singapur'daki hobi projesi: eğlence için yapılmış uygulamalar, oyunlar, bir web uygulaması ve Chrome uzantıları.
+@h1|Küçük ve kullanışlı araçlar/*Singapur*'dan
+@tag|Günlük hayat için uygulamalar, oyunlar, web uygulamaları ve tarayıcı uzantıları. Singapur'da hobi olarak yapıldı.
+@about|Hakkında
+@p1|SingaporeSDK, Lalit Kumar Verma'nın Singapur'daki hobi projesidir. Bu uygulamaları, oyunları ve araçları boş zamanında, eğlence için yapıyor.
+@p2|iOS ve Android uygulamaları, 19 dile kadar çevrilmiş oyunlar, LTA DataMall API'sini kullanan bir Singapur otobüs uygulaması, bir vesikalık fotoğraf web uygulaması ve Chrome uzantıları var.
+@allios|App Store'daki tüm uygulamalar
+@allplay|Google Play'deki tüm uygulamalar
+@apps|Mobil uygulamalar
+@games|Oyunlar
+@web|Web uygulamaları
+@chrome|Chrome uzantıları
+@privacy|Gizlilik
+@terms|Koşullar
+@open|PassportPhoto.shop'u aç
+@F|Ücretsiz, reklamlı
+@f|Ücretsiz
+@a|Reklamsız
+@N|Hesap gerekmez
+@P|İsteğe bağlı satın alma
+@O|Çevrimdışı çalışır
+@L|{n} dil
+@built|Dr. Lalit Kumar Verma tarafından Singapur'da yapıldı
+@contact|İletişim
+@visits|ziyaret · çerez yok
+@soundon|Sesi aç
+@soundoff|Sesi kapat
+@video|video
+@language|Dil
+buskaki|Singapur otobüs varışları, gerçek zamanlı|Singapur'daki her durak için canlı varışlar, en yakın durağı otomatik bulma, haritada canlı otobüs konumları ve iPhone'da Canlı Etkinlik. Herkese açık LTA DataMall API'sini kullanır.
+counteverypenny|Canlı toplamlı, eski usul bir harcama defteri|Harcamalarını el yazısı bir deftere benzeyen sayfaya yaz ve ayın toplamının birikmesini izle. Kayıtlarda ara, PDF raporları paylaş. 32 para birimi. Veriler telefonunda kalır.
+unpack|ZIP, RAR, 7z ve tar dosyalarını açar|Bir arşiv seç, İndirilenler klasörüne çıkarılsın; parolalı veya çok parçalı olsa bile. Hiç izin istemez.
+callmelater|Sohbet ve planlı hatırlatma aramaları|Ailen ve arkadaşlarınla sohbet et, sonra doğru anda telefonlarını çaldıran ve hatırlatmanı sesli okuyan ya da kendi sesini çalan bir arama planla. Takvim aramaları etkinliklerden önce çalar. Ücretsiz, isteğe bağlı Plus planı.
+cubecoach|3x3 veya 2x2 küpü adım adım çöz|Küpünün renklerini boya, uygulama hataları göstersin, sonra animasyonlu 3D dönüşlerle kısa çözümü izle. Kronometre ve hamle rehberi var.
+makerlink|Telefonundan ESP32 veya Arduino ile konuş|Okul projeleri için: BLE, HC-05 Bluetooth (Android) veya Wi-Fi ile bağlan, mesaj ve komut gönder, QR kod ve barkod tara. Hazır ESP32 ve Arduino kodu ile donanımsız denemek için demo kartı dahil.
+expirydatetracker|Süresi dolmadan hatırlatır|Gıda, ilaç ve pasaportların son tarihlerini tek listede tut. Tarihi doldurmak için fotoğrafını çek ve zamanında hatırlatma al. Denemesi ücretsiz, isteğe bağlı yıllık Premium planı.
+lunarsync|Ay evreleri, bayramlar ve ruh hali günlüğü|Bugünün ya da istediğin tarihin ayı, sonraki dolunay veya yeni aya geri sayım, şehrin için ay doğuşu ve batışı, 2040'a kadar tutulmalar ve süper aylar, ay takvimi bayramları. Ruh halini üç dokunuşla kaydet. Günlük telefonunda kalır.
+wheeloflife|Hayatına bak, bir adım at|Hayatının o bölümünün ne kadar dolu olduğunu göstermek için her dilimi sürükle, çarkının dönüşünü izle ve küçük bir adım seç. Sonra tekrar gel ve karşılaştır.
+singlefocus|Tek bir hedefi adım adım bitir|En önemli hedefi seç, aşamalara ve küçük adımlara böl, tamamladıkça işaretle. Ana ekran hep sıradaki adımı gösterir. Her şey cihazında saklanır.
+growuprush|Koca bir ömür boyunca yarış|Emekleyen bebekten büyükanne ya da büyükbabaya 19 yaşam evresinde büyü. Her biri kısa bir mini oyun: ördek yarışı, kung fu, arabalar, trenler, jetler ve Ay'da uzaylı saldırısı.
+sleighsweep|Hediyeleri doğru bacaya it|Kar küreme aracını sür ve her hediyeyi aynı renkteki bacaya it. Her 4 bölümde yeni bir kural: buz, taşıma bantları, gece radarı, süreli bacalar.
+lioncityhustle|Kuryelikten Singapur patronluğuna|Punggol'da yemek kuryesi olarak başla, Singapur'un gerçek yerlerinde 8 işte yüksel ve Marina Bay'de borsaya kadar çık. Beceri öğren, minibüs, kafe ve kule al, 1.000.000 puana ulaş.
+mysterygarage|Kilitli garajı al, dağınıklığı topla|İçinde ne olduğunu bilmeden bir garaj al, asma kilidi kes ve tepsi dolmadan her eşyayı doğru kasaya yerleştir. Hazine bul, daha büyük garajlar al.
+vaultspin|Beş tür kilit, bir mücevher|Her kasa farklı bir kilit: halkaları hizala, dişlileri birleştir, sayıları çevir, boruları döndür, pimleri it. Her 5 bölümde yeni kasa, her dokunuşta müzik.
+orbitdrop|Tek dokunuşluk halka oyunu|Boşluk küçük yıldızın altına gelince dokun, dönen halkaların arasından düş ve uykucu gezegeni uyandır. Dört dünya, her 10 bölümde patron halka ve günlük hediye.
+dreamcart|Bütün gün oyun parasıyla alışveriş|10.000 ücretsiz jetonla başla, 1.500'den fazla hayal ürünü arasından seç, flaş indirimleri ve açık artırmaları yakala, kargolarını izle ve Hayal Evi'nde aç. Asla gerçek para yok.
+frontlinedefense|Tanklara ve jetlere karşı hattı koru|Yol boyunca asker, tank, roketatar ve uçaksavar yerleştir, düşman ordularını üssüne ulaşmadan durdur. 4 cephede 16 görev ve sonsuz Hayatta Kalma modu.
+koidrift|Koi balıklarını kurtar, altın koiyi koru|Her koi baktığı yöne yüzer: göleti boşaltmak için doğru sırayla dokun. Altın koiyi köpek balıklarından önce çıkar. Kurbağalar, kaplumbağalar, yengeçler ve bir ahtapot her göleti değiştirir.
+spicetwist|Kavanozları çevir, her rafa tek baharat|Bir düğmeyi çevirerek etrafındaki dört kavanozu döndür; her rafta tek baharat kalsın. 120'den fazla bölüm, paslı düğmeler, günlük bulmaca ve ipuçları.
+lostfound|Her kayıp eşyayı kutusuna gönder|Kayıp eşyalara dokun, doğru kutuya düşsün. Kutu henüz yok mu? Küçük bir rafta bekler, o yüzden plan yap. Günlük kutu ve ipuçları.
+trishawsprint|GO'da başla, yeşilde vites değiştir|Renkli dükkân evleri sokağında tek dokunuşluk 200 m yarış. Yeşil ışıkta kalk, ibre yeşil bölgedeyken vites değiştir, 11 rakibi geç ve üç tekerlekli bisikletini geliştir.
+stitchhoop|Sayıları izle, resmi işle|Kanaviçe nonogram bulmacası: sayılar kaç dikişin yan yana olduğunu söyler. Doğru kareleri işle, resim ortaya çıksın. 5x5'ten 10x10'a 154 resim ve günlük kasnak.
+lapisstack|Dokun, üst üste koy, siparişi tamamla|Kueh lapis pastasının her katını düşürmek için dokun; taşan kısım kesilir. Kötü hamurdan kaçın, 40 siparişi tamamla ve sonsuz modda oyna.
+colorcity|Singapur'u sayılarla boya|Bir renk seç, sayılarına dokun ve Singapur'un canlanışını izle. 15 bölgede 300 resim: Marina Bay, Chinatown, Changi, Sentosa ve dahası.
+colorsofsingapore|Singapur'u ekranda veya kâğıtta boya|50 piksel resim: Merlion, MRT, sarı taksi, acılı yengeç ve dahası. Dokunarak sayılarla boya ya da resmi renk anahtarıyla yazdırıp evde boya.
+reefcensus|Her satır, sütun ve mercana bir balık|Her satıra, sütuna ve mercan alanına tam olarak bir balık yerleştir; balıklar çaprazda bile birbirine değmez. 4x4'ten 9x9'a tek çözümlü 60 resif ve günlük resif.
+clamdive|İstiridye seç, yılan balığından kaç, zengin çık|Her sırada 4 istiridyeden 1'ini seç, havana dikkat et, yılan balıklarından kaç ve incilerini korumak için yüzeye çık. Ekipman yükseltmeleri ve günlük dalış.
+raingarden|Yağmur yağdır, bahçe büyüt|Gökyüzüne dokun, damlaların yapraklardan sekip saksılara düşmesini izle. Beş temalı bahçede papatya, bal kabağı ve mango ağacı yetiştir.
+twinkletangle|Işıkları çöz, resmi ortaya çıkar|Hiçbir kablo kesişmeyene kadar ampulleri sürükle; ışıklar parlar ve gizli bir resme dönüşür. 40 bölüm, günlük bulmaca ve toplanacak 15 resim.
+mahjongdoctor|Gerçek mahjongu oynayarak öğren|Her bölüm, mahjong eli hastalanmış bir hasta: bir taş çek, birini at, hamleler bitmeden 4 set ve 1 çift kur. Röntgen görünümü ve ipuçları kuralları öğretir. 50 bölüm, günlük bulmaca ve sonsuz mod.
+ghostline|Çiz. Yuvarla. Hayaleti yen.|Bir çizgi çiz, top üzerinden bardağa yuvarlansın, hayalet top da seninle yarışsın. Dikenli, trambolinli, portallı ve rüzgârlı 50 fizik bölümü ve günlük görev.
+oddcouple|Çiftleri eşle, tek kalanları bırak|Kilit ve anahtar gibi birbirine ait iki taşa dokun. Tepsi küçük, o yüzden plan yap; bazı taşların eşi yok. 50 bölüm ve günlük görev.
+arrowpop|Nişan al, bırak, hedefleri vur|Nişan almak için dokun, atmak için bırak. Bütün hedefleri vur, bombalardan kaçın. Balon çayırından ejderha inine 50 bölüm; yer çekimi, rüzgâr, aynalar ve portallar.
+trickypranks|Patrona şaka yap, farklı düşün|Bariz cevabın yanlış olduğu tek ekranlık 50 zekâ oyunu. Kendini değil rafı oynat ya da düğmeye basmak yerine bekle. Takılırsan ipucu var.
+goingviral|Ofiste şaka yap, yakalanma|En iyi arkadaşın çekiyor, patron izliyor. Yazıcıları parçala, iş arkadaşlarına şaka yap, kutulara saklan ve 10 çılgın 3D ofis gününde bahaneler uydur.
+singaporebus|Singapur'da 3D otobüs sür|Marina Bay'den Sentosa'ya, gerçek Singapur yollarına dayanan 14 hatta yolcu al. Gündüz, yağmurda veya gece hız sınırına uy. 6 otobüs.
+forgebots|Robot yap, ordu yönet|Kafa, kol, kanat ve silahları birleştirip kendi robotunu ya da uzaylını yap, ordusunu yönet, daha iyi kapıyı seç ve patronu yen. Başlamak için 200 hazır canavar.
+traplane|Koş, zıpla, hiçbir şeye güvenme|Bölüm yalan söylüyor: zemin kaybolur, tavan düşer, kapı kaçar. Numarayı öğren, gül ve bir sonraki denemede geç. 30 bölüm, 30 zor bölüm ve her gün yeni bir tuzak.
+nightmarketrush|Birleştir, pişir, hızlı servis et|Singapur gece pazarında bir yemek arabası işlet. Aynı iki yemeği daha iyisine dönüştür; teh tarik, satay ve laksayı zamanında servis et. 5 pazar, 20 yemek ve günlük görev.
+passportphoto|Tek tıkla pasaport ve vize fotoğrafı|Bir selfie yükle, 57 ülkeden herhangi birinin kurallarına uygun fotoğraf al. Arka plan otomatik silinir, ölçü tamdır, 600 DPI baskıya hazırdır.
+pinned-tabs-keeper|Tüm pencerelerde sabit sekmeleri geri getir|Tüm pencerelerdeki sabitlenmiş sekmeleri hatırlar ve Chrome açılınca geri yükler.
+cookiemaster|Çerez bildirimlerini otomatik reddet|Çerez pencerelerini otomatik kapatır, yalnızca gerekli çerezleri tutar.

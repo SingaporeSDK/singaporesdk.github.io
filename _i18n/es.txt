@@ -1,0 +1,74 @@
+@read|Leer esta página en español →
+@title|SingaporeSDK: apps, juegos y herramientas de Lalit Kumar Verma
+@meta|SingaporeSDK es el proyecto personal de Lalit Kumar Verma en Singapur: apps, juegos, una web app y extensiones de Chrome, hechos por diversión.
+@h1|Herramientas pequeñas y útiles/hechas en *Singapur*
+@tag|Apps, juegos, web apps y extensiones para el día a día, hechos por afición en Singapur.
+@about|Acerca de
+@p1|SingaporeSDK es el proyecto personal de Lalit Kumar Verma en Singapur. Crea estas apps, juegos y herramientas en su tiempo libre, por diversión.
+@p2|Hay apps para iOS y Android, juegos casuales en hasta 19 idiomas, una app de llegadas de autobuses de Singapur basada en la API LTA DataMall, una web de fotos de pasaporte y extensiones de Chrome.
+@allios|Todas las apps en App Store
+@allplay|Todas las apps en Google Play
+@apps|Apps móviles
+@games|Juegos
+@web|Web apps
+@chrome|Extensiones de Chrome
+@privacy|Privacidad
+@terms|Condiciones
+@open|Abrir PassportPhoto.shop
+@F|Gratis, con anuncios
+@f|Gratis
+@a|Sin anuncios
+@N|Sin cuenta
+@P|Compras opcionales
+@O|Funciona sin conexión
+@L|{n} idiomas
+@built|Creado por el Dr. Lalit Kumar Verma en Singapur
+@contact|Contacto
+@visits|visitas · sin cookies
+@soundon|Activar sonido
+@soundoff|Desactivar sonido
+@video|vídeo
+@language|Idioma
+buskaki|Llegadas de autobuses de Singapur en tiempo real|Llegadas en vivo de todas las paradas de Singapur, detección de la parada más cercana, posición de los autobuses en el mapa y Actividad en directo en iPhone. Usa la API pública LTA DataMall.
+counteverypenny|Una libreta de gastos a la antigua con total en vivo|Anota tus gastos en una página que parece una libreta escrita a mano y mira cómo crece el total del mes. Busca apuntes y comparte informes en PDF. 32 monedas. Tus datos se quedan en tu teléfono.
+unpack|Abre archivos ZIP, RAR, 7z y tar|Elige un archivo y se extrae en tu carpeta de Descargas, incluso si tiene contraseña o varias partes. No pide permisos.
+callmelater|Chat y llamadas de recordatorio programadas|Chatea con familia y amigos y programa una llamada que suena en su teléfono a la hora justa y lee tu recordatorio en voz alta o reproduce tu propia voz. Las llamadas de calendario te avisan antes de cada evento. Gratis, con plan Plus opcional.
+cubecoach|Resuelve un cubo 3x3 o 2x2 paso a paso|Pinta los colores de tu cubo, la app te señala los errores y luego sigues una solución corta con giros 3D animados. Incluye cronómetro y guía de movimientos.
+makerlink|Habla con tu ESP32 o Arduino desde el teléfono|Para proyectos escolares: conéctate por BLE, Bluetooth HC-05 (Android) o Wi-Fi, envía mensajes y comandos y escanea códigos QR y de barras. Incluye código para ESP32 y Arduino y una placa de demostración para probar sin hardware.
+expirydatetracker|Avisos antes de que algo caduque|Guarda en una sola lista las fechas de caducidad de alimentos, medicinas y pasaportes. Haz una foto de la fecha para rellenarla y recibe un aviso a tiempo. Prueba gratis, con plan Premium anual opcional.
+lunarsync|Fases lunares, festivales y diario de ánimo|La luna de hoy o de cualquier fecha, cuenta atrás para la próxima luna llena o nueva, salida y puesta de la luna en tu ciudad, eclipses y superlunas hasta 2040 y festivales lunares. Anota tu ánimo en tres toques. El diario se queda en tu teléfono.
+wheeloflife|Mira tu vida, da un paso|Arrastra cada porción para mostrar cómo de llena sientes esa parte de tu vida, mira rodar tu rueda y elige un pequeño paso. Vuelve más tarde y compara.
+singlefocus|Termina una meta, paso a paso|Elige la meta que más importa, divídela en hitos y pasos pequeños y ve marcándolos. La pantalla de inicio siempre muestra el siguiente paso. Todo se guarda en tu dispositivo.
+growuprush|Corre a través de toda una vida|Crece desde un bebé que gatea hasta ser abuelo en 19 etapas, cada una con un minijuego corto: carreras de patos, kung fu, coches, trenes, aviones y un ataque alienígena en la Luna.
+sleighsweep|Empuja los regalos a la chimenea correcta|Conduce un quitanieves y empuja cada regalo a la chimenea de su color. Una regla nueva cada 4 niveles: hielo, cintas transportadoras, radar nocturno y chimeneas con tiempo.
+lioncityhustle|De repartidor a magnate de Singapur|Empieza como repartidor de comida en Punggol y asciende por 8 trabajos en lugares reales de Singapur, hasta operar en bolsa en Marina Bay. Aprende habilidades, compra furgonetas, cafés y torres y llega a 1.000.000 de puntos.
+mysterygarage|Compra un garaje cerrado y ordena el desastre|Compra un garaje sin saber qué hay dentro, corta el candado y pon cada objeto en su caja antes de que se llene la bandeja. Encuentra tesoros y compra garajes más grandes.
+vaultspin|Cinco tipos de cerradura, una gema|Cada bóveda es una cerradura distinta: alinea anillos, encaja engranajes, gira números, conecta tuberías y empuja pernos. Una bóveda nueva cada 5 niveles, y cada toque suena a música.
+orbitdrop|Juego de anillos de un solo toque|Toca cuando el hueco quede bajo la estrellita para caer entre los anillos y despertar al planeta dormido. Cuatro mundos, un anillo jefe cada 10 niveles y un regalo diario.
+dreamcart|Compra todo el día con monedas ficticias|Empieza con 10.000 monedas gratis y elige entre más de 1.500 productos de ensueño, aprovecha ofertas y subastas, sigue tus paquetes y ábrelos en tu Casa de Ensueño. Nunca se usa dinero real.
+frontlinedefense|Resiste contra tanques y aviones|Coloca soldados, tanques, lanzacohetes y cañones antiaéreos junto al camino y detén a los ejércitos enemigos antes de que lleguen a tu base. 16 misiones en 4 frentes y modo Supervivencia sin fin.
+koidrift|Libera a los koi, salva al koi dorado|Cada koi nada hacia donde mira: tócalos en el orden correcto para vaciar el estanque. Saca al koi dorado antes de que lleguen los tiburones. Ranas, tortugas, cangrejos y un pulpo cambian cada estanque.
+spicetwist|Gira los frascos: una especia por estante|Gira un mando para rotar los cuatro frascos que lo rodean hasta que cada estante tenga una sola especia. Más de 120 niveles, mandos oxidados, reto diario y pistas.
+lostfound|Devuelve cada objeto a su caja|Toca los objetos perdidos para enviarlos a su caja. ¿Aún no hay caja? Esperan en un estante pequeño, así que planifica. Caja diaria y pistas.
+trishawsprint|Sal en el GO, cambia en verde|Una carrera de 200 m con un solo toque en una calle colorida de shophouses. Arranca con la luz verde, cambia de marcha cuando la aguja llegue a la zona verde, vence a 11 rivales y mejora tu trishaw.
+stitchhoop|Sigue los números, borda la imagen|Un nonograma de punto de cruz: los números indican cuántas puntadas van juntas. Borda las casillas correctas y aparece la imagen. 154 imágenes de 5x5 a 10x10 y un bastidor diario.
+lapisstack|Toca, apila y completa el pedido|Toca para soltar cada capa de pastel kueh lapis; lo que sobresale se corta. Evita la masa mala, completa 40 pedidos y juega sin fin.
+colorcity|Pinta Singapur número a número|Elige un color, toca sus números y mira cómo Singapur cobra vida. 300 imágenes en 15 distritos: Marina Bay, Chinatown, Changi, Sentosa y más.
+colorsofsingapore|Pinta Singapur en pantalla o en papel|50 imágenes de píxeles: el Merlion, el MRT, el taxi amarillo, el cangrejo al chile y más. Pinta por números con toques o imprime la imagen con su guía de colores y píntala en casa.
+reefcensus|Un pez por fila, columna y coral|Coloca un solo pez en cada fila, columna y zona de coral, sin que se toquen ni en diagonal. 60 arrecifes de 4x4 a 9x9, cada uno con una única solución, y uno diario.
+clamdive|Elige una almeja, esquiva anguilas, sube rico|Elige 1 de 4 almejas por fila, vigila el aire, esquiva las anguilas y sube para guardar tus perlas. Mejoras de equipo e inmersión diaria.
+raingarden|Haz llover y cultiva un jardín|Toca el cielo y mira las gotas rebotar en las hojas hasta las macetas. Cultiva margaritas, calabazas y mangos en cinco jardines temáticos.
+twinkletangle|Desenreda las luces, descubre la imagen|Arrastra las bombillas hasta que no se cruce ningún cable; las luces brillan y forman una imagen oculta. 40 niveles, reto diario y 15 imágenes para coleccionar.
+mahjongdoctor|Aprende mahjong de verdad jugando|Cada nivel es un paciente con una mano de mahjong enferma: roba una ficha, descarta otra y forma 4 grupos y 1 pareja antes de quedarte sin turnos. La vista de rayos X y las pistas te enseñan las reglas. 50 niveles, reto diario y modo sin fin.
+ghostline|Dibuja. Rueda. Vence al fantasma.|Dibuja una línea y la bola rueda por ella hasta la copa mientras una bola fantasma compite contigo. 50 niveles de física con pinchos, trampolines, portales y viento, y un reto diario.
+oddcouple|Une las parejas y deja las sobrantes|Toca dos fichas que van juntas, como un candado y su llave. La bandeja es pequeña, así que planifica; algunas fichas no tienen pareja. 50 niveles y reto diario.
+arrowpop|Apunta, suelta y revienta los blancos|Toca para apuntar y suelta para disparar. Revienta todos los blancos y evita las bombas. 50 niveles, de un prado con globos a la guarida de un dragón, con gravedad, viento, espejos y portales.
+trickypranks|Gasta bromas al jefe, piensa diferente|50 acertijos de una sola pantalla en los que la respuesta obvia es falsa. Mueve el estante en vez de moverte tú, o espera en vez de pulsar. Hay pistas si te atascas.
+goingviral|Bromea en la oficina sin que te pillen|Tu mejor amigo graba y el jefe vigila. Rompe impresoras, gasta bromas a tus compañeros, escóndete en cajas e inventa excusas durante 10 días locos de oficina en 3D.
+singaporebus|Conduce un autobús 3D por Singapur|Recoge pasajeros en 14 rutas basadas en calles reales de Singapur, de Marina Bay a Sentosa. Respeta el límite de velocidad de día, con lluvia o de noche. 6 autobuses.
+forgebots|Construye robots, dirige un ejército|Une cabezas, brazos, alas y armas para crear tu propio robot o alienígena, dirige su ejército, elige la mejor puerta y vence al jefe. 200 monstruos listos para empezar.
+traplane|Corre, salta, no te fíes de nada|El nivel miente: el suelo desaparece, el techo cae y la puerta huye. Aprende el truco, ríete y supéralo a la próxima. 30 niveles más 30 difíciles, y una trampa nueva cada día.
+nightmarketrush|Combina, cocina y sirve rápido|Lleva un puesto de comida en un mercado nocturno de Singapur. Combina dos platos iguales en uno mejor y sirve teh tarik, satay y laksa a tiempo. 5 mercados, 20 platos y reto diario.
+passportphoto|Fotos de pasaporte y visado en un clic|Sube un selfi y obtén una foto que cumple los requisitos de 57 países. Quita el fondo, ajusta el tamaño exacto y la deja lista para imprimir a 600 DPI.
+pinned-tabs-keeper|Recupera las pestañas fijadas de todas las ventanas|Recuerda las pestañas fijadas de todas las ventanas y las restaura al iniciar Chrome.
+cookiemaster|Rechaza los avisos de cookies|Cierra automáticamente los avisos de cookies y conserva solo las necesarias.

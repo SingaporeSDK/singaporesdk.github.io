@@ -1,0 +1,74 @@
+@read|Baca halaman ini dalam Bahasa Indonesia →
+@title|SingaporeSDK: aplikasi, game, dan alat karya Lalit Kumar Verma
+@meta|SingaporeSDK adalah proyek hobi Lalit Kumar Verma di Singapura: aplikasi, game, aplikasi web, dan ekstensi Chrome yang dibuat untuk bersenang-senang.
+@h1|Alat kecil yang berguna/dibuat di *Singapura*
+@tag|Aplikasi, game, aplikasi web, dan ekstensi browser untuk sehari-hari, dibuat sebagai hobi di Singapura.
+@about|Tentang
+@p1|SingaporeSDK adalah proyek hobi Lalit Kumar Verma di Singapura. Ia membuat aplikasi, game, dan alat ini di waktu luang, untuk bersenang-senang.
+@p2|Ada aplikasi iOS dan Android, game santai dalam hingga 19 bahasa, aplikasi kedatangan bus Singapura berbasis API LTA DataMall, aplikasi web pasfoto, dan ekstensi Chrome.
+@allios|Semua aplikasi di App Store
+@allplay|Semua aplikasi di Google Play
+@apps|Aplikasi seluler
+@games|Game
+@web|Aplikasi web
+@chrome|Ekstensi Chrome
+@privacy|Privasi
+@terms|Ketentuan
+@open|Buka PassportPhoto.shop
+@F|Gratis, dengan iklan
+@f|Gratis
+@a|Tanpa iklan
+@N|Tanpa akun
+@P|Pembelian opsional
+@O|Bisa offline
+@L|{n} bahasa
+@built|Dibuat oleh Dr. Lalit Kumar Verma di Singapura
+@contact|Kontak
+@visits|kunjungan · tanpa cookie
+@soundon|Nyalakan suara
+@soundoff|Matikan suara
+@video|video
+@language|Bahasa
+buskaki|Kedatangan bus Singapura secara real-time|Kedatangan langsung di setiap halte Singapura, deteksi otomatis halte terdekat, posisi bus di peta, dan Aktivitas Langsung di iPhone. Memakai API publik LTA DataMall.
+counteverypenny|Buku pengeluaran gaya lama dengan total langsung|Tulis pengeluaran di halaman yang mirip buku tulisan tangan dan lihat total bulan ini bertambah. Cari catatan dan bagikan laporan PDF. 32 mata uang. Data tetap di ponselmu.
+unpack|Buka file ZIP, RAR, 7z, dan tar|Pilih arsip dan isinya diekstrak ke folder Download, termasuk yang berkata sandi atau terbagi beberapa bagian. Tidak meminta izin apa pun.
+callmelater|Chat dan panggilan pengingat terjadwal|Chat dengan keluarga dan teman, lalu jadwalkan panggilan yang berdering di ponsel mereka pada waktu yang tepat dan membacakan pengingatmu atau memutar suaramu sendiri. Panggilan kalender berdering sebelum acara. Gratis, paket Plus opsional.
+cubecoach|Selesaikan kubus 3x3 atau 2x2 langkah demi langkah|Warnai sisi kubusmu, aplikasi menunjukkan kesalahan, lalu ikuti solusi singkat dengan putaran 3D animasi. Ada pengatur waktu dan panduan gerakan.
+makerlink|Bicara dengan ESP32 atau Arduino dari ponsel|Untuk proyek sekolah: hubungkan lewat BLE, Bluetooth HC-05 (Android), atau Wi-Fi, kirim pesan dan perintah, pindai kode QR dan barcode. Ada kode ESP32 dan Arduino siap pakai serta papan demo untuk mencoba tanpa perangkat.
+expirydatetracker|Pengingat sebelum kedaluwarsa|Simpan tanggal kedaluwarsa makanan, obat, dan paspor dalam satu daftar. Foto tanggalnya untuk mengisi dan dapatkan pengingat tepat waktu. Bisa dicoba gratis, paket Premium tahunan opsional.
+lunarsync|Fase bulan, perayaan, dan jurnal suasana hati|Bulan hari ini atau tanggal mana pun, hitung mundur ke purnama atau bulan baru berikutnya, terbit dan terbenam bulan di kotamu, gerhana dan supermoon hingga 2040, serta perayaan lunar. Catat suasana hati dengan tiga ketukan. Jurnal tetap di ponselmu.
+wheeloflife|Lihat hidupmu, ambil satu langkah|Geser tiap potongan untuk menunjukkan seberapa penuh bagian hidup itu terasa, lihat rodamu menggelinding, lalu pilih satu langkah kecil. Kembali nanti dan bandingkan.
+singlefocus|Selesaikan satu tujuan, langkah demi langkah|Pilih tujuan yang paling penting, bagi menjadi tahap dan langkah kecil, lalu centang satu per satu. Layar utama selalu menampilkan langkah berikutnya. Semua tersimpan di perangkatmu.
+growuprush|Berlari melewati seumur hidup|Tumbuh dari bayi yang merangkak hingga kakek-nenek lewat 19 tahap hidup, masing-masing game mini singkat: balap bebek, kung fu, mobil, kereta, jet, dan serangan alien di Bulan.
+sleighsweep|Dorong hadiah ke cerobong yang tepat|Kendalikan mobil pembersih salju dan dorong tiap hadiah ke cerobong berwarna sama. Aturan baru tiap 4 level: es, ban berjalan, radar malam, dan cerobong berwaktu.
+lioncityhustle|Dari kurir makanan jadi taipan Singapura|Mulai sebagai kurir makanan di Punggol dan naik lewat 8 pekerjaan di tempat nyata Singapura, hingga trading di Marina Bay. Pelajari keahlian, beli van, kafe, dan menara, raih 1.000.000 poin.
+mysterygarage|Beli garasi terkunci, rapikan isinya|Beli garasi tanpa tahu isinya, potong gemboknya, dan masukkan tiap barang ke peti yang cocok sebelum baki penuh. Temukan harta dan beli garasi yang lebih besar.
+vaultspin|Lima jenis kunci, satu permata|Tiap brankas punya kunci berbeda: sejajarkan cincin, pasangkan roda gigi, putar angka, sambungkan pipa, dorong pin. Brankas baru tiap 5 level, dan setiap ketukan berbunyi musik.
+orbitdrop|Game cincin satu ketukan|Ketuk saat celah tepat di bawah bintang kecil untuk jatuh melewati cincin berputar dan membangunkan planet yang tidur. Empat dunia, cincin bos tiap 10 level, dan hadiah harian.
+dreamcart|Belanja seharian dengan koin mainan|Mulai dengan 10.000 koin gratis dan pilih dari 1.500+ produk impian, kejar flash sale dan lelang, lacak paket, lalu buka di Rumah Impianmu. Tidak pernah memakai uang sungguhan.
+frontlinedefense|Tahan serangan tank dan jet|Tempatkan tentara, tank, peluncur roket, dan meriam antipesawat di sepanjang jalan dan hentikan pasukan musuh sebelum mencapai markas. 16 misi di 4 front dan mode Bertahan tanpa akhir.
+koidrift|Bebaskan koi, selamatkan koi emas|Tiap koi berenang ke arah hadapnya: ketuk dengan urutan yang benar untuk mengosongkan kolam. Keluarkan koi emas sebelum hiu datang. Katak, kura-kura, kepiting, dan gurita mengubah tiap kolam.
+spicetwist|Putar stoples, satu bumbu per rak|Putar kenop agar empat stoples di sekelilingnya berputar, sampai tiap rak berisi satu bumbu. 120+ level, kenop berkarat, tantangan harian, dan petunjuk.
+lostfound|Kembalikan tiap barang ke kotaknya|Ketuk barang hilang agar jatuh ke kotak yang cocok. Belum ada kotaknya? Barang menunggu di rak kecil, jadi rencanakan. Kotak harian dan petunjuk.
+trishawsprint|Melaju saat GO, pindah gigi di hijau|Balapan 200 m satu ketukan di jalan ruko warna-warni. Melaju saat lampu hijau, pindah gigi saat jarum di zona hijau, kalahkan 11 lawan, dan tingkatkan becakmu.
+stitchhoop|Ikuti angka, sulam gambarnya|Teka-teki nonogram kristik: angka menunjukkan berapa jahitan yang berdampingan. Sulam kotak yang benar dan gambar pun muncul. 154 gambar dari 5x5 hingga 10x10 dan satu gambar harian.
+lapisstack|Ketuk, tumpuk, penuhi pesanan|Ketuk untuk menjatuhkan tiap lapisan kue lapis; yang menonjol akan terpotong. Hindari adonan buruk, penuhi 40 pesanan, dan mainkan mode tanpa akhir.
+colorcity|Warnai Singapura, angka demi angka|Pilih warna, ketuk angkanya, dan lihat Singapura menjadi hidup. 300 gambar di 15 distrik: Marina Bay, Chinatown, Changi, Sentosa, dan lainnya.
+colorsofsingapore|Warnai Singapura di layar atau kertas|50 gambar piksel: Merlion, MRT, taksi kuning, kepiting cabai, dan lainnya. Warnai sesuai angka dengan ketukan, atau cetak gambar beserta kunci warna dan warnai di rumah.
+reefcensus|Satu ikan per baris, kolom, dan karang|Letakkan tepat satu ikan di tiap baris, kolom, dan area karang; ikan tidak boleh bersentuhan, bahkan secara diagonal. 60 terumbu dari 4x4 hingga 9x9 dengan satu solusi, plus terumbu harian.
+clamdive|Pilih kerang, hindari belut, naik jadi kaya|Pilih 1 dari 4 kerang tiap baris, perhatikan udara, hindari belut, dan naik untuk menyimpan mutiara. Peningkatan alat dan selam harian.
+raingarden|Turunkan hujan, tumbuhkan taman|Ketuk langit dan lihat tetes hujan memantul di daun ke dalam pot. Tanam bunga daisy, labu, dan pohon mangga di lima taman bertema.
+twinkletangle|Urai lampu, ungkap gambarnya|Geser bohlam sampai tidak ada kabel yang bersilangan; lampu menyala dan membentuk gambar tersembunyi. 40 level, teka-teki harian, dan 15 gambar untuk dikoleksi.
+mahjongdoctor|Belajar mahjong sungguhan sambil bermain|Tiap level adalah pasien dengan mahjong yang sakit: ambil satu ubin, buang satu, dan susun 4 set serta 1 pasang sebelum giliran habis. Tampilan rontgen dan petunjuk mengajarkan aturannya. 50 level, teka-teki harian, dan mode tanpa akhir.
+ghostline|Gambar. Gelindingkan. Kalahkan hantu.|Gambar satu garis dan bola menggelinding di atasnya ke gelas, sementara bola hantu berlomba denganmu. 50 level fisika dengan duri, trampolin, portal, dan angin, plus tantangan harian.
+oddcouple|Satukan pasangan, tinggalkan yang sendiri|Ketuk dua ubin yang berpasangan, seperti gembok dan kunci. Bakinya kecil, jadi rencanakan; sebagian tidak punya pasangan. 50 level dan tantangan harian.
+arrowpop|Bidik, lepas, kenai sasaran|Sentuh untuk membidik, lepas untuk menembak. Kenai semua sasaran dan hindari bom. 50 level dari padang balon hingga sarang naga, dengan gravitasi, angin, cermin, dan portal.
+trickypranks|Jahili bos, pikirkan cara lain|50 teka-teki satu layar yang jawaban paling jelasnya justru salah. Geser raknya, bukan dirimu, atau tunggu alih-alih menekan. Ada petunjuk kalau buntu.
+goingviral|Jahili kantor, jangan sampai ketahuan|Sahabatmu merekam dan bos mengawasi. Hancurkan printer, jahili rekan kerja, sembunyi di kardus, dan cari alasan selama 10 hari kantor gila dalam 3D.
+singaporebus|Kemudikan bus 3D keliling Singapura|Angkut penumpang di 14 rute berdasarkan jalan nyata Singapura, dari Marina Bay hingga Sentosa. Patuhi batas kecepatan di siang hari, saat hujan, atau malam. 6 bus.
+forgebots|Rakit robot, pimpin pasukan|Gabungkan kepala, lengan, sayap, dan senjata menjadi robot atau alienmu sendiri, pimpin pasukannya, pilih gerbang yang lebih baik, dan kalahkan bos. 200 monster siap pakai.
+traplane|Lari, lompat, jangan percaya apa pun|Levelnya berbohong: lantai hilang, langit-langit jatuh, dan pintu kabur. Pelajari triknya, tertawa, lalu lolos di percobaan berikutnya. 30 level plus 30 level sulit, dan jebakan baru tiap hari.
+nightmarketrush|Gabung, masak, sajikan cepat|Kelola food truck di pasar malam Singapura. Gabungkan dua hidangan sama menjadi yang lebih baik dan sajikan teh tarik, sate, dan laksa tepat waktu. 5 pasar, 20 hidangan, dan tantangan harian.
+passportphoto|Pasfoto paspor dan visa sekali klik|Unggah selfie dan dapatkan foto sesuai aturan 57 negara. Latar dihapus otomatis, ukuran tepat, siap cetak 600 DPI.
+pinned-tabs-keeper|Pulihkan tab tersemat di semua jendela|Mengingat tab tersemat di semua jendela dan memulihkannya saat Chrome dibuka.
+cookiemaster|Tolak banner cookie otomatis|Menutup pop-up cookie secara otomatis dan hanya menyimpan cookie yang diperlukan.

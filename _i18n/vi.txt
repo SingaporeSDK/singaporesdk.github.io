@@ -1,0 +1,74 @@
+@read|Đọc trang này bằng tiếng Việt →
+@title|SingaporeSDK: ứng dụng, trò chơi và công cụ của Lalit Kumar Verma
+@meta|SingaporeSDK là dự án sở thích của Lalit Kumar Verma tại Singapore: ứng dụng, trò chơi, một ứng dụng web và tiện ích Chrome, làm cho vui.
+@h1|Công cụ nhỏ, hữu ích/làm tại *Singapore*
+@tag|Ứng dụng, trò chơi, ứng dụng web và tiện ích trình duyệt cho cuộc sống hằng ngày, làm theo sở thích tại Singapore.
+@about|Giới thiệu
+@p1|SingaporeSDK là dự án sở thích của Lalit Kumar Verma tại Singapore. Anh làm các ứng dụng, trò chơi và công cụ này lúc rảnh, cho vui.
+@p2|Có ứng dụng iOS và Android, trò chơi nhẹ nhàng với tối đa 19 ngôn ngữ, ứng dụng giờ xe buýt Singapore dùng API LTA DataMall, ứng dụng web ảnh hộ chiếu và tiện ích Chrome.
+@allios|Tất cả ứng dụng trên App Store
+@allplay|Tất cả ứng dụng trên Google Play
+@apps|Ứng dụng di động
+@games|Trò chơi
+@web|Ứng dụng web
+@chrome|Tiện ích Chrome
+@privacy|Quyền riêng tư
+@terms|Điều khoản
+@open|Mở PassportPhoto.shop
+@F|Miễn phí, có quảng cáo
+@f|Miễn phí
+@a|Không quảng cáo
+@N|Không cần tài khoản
+@P|Mua thêm tùy chọn
+@O|Dùng được ngoại tuyến
+@L|{n} ngôn ngữ
+@built|Tác giả: Dr. Lalit Kumar Verma, Singapore
+@contact|Liên hệ
+@visits|lượt truy cập · không cookie
+@soundon|Bật tiếng
+@soundoff|Tắt tiếng
+@video|video
+@language|Ngôn ngữ
+buskaki|Giờ xe buýt Singapore theo thời gian thực|Giờ xe đến trực tiếp tại mọi trạm ở Singapore, tự tìm trạm gần nhất, vị trí xe trên bản đồ và Hoạt động trực tiếp trên iPhone. Dùng API công khai LTA DataMall.
+counteverypenny|Sổ chi tiêu kiểu xưa với tổng tiền cập nhật tức thì|Ghi chi tiêu lên trang giống sổ viết tay và xem tổng của tháng cộng dần. Tìm ghi chép và chia sẻ báo cáo PDF. 32 loại tiền tệ. Dữ liệu ở lại trên điện thoại của bạn.
+unpack|Mở tệp ZIP, RAR, 7z và tar|Chọn tệp nén và nó được giải nén vào thư mục Tải xuống, kể cả tệp có mật khẩu hoặc chia nhiều phần. Không xin quyền nào.
+callmelater|Trò chuyện và cuộc gọi nhắc hẹn giờ|Trò chuyện với gia đình và bạn bè, rồi hẹn một cuộc gọi đổ chuông trên máy họ đúng giờ và đọc lời nhắc của bạn hoặc phát chính giọng bạn. Cuộc gọi lịch sẽ reo trước sự kiện. Miễn phí, có gói Plus tùy chọn.
+cubecoach|Giải khối 3x3 hoặc 2x2 từng bước|Tô màu các mặt khối của bạn, ứng dụng chỉ ra chỗ sai, rồi làm theo lời giải ngắn với các lượt xoay 3D. Có đồng hồ bấm giờ và hướng dẫn nước xoay.
+makerlink|Nói chuyện với ESP32 hoặc Arduino từ điện thoại|Cho dự án ở trường: kết nối qua BLE, Bluetooth HC-05 (Android) hoặc Wi-Fi, gửi tin nhắn và lệnh, quét mã QR và mã vạch. Có sẵn mã ESP32 và Arduino cùng bo mạch demo để thử khi chưa có phần cứng.
+expirydatetracker|Nhắc bạn trước khi hết hạn|Lưu ngày hết hạn của thực phẩm, thuốc và hộ chiếu trong một danh sách. Chụp ngày in để điền và nhận lời nhắc đúng lúc. Dùng thử miễn phí, có gói Premium theo năm tùy chọn.
+lunarsync|Pha mặt trăng, lễ hội và nhật ký tâm trạng|Mặt trăng hôm nay hoặc ngày bất kỳ, đếm ngược đến trăng tròn hoặc trăng non kế tiếp, giờ trăng mọc và lặn ở thành phố của bạn, nhật thực, nguyệt thực và siêu trăng đến năm 2040, cùng lễ hội âm lịch. Ghi tâm trạng chỉ với ba lần chạm. Nhật ký ở lại trên điện thoại.
+wheeloflife|Nhìn lại cuộc sống, bước một bước|Kéo từng phần để cho thấy mặt đó của cuộc sống đầy đến đâu, xem bánh xe của bạn lăn, rồi chọn một bước nhỏ. Quay lại sau và so sánh.
+singlefocus|Hoàn thành một mục tiêu, từng bước|Chọn mục tiêu quan trọng nhất, chia thành các mốc và bước nhỏ rồi đánh dấu dần. Màn hình chính luôn hiện bước tiếp theo. Mọi thứ lưu trên thiết bị của bạn.
+growuprush|Đua qua cả một đời người|Lớn lên từ em bé biết bò đến ông bà qua 19 giai đoạn, mỗi giai đoạn là một trò chơi nhỏ: đua vịt, kung fu, ô tô, tàu hỏa, phản lực và người ngoài hành tinh tấn công Mặt Trăng.
+sleighsweep|Đẩy quà vào đúng ống khói|Lái xe ủi tuyết và đẩy từng món quà vào ống khói cùng màu. Cứ 4 màn có luật mới: băng, băng chuyền, radar đêm và ống khói hẹn giờ.
+lioncityhustle|Từ người giao đồ ăn thành đại gia Singapore|Bắt đầu giao đồ ăn ở Punggol và đi lên qua 8 công việc tại các địa điểm có thật ở Singapore, đến giao dịch ở Marina Bay. Học kỹ năng, mua xe van, quán cà phê, tòa tháp và đạt 1.000.000 điểm.
+mysterygarage|Mua nhà kho khóa kín, dọn đống bừa bộn|Mua nhà kho mà không biết bên trong có gì, cắt ổ khóa và xếp từng món vào đúng thùng trước khi khay đầy. Tìm kho báu và mua nhà kho lớn hơn.
+vaultspin|Năm kiểu khóa, một viên ngọc|Mỗi két là một kiểu khóa: xoay vòng cho thẳng, ghép bánh răng, xoay số, nối ống và đẩy chốt. Cứ 5 màn có két mới, và mỗi lần chạm đều vang nhạc.
+orbitdrop|Trò chơi vòng xoay một chạm|Chạm khi khe hở nằm dưới ngôi sao nhỏ để rơi qua các vòng xoay và đánh thức hành tinh đang ngủ. Bốn thế giới, vòng trùm mỗi 10 màn và quà hằng ngày.
+dreamcart|Mua sắm cả ngày bằng xu ảo|Bắt đầu với 10.000 xu miễn phí và chọn trong hơn 1.500 món đồ mơ ước, săn giảm giá và đấu giá, theo dõi bưu kiện rồi mở hộp trong Ngôi nhà mơ ước. Không bao giờ dùng tiền thật.
+frontlinedefense|Giữ vững phòng tuyến trước xe tăng và phản lực|Đặt lính, xe tăng, bệ phóng rốc-két và pháo phòng không dọc đường để chặn quân địch trước khi chúng tới căn cứ. 16 nhiệm vụ trên 4 mặt trận và chế độ Sinh tồn vô tận.
+koidrift|Giải thoát cá koi, cứu cá koi vàng|Mỗi con koi bơi theo hướng nó nhìn: chạm đúng thứ tự để dọn sạch hồ. Đưa koi vàng ra trước khi cá mập đến. Ếch, rùa, cua và bạch tuộc làm mỗi hồ một khác.
+spicetwist|Xoay lọ, mỗi kệ một gia vị|Vặn núm để xoay bốn lọ quanh nó, đến khi mỗi kệ chỉ còn một loại gia vị. Hơn 120 màn, núm gỉ sét, thử thách hằng ngày và gợi ý.
+lostfound|Trả từng món đồ thất lạc về hộp|Chạm vào đồ thất lạc để thả vào đúng hộp. Chưa có hộp? Món đồ sẽ chờ trên kệ nhỏ, nên hãy tính trước. Hộp hằng ngày và gợi ý.
+trishawsprint|Xuất phát ở GO, sang số ở vùng xanh|Cuộc đua 200 m một chạm trên con phố shophouse rực rỡ. Xuất phát khi đèn xanh, sang số khi kim vào vùng xanh, thắng 11 đối thủ và nâng cấp xích lô của bạn.
+stitchhoop|Theo con số, thêu thành tranh|Câu đố nonogram thêu chữ thập: con số cho biết bao nhiêu mũi thêu liền nhau. Thêu đúng ô và bức tranh hiện ra. 154 tranh từ 5x5 đến 10x10 và một tranh mỗi ngày.
+lapisstack|Chạm, xếp lớp, hoàn thành đơn|Chạm để thả từng lớp bánh kueh lapis; phần thừa sẽ bị cắt. Tránh bột hỏng, hoàn thành 40 đơn và chơi vô tận.
+colorcity|Tô màu Singapore theo số|Chọn một màu, chạm vào các số của nó và xem Singapore sống động dần. 300 tranh ở 15 khu: Marina Bay, Chinatown, Changi, Sentosa và nhiều nơi nữa.
+colorsofsingapore|Tô màu Singapore trên màn hình hoặc giấy|50 tranh pixel: Merlion, tàu MRT, taxi vàng, cua sốt ớt và nhiều nữa. Chạm để tô theo số, hoặc in tranh kèm bảng màu rồi tô ở nhà.
+reefcensus|Mỗi hàng, cột và san hô một con cá|Đặt đúng một con cá vào mỗi hàng, cột và vùng san hô; cá không được chạm nhau, kể cả theo đường chéo. 60 rạn từ 4x4 đến 9x9, mỗi rạn một lời giải, và một rạn mỗi ngày.
+clamdive|Chọn vỏ trai, né lươn, nổi lên giàu có|Chọn 1 trong 4 vỏ trai mỗi hàng, để ý lượng khí, né lươn và nổi lên để giữ ngọc trai. Nâng cấp dụng cụ và lượt lặn hằng ngày.
+raingarden|Gọi mưa, trồng vườn|Chạm bầu trời và xem giọt mưa nảy trên lá rơi vào chậu. Trồng cúc, bí ngô và cây xoài trong năm khu vườn theo chủ đề.
+twinkletangle|Gỡ rối dây đèn, mở ra bức tranh|Kéo bóng đèn đến khi không dây nào cắt nhau; đèn sáng lên và ghép thành bức tranh ẩn. 40 màn, câu đố hằng ngày và 15 tranh để sưu tầm.
+mahjongdoctor|Học mạt chược thật bằng cách chơi|Mỗi màn là một bệnh nhân có bài mạt chược bị ốm: bốc một quân, bỏ một quân và xếp đủ 4 bộ cùng 1 đôi trước khi hết lượt. Chế độ X-quang và gợi ý giúp bạn học luật. 50 màn, câu đố hằng ngày và chế độ vô tận.
+ghostline|Vẽ. Lăn. Thắng bóng ma.|Vẽ một đường và quả bóng lăn theo đó vào cốc, trong khi bóng ma đua với bạn. 50 màn vật lý với gai, bạt nhún, cổng dịch chuyển và gió, cùng thử thách hằng ngày.
+oddcouple|Ghép đôi, bỏ lại món lẻ|Chạm vào hai ô đi với nhau, như ổ khóa và chìa. Khay nhỏ nên hãy tính trước; vài ô không có cặp. 50 màn và thử thách hằng ngày.
+arrowpop|Ngắm, thả, bắn trúng mục tiêu|Chạm để ngắm, thả để bắn. Bắn hết mục tiêu và tránh bom. 50 màn từ đồng cỏ bóng bay đến hang rồng, với trọng lực, gió, gương và cổng dịch chuyển.
+trickypranks|Trêu sếp, nghĩ khác đi|50 câu đố một màn hình mà đáp án hiển nhiên lại sai. Dời cái kệ thay vì chính bạn, hoặc chờ thay vì bấm nút. Bí thì có gợi ý.
+goingviral|Nghịch ở văn phòng, đừng để bị bắt quả tang|Bạn thân đang quay phim còn sếp đang canh. Đập máy in, trêu đồng nghiệp, trốn trong thùng và kiếm cớ thoát thân suốt 10 ngày văn phòng điên rồ trong 3D.
+singaporebus|Lái xe buýt 3D khắp Singapore|Đón khách trên 14 tuyến dựa theo đường phố thật ở Singapore, từ Marina Bay đến Sentosa. Giữ đúng tốc độ cho phép ban ngày, khi mưa hay ban đêm. 6 xe buýt.
+forgebots|Chế tạo robot, dẫn dắt đội quân|Ghép đầu, tay, cánh và vũ khí thành robot hoặc người ngoài hành tinh của riêng bạn, dẫn đội quân, chọn cổng tốt hơn và hạ trùm. Có sẵn 200 quái vật để bắt đầu.
+traplane|Chạy, nhảy, đừng tin gì cả|Màn chơi nói dối: sàn biến mất, trần sập và cửa bỏ chạy. Học mẹo, cười một cái rồi vượt qua ở lần sau. 30 màn, thêm 30 màn khó và bẫy mới mỗi ngày.
+nightmarketrush|Ghép, nấu và phục vụ thật nhanh|Mở xe đồ ăn ở chợ đêm Singapore. Ghép hai món giống nhau thành món ngon hơn và phục vụ teh tarik, satay, laksa kịp giờ. 5 khu chợ, 20 món và thử thách hằng ngày.
+passportphoto|Ảnh hộ chiếu và visa chỉ một cú nhấp|Tải ảnh selfie lên và nhận ảnh đúng quy định của 57 quốc gia. Tự xóa nền, đúng kích thước, sẵn sàng in 600 DPI.
+pinned-tabs-keeper|Khôi phục thẻ đã ghim ở mọi cửa sổ|Ghi nhớ thẻ đã ghim ở mọi cửa sổ và khôi phục khi mở Chrome.
+cookiemaster|Tự động từ chối thông báo cookie|Tự đóng cửa sổ cookie và chỉ giữ cookie cần thiết.

@@ -7,6 +7,29 @@
   <meta name="description" content="SingaporeSDK is a hobby project by Lalit Kumar Verma in Singapore: mobile apps, games, a web app and Chrome extensions, built for fun." />
   <meta name="author" content="Lalit Kumar Verma" />
   <link rel="canonical" href="https://singaporesdk.github.io/" />
+  <!--hreflang-->
+  <link rel="alternate" hreflang="en" href="https://singaporesdk.github.io/" />
+  <link rel="alternate" hreflang="es" href="https://singaporesdk.github.io/es/" />
+  <link rel="alternate" hreflang="pt" href="https://singaporesdk.github.io/pt/" />
+  <link rel="alternate" hreflang="fr" href="https://singaporesdk.github.io/fr/" />
+  <link rel="alternate" hreflang="de" href="https://singaporesdk.github.io/de/" />
+  <link rel="alternate" hreflang="it" href="https://singaporesdk.github.io/it/" />
+  <link rel="alternate" hreflang="ru" href="https://singaporesdk.github.io/ru/" />
+  <link rel="alternate" hreflang="tr" href="https://singaporesdk.github.io/tr/" />
+  <link rel="alternate" hreflang="ar" href="https://singaporesdk.github.io/ar/" />
+  <link rel="alternate" hreflang="ur" href="https://singaporesdk.github.io/ur/" />
+  <link rel="alternate" hreflang="hi" href="https://singaporesdk.github.io/hi/" />
+  <link rel="alternate" hreflang="bn" href="https://singaporesdk.github.io/bn/" />
+  <link rel="alternate" hreflang="ta" href="https://singaporesdk.github.io/ta/" />
+  <link rel="alternate" hreflang="id" href="https://singaporesdk.github.io/id/" />
+  <link rel="alternate" hreflang="th" href="https://singaporesdk.github.io/th/" />
+  <link rel="alternate" hreflang="vi" href="https://singaporesdk.github.io/vi/" />
+  <link rel="alternate" hreflang="ja" href="https://singaporesdk.github.io/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://singaporesdk.github.io/ko/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://singaporesdk.github.io/zh/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://singaporesdk.github.io/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://singaporesdk.github.io/" />
+  <!--/hreflang-->
   <link rel="icon" type="image/png" href="assets/buskaki.png" />
   <link rel="alternate" type="text/plain" title="LLM summary" href="https://singaporesdk.github.io/llms.txt" />
   <meta property="og:type" content="profile" />
@@ -47,7 +70,7 @@
       padding: 0 24px;
     }
     header {
-      padding: 96px 0 72px;
+      padding: 64px 0 72px;
       text-align: center;
     }
     .brand-row {
@@ -55,7 +78,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -95,6 +119,26 @@
       margin: 20px auto 0;
       max-width: 560px;
     }
+    .top { display: flex; justify-content: flex-end; padding-top: 16px; }
+    .langs { position: relative; font-size: 0.9rem; }
+    .langs summary { list-style: none; cursor: pointer; padding: 10px 16px; min-height: 44px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); }
+    .langs summary::-webkit-details-marker { display: none; }
+    .langs summary:hover, .langs[open] summary { border-color: var(--accent); }
+    .lang-list { position: absolute; z-index: 5; inset-inline-end: 0; top: calc(100% + 8px); width: min(340px, calc(100vw - 48px)); display: grid; grid-template-columns: 1fr 1fr; gap: 2px; padding: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 16px 40px rgba(0,0,0,.5); }
+    .lang-list a { color: var(--text); text-decoration: none; padding: 10px 12px; border-radius: 10px; text-align: start; }
+    .lang-list a:hover { background: var(--accent-soft); }
+    .lang-list a:active { background: var(--accent); }
+    .lang-list a[aria-current] { color: var(--accent); font-weight: 700; }
+    .suggest:not([hidden]) { display: block; margin-top: 12px; padding: 12px 16px; text-align: center; border-radius: 12px; background: var(--accent-soft); font-weight: 600; text-decoration: none; }
+    .facts { display: block; margin-top: 10px; color: var(--muted); font-size: 0.85rem; }
+    /* Scripts that need more height, or that letter-spacing would break apart */
+    :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
+    :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
+    html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
+    html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
     section + section { margin-top: 56px; }
     .section-title {
@@ -197,13 +241,13 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-left: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
     @media (max-width: 480px) {
-      header { padding: 56px 0 48px; }
-      footer a { margin-left: 0; margin-right: 14px; }
+      header { padding: 40px 0 48px; }
+      footer a { margin-inline: 0 14px; }
     }
     .maker {
       background: var(--surface);
@@ -1516,10 +1560,38 @@
 </head>
 <body>
   <div class="shell">
+    <nav class="top">
+      <!--langs--><details class="langs">
+        <summary aria-label="Language">🌐 English</summary>
+        <div class="lang-list">
+          <a href="/" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a>
+          <a href="/es/" lang="es" hreflang="es" data-lang="es">Español</a>
+          <a href="/pt/" lang="pt" hreflang="pt" data-lang="pt">Português</a>
+          <a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a>
+          <a href="/de/" lang="de" hreflang="de" data-lang="de">Deutsch</a>
+          <a href="/it/" lang="it" hreflang="it" data-lang="it">Italiano</a>
+          <a href="/ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a>
+          <a href="/tr/" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a>
+          <a href="/ar/" lang="ar" hreflang="ar" data-lang="ar">العربية</a>
+          <a href="/ur/" lang="ur" hreflang="ur" data-lang="ur">اردو</a>
+          <a href="/hi/" lang="hi" hreflang="hi" data-lang="hi">हिन्दी</a>
+          <a href="/bn/" lang="bn" hreflang="bn" data-lang="bn">বাংলা</a>
+          <a href="/ta/" lang="ta" hreflang="ta" data-lang="ta">தமிழ்</a>
+          <a href="/id/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a>
+          <a href="/th/" lang="th" hreflang="th" data-lang="th">ไทย</a>
+          <a href="/vi/" lang="vi" hreflang="vi" data-lang="vi">Tiếng Việt</a>
+          <a href="/ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a>
+          <a href="/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a>
+          <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a>
+          <a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a>
+        </div>
+      </details><!--/langs-->
+    </nav>
+    <!--suggest--><a class="suggest" id="suggest" hidden></a><!--/suggest-->
     <header>
       <div class="brand-row">
         <span class="brand-dot"></span>
-        <span class="brand-name">SingaporeSDK</span>
+        <span class="brand-name" lang="en">SingaporeSDK</span>
       </div>
       <h1>Small, useful tools<br/>made in <span class="accent">Singapore</span>.</h1>
       <p class="tag">
@@ -1579,7 +1651,7 @@
             <div class="card-head">
               <img class="card-icon" src="assets/counteverypenny.png" alt="CountEveryPenny app icon" />
               <div>
-                <div class="card-name">CountEveryPenny</div>
+                <h3 class="card-name">CountEveryPenny</h3>
                 <div class="card-tagline">An old-style expense notebook with a live total</div>
               </div>
             </div>
@@ -2743,5 +2815,18 @@
       });
     })();
   </script>
+  <!--suggest--><script>
+    // Offer the visitor's own language once; no automatic redirect.
+    (function () {
+      var READ = {"es": "Leer esta página en español →", "pt": "Ler esta página em português →", "fr": "Lire cette page en français →", "de": "Diese Seite auf Deutsch lesen →", "it": "Leggi questa pagina in italiano →", "ru": "Читать эту страницу на русском →", "tr": "Bu sayfayı Türkçe oku →", "ar": "اقرأ هذه الصفحة بالعربية ←", "ur": "یہ صفحہ اردو میں پڑھیں ←", "hi": "यह पेज हिन्दी में पढ़ें →", "bn": "এই পাতাটি বাংলায় পড়ুন →", "ta": "இந்தப் பக்கத்தைத் தமிழில் படிக்க →", "id": "Baca halaman ini dalam Bahasa Indonesia →", "th": "อ่านหน้านี้เป็นภาษาไทย →", "vi": "Đọc trang này bằng tiếng Việt →", "ja": "このページを日本語で読む →", "ko": "이 페이지를 한국어로 읽기 →", "zh": "用简体中文阅读本页 →", "zh-hant": "以繁體中文閱讀本頁 →"};
+      var l = (navigator.language || '').toLowerCase();
+      var k = /^zh/.test(l) ? (/hant|tw|hk|mo/.test(l) ? 'zh-hant' : 'zh') : l.split('-')[0];
+      if (k === 'in') k = 'id';
+      if (!READ[k]) return;
+      var a = document.getElementById('suggest'), p = document.querySelector('.lang-list [data-lang="' + k + '"]');
+      a.href = p.getAttribute('href'); a.lang = p.lang; a.dir = 'auto';
+      a.textContent = READ[k]; a.hidden = false;
+    })();
+  </script><!--/suggest-->
 </body>
 </html>
