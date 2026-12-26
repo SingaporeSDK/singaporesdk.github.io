@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -485,7 +487,7 @@
               <video src="/assets/video/lunarsync.mp4" poster="/assets/video/lunarsync.jpg" muted loop playsinline controls preload="none" aria-label="Lunar Sync: Moon &amp; Mood – 동영상"></video>
               <button class="vsound" type="button" aria-label="소리 켜기">🔇</button>
             </div>
-            <p class="card-desc">오늘이나 원하는 날짜의 달, 다음 보름달과 초승달까지 남은 날, 내 도시의 월출과 월몰, 2040년까지의 일식·월식과 슈퍼문, 음력 명절을 볼 수 있습니다. 기분은 세 번 탭으로 기록합니다. 일기는 휴대폰에만 남습니다.<span class="facts">계정 불필요</span></p>
+            <p class="card-desc">오늘이나 원하는 날짜의 달, 다음 보름달과 삭(신월)까지 남은 날, 내 도시의 월출과 월몰, 2040년까지의 일식·월식과 슈퍼문, 음력 명절을 볼 수 있습니다. 기분은 세 번 탭으로 기록합니다. 일기는 휴대폰에만 남습니다.<span class="facts">계정 불필요</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.lunarsync" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -926,7 +928,7 @@
               <img class="card-icon" src="/assets/twinkletangle.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Twinkle Tangle</bdi></h3>
-                <div class="card-tagline">엉킨 전구를 풀면 그림이 나타나요</div>
+                <div class="card-tagline">엉킨 전구를 풀어 그림 찾기</div>
               </div>
             </div>
             <div class="card-video">
@@ -972,7 +974,7 @@
               <img class="card-icon" src="/assets/ghostline.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Ghost Line</bdi></h3>
-                <div class="card-tagline">그리고, 굴리고, 유령을 이겨라</div>
+                <div class="card-tagline">그리고, 굴리고, 유령 이기기</div>
               </div>
             </div>
             <div class="card-video">
@@ -1230,7 +1232,7 @@
     </main>
     <footer>
       <div class="foot-row">
-        <span>© 2026 SingaporeSDK · 싱가포르의 Lalit Kumar Verma 박사 제작 🇸🇬</span>
+        <span>© 2026 SingaporeSDK · 싱가포르의 Dr. Lalit Kumar Verma 제작 🇸🇬</span>
         <span>
           <a href="#about">소개</a>
           <a href="https://www.linkedin.com/in/lalitkumarverma/" rel="me">LinkedIn</a>

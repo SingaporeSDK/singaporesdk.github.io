@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -499,7 +501,7 @@
               <img class="card-icon" src="/assets/wheeloflife.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Wheel of Life: Balance Check</bdi></h3>
-                <div class="card-tagline">انظر إلى حياتك وخذ خطوة</div>
+                <div class="card-tagline">انظر إلى حياتك واخطُ خطوة</div>
               </div>
             </div>
             <p class="card-desc">اسحب كل شريحة لتبيّن مدى امتلاء هذا الجانب من حياتك، وشاهد عجلتك تتدحرج، ثم اختر خطوة صغيرة. عد لاحقًا وقارن.<span class="facts">بلا إعلانات · بلا حساب · عدد اللغات: 17 · يعمل بلا إنترنت</span></p>
@@ -849,7 +851,7 @@
               <video src="/assets/video/colorsofsingapore.mp4" poster="/assets/video/colorsofsingapore.jpg" muted loop playsinline controls preload="none" aria-label="Colors of Singapore – فيديو"></video>
               <button class="vsound" type="button" aria-label="تشغيل الصوت">🔇</button>
             </div>
-            <p class="card-desc">50 صورة بكسل: الميرلايون، وقطار MRT، والتاكسي الأصفر، وسلطعون الفلفل وغيرها. لوّن بالأرقام باللمس، أو اطبع الصورة مع مفتاح الألوان ولوّنها في البيت.<span class="facts">مجاني، مع إعلانات · عدد اللغات: 17 · يعمل بلا إنترنت</span></p>
+            <p class="card-desc">50 صورة بكسل: الميرلايون، وقطار MRT، والتاكسي الأصفر، وسلطعون بالفلفل الحار وغيرها. لوّن بالأرقام باللمس، أو اطبع الصورة مع مفتاح الألوان ولوّنها في البيت.<span class="facts">مجاني، مع إعلانات · عدد اللغات: 17 · يعمل بلا إنترنت</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.colorsofsingapore" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -870,7 +872,7 @@
               <video src="/assets/video/reefcensus.mp4" poster="/assets/video/reefcensus.jpg" muted loop playsinline controls preload="none" aria-label="Reef Census: Logic Puzzle – فيديو"></video>
               <button class="vsound" type="button" aria-label="تشغيل الصوت">🔇</button>
             </div>
-            <p class="card-desc">ضع سمكة واحدة بالضبط في كل صف وعمود ومنطقة مرجان، دون أن تتلامس الأسماك حتى قطريًا. 60 شعابًا من 4x4 إلى 9x9 لكل منها حل واحد، وشعاب يومية.<span class="facts">مجاني، مع إعلانات · عدد اللغات: 17 · يعمل بلا إنترنت</span></p>
+            <p class="card-desc">ضع سمكة واحدة بالضبط في كل صف وعمود ومنطقة مرجان، دون أن تتلامس الأسماك حتى قطريًا. 60 لغزًا من 4x4 إلى 9x9 لكل منها حل واحد، ولغز يومي.<span class="facts">مجاني، مع إعلانات · عدد اللغات: 17 · يعمل بلا إنترنت</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.reefcensus" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -993,7 +995,7 @@
               <img class="card-icon" src="/assets/oddcouple.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Odd Couple: Pair Puzzle</bdi></h3>
-                <div class="card-tagline">اجمع الأزواج واترك الوحيدين</div>
+                <div class="card-tagline">اجمع الأزواج واترك القطع المنفردة</div>
               </div>
             </div>
             <div class="card-video">
@@ -1039,7 +1041,7 @@
               <img class="card-icon" src="/assets/trickypranks.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Tricky Prank Puzzles</bdi></h3>
-                <div class="card-tagline">اخدع المدير وفكّر بطريقة مختلفة</div>
+                <div class="card-tagline">دبّر المقالب للمدير وفكّر بطريقة مختلفة</div>
               </div>
             </div>
             <div class="card-video">
@@ -1064,14 +1066,14 @@
               <img class="card-icon" src="/assets/goingviral.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Going Viral: Office Pranks</bdi></h3>
-                <div class="card-tagline">مقالب المكتب دون أن يُقبض عليك</div>
+                <div class="card-tagline">مقالب المكتب دون أن يُكشف أمرك</div>
               </div>
             </div>
             <div class="card-video">
               <video src="/assets/video/goingviral.mp4" poster="/assets/video/goingviral.jpg" muted loop playsinline controls preload="none" aria-label="Going Viral: Office Pranks – فيديو"></video>
               <button class="vsound" type="button" aria-label="تشغيل الصوت">🔇</button>
             </div>
-            <p class="card-desc">صديقك المفضل يصوّر والمدير يراقب. حطّم الطابعات، واخدع زملاءك، واختبئ في الصناديق، واختلق الأعذار خلال 10 أيام مجنونة ثلاثية الأبعاد في المكتب.<span class="facts">مجاني، مع إعلانات</span></p>
+            <p class="card-desc">صديقك المفضل يصوّر والمدير يراقب. حطّم الطابعات، ودبّر المقالب لزملائك، واختبئ في الصناديق، واختلق الأعذار خلال 10 أيام مجنونة ثلاثية الأبعاد في المكتب.<span class="facts">مجاني، مع إعلانات</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.goingviral" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -1155,7 +1157,7 @@
               <video src="/assets/video/nightmarketrush.mp4" poster="/assets/video/nightmarketrush.jpg" muted loop playsinline controls preload="none" aria-label="Night Market Rush: Food Merge – فيديو"></video>
               <button class="vsound" type="button" aria-label="تشغيل الصوت">🔇</button>
             </div>
-            <p class="card-desc">أدر شاحنة طعام في سوق ليلي بسنغافورة. ادمج طبقين متشابهين في طبق أفضل، وقدّم شاي تاريك وساتيه ولاكسا في الوقت. 5 أسواق و20 طبقًا وتحدٍّ يومي.<span class="facts">مجاني، مع إعلانات · عدد اللغات: 18 · يعمل بلا إنترنت</span></p>
+            <p class="card-desc">أدر شاحنة طعام في سوق ليلي بسنغافورة. ادمج طبقين متماثلين في طبق أفضل، وقدّم شاي تاريك وساتيه ولاكسا في الوقت المحدد. 5 أسواق و20 طبقًا وتحدٍّ يومي.<span class="facts">مجاني، مع إعلانات · عدد اللغات: 18 · يعمل بلا إنترنت</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6851611876" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>

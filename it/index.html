@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SingaporeSDK: app, giochi e strumenti di Lalit Kumar Verma</title>
-  <meta name="description" content="SingaporeSDK è il progetto per hobby di Lalit Kumar Verma a Singapore: app, giochi, una web app ed estensioni per Chrome, fatti per divertimento." />
+  <meta name="description" content="SingaporeSDK è il progetto amatoriale di Lalit Kumar Verma a Singapore: app, giochi, una web app ed estensioni per Chrome, fatti per divertimento." />
   <meta name="author" content="Lalit Kumar Verma" />
   <link rel="canonical" href="https://singaporesdk.github.io/it/" />
   <!--hreflang-->
@@ -37,13 +37,13 @@
   <meta property="og:site_name" content="SingaporeSDK" />
   <meta property="og:url" content="https://singaporesdk.github.io/it/" />
   <meta property="og:title" content="SingaporeSDK: app, giochi e strumenti di Lalit Kumar Verma" />
-  <meta property="og:description" content="SingaporeSDK è il progetto per hobby di Lalit Kumar Verma a Singapore: app, giochi, una web app ed estensioni per Chrome, fatti per divertimento." />
+  <meta property="og:description" content="SingaporeSDK è il progetto amatoriale di Lalit Kumar Verma a Singapore: app, giochi, una web app ed estensioni per Chrome, fatti per divertimento." />
   <meta property="og:image" content="https://singaporesdk.github.io/assets/buskaki.png" />
   <meta property="profile:first_name" content="Lalit Kumar" />
   <meta property="profile:last_name" content="Verma" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="SingaporeSDK: app, giochi e strumenti di Lalit Kumar Verma" />
-  <meta name="twitter:description" content="SingaporeSDK è il progetto per hobby di Lalit Kumar Verma a Singapore: app, giochi, una web app ed estensioni per Chrome, fatti per divertimento." />
+  <meta name="twitter:description" content="SingaporeSDK è il progetto amatoriale di Lalit Kumar Verma a Singapore: app, giochi, una web app ed estensioni per Chrome, fatti per divertimento." />
   <meta name="twitter:image" content="https://singaporesdk.github.io/assets/buskaki.png" />
   <meta name="theme-color" content="#0a0a0f" />
   <style>
@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -269,7 +271,7 @@
   "@id": "https://singaporesdk.github.io/it/",
   "url": "https://singaporesdk.github.io/it/",
   "name": "SingaporeSDK: app, giochi e strumenti di Lalit Kumar Verma",
-  "description": "SingaporeSDK è il progetto per hobby di Lalit Kumar Verma a Singapore: app, giochi, una web app ed estensioni per Chrome, fatti per divertimento.",
+  "description": "SingaporeSDK è il progetto amatoriale di Lalit Kumar Verma a Singapore: app, giochi, una web app ed estensioni per Chrome, fatti per divertimento.",
   "inLanguage": "it",
   "author": {
     "@id": "https://singaporesdk.github.io/#lalit"
@@ -323,8 +325,8 @@
     <main>
       <section class="maker" id="about" aria-labelledby="about-title">
         <h2 id="about-title">Informazioni</h2>
-        <p>SingaporeSDK è il progetto per hobby di Lalit Kumar Verma a Singapore. Crea queste app, giochi e strumenti nel tempo libero, per divertimento.</p>
-        <p>Ci sono app per iOS e Android, giochi casual in fino a 19 lingue, un’app per gli arrivi degli autobus di Singapore basata sull’API LTA DataMall, una web app per fototessere ed estensioni per Chrome.</p>
+        <p>SingaporeSDK è il progetto amatoriale di Lalit Kumar Verma a Singapore. Crea queste app, giochi e strumenti nel tempo libero, per divertimento.</p>
+        <p>Ci sono app per iOS e Android, giochi casual disponibili in un massimo di 19 lingue, un’app per gli arrivi degli autobus di Singapore basata sull’API LTA DataMall, una web app per fototessere ed estensioni per Chrome.</p>
         <div class="store-row" style="margin-top:20px">
           <a class="badge" href="https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428" target="_blank" rel="noopener me">Tutte le app su App Store</a>
           <a class="badge" href="https://play.google.com/store/apps/dev?id=7395024328074312119" target="_blank" rel="noopener me">Tutte le app su Google Play</a>
@@ -361,7 +363,7 @@
               <img class="card-icon" src="/assets/counteverypenny.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>CountEveryPenny</bdi></h3>
-                <div class="card-tagline">Un quaderno delle spese di una volta, con totale dal vivo</div>
+                <div class="card-tagline">Un quaderno delle spese di una volta, con totale in tempo reale</div>
               </div>
             </div>
             <p class="card-desc">Scrivi le spese su una pagina che sembra un quaderno scritto a mano e guarda crescere il totale del mese. Cerca le voci e condividi report in PDF. 32 valute. I dati restano sul tuo telefono.<span class="facts">Senza account</span></p>
@@ -404,7 +406,7 @@
               <video src="/assets/video/callmelater.mp4" poster="/assets/video/callmelater.jpg" muted loop playsinline controls preload="none" aria-label="CallMeLater: Reminder Calls – video"></video>
               <button class="vsound" type="button" aria-label="Attiva audio">🔇</button>
             </div>
-            <p class="card-desc">Chatta con famiglia e amici, poi programma una chiamata che squilla al momento giusto e legge il promemoria ad alta voce o riproduce la tua voce. Le chiamate del calendario ti avvisano prima degli eventi. Gratis, con piano Plus facoltativo.<span class="facts">17 lingue</span></p>
+            <p class="card-desc">Chatta con famiglia e amici, poi programma una chiamata che squilla sul loro telefono al momento giusto e legge il promemoria ad alta voce o riproduce la tua voce. Le chiamate del calendario ti avvisano prima degli eventi. Gratis, con piano Plus facoltativo.<span class="facts">17 lingue</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.callmelater" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -751,7 +753,7 @@
                 <div class="card-tagline">Gira i barattoli: una spezia per ripiano</div>
               </div>
             </div>
-            <p class="card-desc">Gira una manopola per far ruotare i quattro barattoli intorno, finché ogni ripiano ha una sola spezia. Oltre 120 livelli, manopole arrugginite, sfida del giorno e indizi.<span class="facts">Gratis, con pubblicità · 17 lingue · Funziona offline</span></p>
+            <p class="card-desc">Gira una manopola per far ruotare i quattro barattoli intorno, finché ogni ripiano non ha una sola spezia. Oltre 120 livelli, manopole arrugginite, sfida del giorno e indizi.<span class="facts">Gratis, con pubblicità · 17 lingue · Funziona offline</span></p>
             <div class="store-row">
               <a class="badge" href="/spicetwist/privacy">Privacy</a>
             </div>
@@ -811,7 +813,7 @@
                 <div class="card-tagline">Tocca, impila e completa l’ordine</div>
               </div>
             </div>
-            <p class="card-desc">Tocca per far cadere ogni strato di torta kueh lapis; ciò che sporge viene tagliato. Evita l’impasto cattivo, completa 40 ordini e gioca all’infinito.<span class="facts">Gratis, con pubblicità · 17 lingue · Funziona offline</span></p>
+            <p class="card-desc">Tocca per far cadere ogni strato di torta kueh lapis; ciò che sporge viene tagliato. Evita l’impasto venuto male, completa 40 ordini e gioca all’infinito.<span class="facts">Gratis, con pubblicità · 17 lingue · Funziona offline</span></p>
             <div class="store-row">
               <a class="badge" href="/lapisstack/privacy">Privacy</a>
             </div>
@@ -933,7 +935,7 @@
               <video src="/assets/video/twinkletangle.mp4" poster="/assets/video/twinkletangle.jpg" muted loop playsinline controls preload="none" aria-label="Twinkle Tangle – video"></video>
               <button class="vsound" type="button" aria-label="Attiva audio">🔇</button>
             </div>
-            <p class="card-desc">Trascina le lampadine finché nessun filo si incrocia; le luci brillano e formano un’immagine nascosta. 40 livelli, sfida del giorno e 15 immagini da collezionare.<span class="facts">Gratis, con pubblicità · 17 lingue · Funziona offline</span></p>
+            <p class="card-desc">Trascina le lampadine finché i fili non si incrociano più; le luci brillano e formano un’immagine nascosta. 40 livelli, sfida del giorno e 15 immagini da collezionare.<span class="facts">Gratis, con pubblicità · 17 lingue · Funziona offline</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.twinkletangle" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>

@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -322,7 +324,7 @@
     </header>
     <main>
       <section class="maker" id="about" aria-labelledby="about-title">
-        <h2 id="about-title">Über</h2>
+        <h2 id="about-title">Über das Projekt</h2>
         <p>SingaporeSDK ist das Hobbyprojekt von Lalit Kumar Verma in Singapur. Er baut diese Apps, Spiele und Tools in seiner Freizeit, aus Spaß.</p>
         <p>Dazu gehören iOS- und Android-Apps, kleine Spiele in bis zu 19 Sprachen, eine Bus-App für Singapur auf Basis der LTA-DataMall-API, eine Web-App für Passfotos und Chrome-Erweiterungen.</p>
         <div class="store-row" style="margin-top:20px">
@@ -364,7 +366,7 @@
                 <div class="card-tagline">Ein Ausgabenheft wie früher, mit Live-Summe</div>
               </div>
             </div>
-            <p class="card-desc">Schreib deine Ausgaben auf eine Seite, die wie ein handgeschriebenes Heft aussieht, und sieh zu, wie sich die Monatssumme addiert. Einträge suchen und PDF-Berichte teilen. 32 Währungen. Deine Daten bleiben auf dem Handy.<span class="facts">Ohne Konto</span></p>
+            <p class="card-desc">Schreib deine Ausgaben auf eine Seite, die wie ein handgeschriebenes Heft aussieht, und sieh zu, wie die Monatssumme wächst. Einträge suchen und PDF-Berichte teilen. 32 Währungen. Deine Daten bleiben auf dem Handy.<span class="facts">Ohne Konto</span></p>
             <div class="store-row">
               <a class="badge" href="/counteverypenny/privacy.html">
                 Datenschutz
@@ -404,7 +406,7 @@
               <video src="/assets/video/callmelater.mp4" poster="/assets/video/callmelater.jpg" muted loop playsinline controls preload="none" aria-label="CallMeLater: Reminder Calls – Video"></video>
               <button class="vsound" type="button" aria-label="Ton einschalten">🔇</button>
             </div>
-            <p class="card-desc">Chatte mit Familie und Freunden und plane einen Anruf, der zur richtigen Zeit klingelt und deine Erinnerung vorliest oder deine eigene Stimme abspielt. Kalenderanrufe klingeln vor Terminen. Kostenlos, optionaler Plus-Tarif.<span class="facts">17 Sprachen</span></p>
+            <p class="card-desc">Chatte mit Familie und Freunden und plane einen Anruf, der zur richtigen Zeit bei ihnen klingelt und deine Erinnerung vorliest oder deine eigene Stimme abspielt. Kalenderanrufe klingeln vor Terminen. Kostenlos, optionaler Plus-Tarif.<span class="facts">17 Sprachen</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.callmelater" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -485,7 +487,7 @@
               <video src="/assets/video/lunarsync.mp4" poster="/assets/video/lunarsync.jpg" muted loop playsinline controls preload="none" aria-label="Lunar Sync: Moon &amp; Mood – Video"></video>
               <button class="vsound" type="button" aria-label="Ton einschalten">🔇</button>
             </div>
-            <p class="card-desc">Der Mond von heute oder jedem anderen Tag, Countdown bis zum nächsten Voll- oder Neumond, Mondauf- und -untergang für deine Stadt, Finsternisse und Supermonde bis 2040 und Mondfeste. Stimmung in drei Tipps notieren. Das Tagebuch bleibt auf dem Handy.<span class="facts">Ohne Konto</span></p>
+            <p class="card-desc">Der Mond von heute oder jedem anderen Tag, Countdown bis zum nächsten Voll- oder Neumond, Mondauf- und -untergang für deine Stadt, Finsternisse und Supermonde bis 2040 und Mondfeste. Stimmung mit dreimal Tippen notieren. Das Tagebuch bleibt auf dem Handy.<span class="facts">Ohne Konto</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.lunarsync" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -502,7 +504,7 @@
                 <div class="card-tagline">Sieh dein Leben, geh einen Schritt</div>
               </div>
             </div>
-            <p class="card-desc">Zieh jedes Stück so weit, wie erfüllt sich dieser Lebensbereich anfühlt, sieh dein Rad rollen und wähle einen kleinen nächsten Schritt. Schau später wieder vorbei und vergleiche.<span class="facts">Ohne Werbung · Ohne Konto · 17 Sprachen · Funktioniert offline</span></p>
+            <p class="card-desc">Zieh an jedem Stück, um zu zeigen, wie erfüllt sich dieser Lebensbereich anfühlt, sieh dein Rad rollen und wähle einen kleinen nächsten Schritt. Schau später wieder vorbei und vergleiche.<span class="facts">Ohne Werbung · Ohne Konto · 17 Sprachen · Funktioniert offline</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.wheellife" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -560,7 +562,7 @@
               <img class="card-icon" src="/assets/sleighsweep.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Sleigh Sweep: Gift Plough</bdi></h3>
-                <div class="card-tagline">Schieb Geschenke in den richtigen Kamin</div>
+                <div class="card-tagline">Schieb Geschenke in den richtigen Schornstein</div>
               </div>
             </div>
             <div class="card-video">
@@ -634,7 +636,7 @@
               <video src="/assets/video/vaultspin.mp4" poster="/assets/video/vaultspin.jpg" muted loop playsinline controls preload="none" aria-label="Vault Spin: Ring Puzzle – Video"></video>
               <button class="vsound" type="button" aria-label="Ton einschalten">🔇</button>
             </div>
-            <p class="card-desc">Jeder Tresor ist ein anderes Schloss: Ringe ausrichten, Zahnräder verbinden, Zahlen drehen, Rohre legen, Stifte schieben. Alle 5 Level ein neuer Tresor, und jeder Tipp macht Musik.<span class="facts">Kostenlos, mit Werbung</span></p>
+            <p class="card-desc">Jeder Tresor ist ein anderes Schloss: Ringe ausrichten, Zahnräder verbinden, Zahlen drehen, Rohre legen, Stifte schieben. Alle 5 Level ein neuer Tresor, und jedes Antippen macht Musik.<span class="facts">Kostenlos, mit Werbung</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.vaultspin" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -648,7 +650,7 @@
               <img class="card-icon" src="/assets/orbitdrop.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Orbit Drop: Wake the Planet</bdi></h3>
-                <div class="card-tagline">Ringspiel mit einem Tipp</div>
+                <div class="card-tagline">Ringspiel zum Antippen</div>
               </div>
             </div>
             <div class="card-video">
@@ -698,7 +700,7 @@
               <img class="card-icon" src="/assets/frontlinedefense.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Frontline Defense: Tower War</bdi></h3>
-                <div class="card-tagline">Halte die Linie gegen Panzer und Jets</div>
+                <div class="card-tagline">Halte die Stellung gegen Panzer und Jets</div>
               </div>
             </div>
             <div class="card-video">
@@ -777,7 +779,7 @@
                 <div class="card-tagline">Start bei GO, schalten im grünen Bereich</div>
               </div>
             </div>
-            <p class="card-desc">Ein 200-m-Rennen mit einem Tipp in einer bunten Shophouse-Straße. Starte bei Grün, schalte, wenn die Nadel im grünen Bereich ist, schlag 11 Rivalen und verbessere deine Rikscha.<span class="facts">Kostenlos, mit Werbung · 17 Sprachen · Funktioniert offline</span></p>
+            <p class="card-desc">Ein 200-m-Rennen mit nur einem Finger in einer bunten Shophouse-Straße. Starte bei Grün, schalte, wenn die Nadel im grünen Bereich ist, schlag 11 Rivalen und verbessere deine Rikscha.<span class="facts">Kostenlos, mit Werbung · 17 Sprachen · Funktioniert offline</span></p>
             <div class="store-row">
               <a class="badge" href="/trishawsprint/privacy">Datenschutz</a>
             </div>
@@ -821,7 +823,7 @@
               <img class="card-icon" src="/assets/colorcity.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Color City</bdi></h3>
-                <div class="card-tagline">Male Singapur Zahl für Zahl</div>
+                <div class="card-tagline">Male Singapur aus, Zahl für Zahl</div>
               </div>
             </div>
             <div class="card-video">
@@ -842,14 +844,14 @@
               <img class="card-icon" src="/assets/colorsofsingapore.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Colors of Singapore</bdi></h3>
-                <div class="card-tagline">Male Singapur am Bildschirm oder auf Papier</div>
+                <div class="card-tagline">Male Singapur am Bildschirm oder auf Papier aus</div>
               </div>
             </div>
             <div class="card-video">
               <video src="/assets/video/colorsofsingapore.mp4" poster="/assets/video/colorsofsingapore.jpg" muted loop playsinline controls preload="none" aria-label="Colors of Singapore – Video"></video>
               <button class="vsound" type="button" aria-label="Ton einschalten">🔇</button>
             </div>
-            <p class="card-desc">50 Pixelbilder: Merlion, MRT, gelbes Taxi, Chilikrabbe und mehr. Male per Tippen nach Zahlen oder drucke das Bild mit Farbschlüssel aus und male es zu Hause.<span class="facts">Kostenlos, mit Werbung · 17 Sprachen · Funktioniert offline</span></p>
+            <p class="card-desc">50 Pixelbilder: Merlion, MRT, gelbes Taxi, Chilikrabbe und mehr. Male per Tippen nach Zahlen oder drucke das Bild mit Farbschlüssel aus und male es zu Hause aus.<span class="facts">Kostenlos, mit Werbung · 17 Sprachen · Funktioniert offline</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.colorsofsingapore" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -905,7 +907,7 @@
               <img class="card-icon" src="/assets/raingarden.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Rain Garden</bdi></h3>
-                <div class="card-tagline">Lass es regnen, zieh einen Garten</div>
+                <div class="card-tagline">Lass es regnen, lass einen Garten wachsen</div>
               </div>
             </div>
             <div class="card-video">
@@ -1155,7 +1157,7 @@
               <video src="/assets/video/nightmarketrush.mp4" poster="/assets/video/nightmarketrush.jpg" muted loop playsinline controls preload="none" aria-label="Night Market Rush: Food Merge – Video"></video>
               <button class="vsound" type="button" aria-label="Ton einschalten">🔇</button>
             </div>
-            <p class="card-desc">Führe einen Foodtruck auf einem Nachtmarkt in Singapur. Kombiniere zwei gleiche Gerichte zu einem besseren und serviere Teh Tarik, Satay und Laksa rechtzeitig. 5 Märkte, 20 Gerichte und eine tägliche Aufgabe.<span class="facts">Kostenlos, mit Werbung · 18 Sprachen · Funktioniert offline</span></p>
+            <p class="card-desc">Betreibe einen Foodtruck auf einem Nachtmarkt in Singapur. Kombiniere zwei gleiche Gerichte zu einem besseren und serviere Teh Tarik, Satay und Laksa rechtzeitig. 5 Märkte, 20 Gerichte und eine tägliche Aufgabe.<span class="facts">Kostenlos, mit Werbung · 18 Sprachen · Funktioniert offline</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6851611876" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -1232,7 +1234,7 @@
       <div class="foot-row">
         <span>© 2026 SingaporeSDK · Entwickelt von Dr. Lalit Kumar Verma in Singapur 🇸🇬</span>
         <span>
-          <a href="#about">Über</a>
+          <a href="#about">Über das Projekt</a>
           <a href="https://www.linkedin.com/in/lalitkumarverma/" rel="me">LinkedIn</a>
           <a href="mailto:singaporeSDK@gmail.com">Kontakt</a>
           <a href="https://sites.google.com/view/bus-kaki-privacy/sg-bus-for-everyone">Datenschutz</a>

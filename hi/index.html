@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -723,14 +725,14 @@
               <img class="card-icon" src="/assets/koidrift.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Koi Drift: Pond Puzzle</bdi></h3>
-                <div class="card-tagline">कोई मछलियाँ आज़ाद करें, सुनहरी को बचाएँ</div>
+                <div class="card-tagline">Koi मछलियाँ आज़ाद करें, सुनहरी को बचाएँ</div>
               </div>
             </div>
             <div class="card-video">
               <video src="/assets/video/koidrift.mp4" poster="/assets/video/koidrift.jpg" muted loop playsinline controls preload="none" aria-label="Koi Drift: Pond Puzzle – वीडियो"></video>
               <button class="vsound" type="button" aria-label="आवाज़ चालू करें">🔇</button>
             </div>
-            <p class="card-desc">हर मछली उसी तरफ़ तैरती है जिधर उसका मुँह है: तालाब ख़ाली करने के लिए सही क्रम में टैप करें। सुनहरी कोई को शार्क से पहले निकालें। मेंढक, कछुए, केकड़े और ऑक्टोपस हर तालाब बदल देते हैं।<span class="facts">मुफ़्त, विज्ञापनों के साथ · 17 भाषाएँ · ऑफ़लाइन चलता है</span></p>
+            <p class="card-desc">हर मछली उसी तरफ़ तैरती है जिधर उसका मुँह है: तालाब ख़ाली करने के लिए सही क्रम में टैप करें। सुनहरी Koi को शार्क से पहले निकालें। मेंढक, कछुए, केकड़े और ऑक्टोपस हर तालाब बदल देते हैं।<span class="facts">मुफ़्त, विज्ञापनों के साथ · 17 भाषाएँ · ऑफ़लाइन चलता है</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.koidrift" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -933,7 +935,7 @@
               <video src="/assets/video/twinkletangle.mp4" poster="/assets/video/twinkletangle.jpg" muted loop playsinline controls preload="none" aria-label="Twinkle Tangle – वीडियो"></video>
               <button class="vsound" type="button" aria-label="आवाज़ चालू करें">🔇</button>
             </div>
-            <p class="card-desc">बल्ब खींचें जब तक कोई तार न कटे; लाइटें चमककर छिपी तस्वीर बनाती हैं। 40 लेवल, रोज़ की पहेली और जमा करने को 15 तस्वीरें।<span class="facts">मुफ़्त, विज्ञापनों के साथ · 17 भाषाएँ · ऑफ़लाइन चलता है</span></p>
+            <p class="card-desc">बल्ब तब तक खींचें जब तक तारों का एक-दूसरे को काटना बंद न हो जाए; लाइटें चमककर छिपी तस्वीर बनाती हैं। 40 लेवल, रोज़ की पहेली और जमा करने को 15 तस्वीरें।<span class="facts">मुफ़्त, विज्ञापनों के साथ · 17 भाषाएँ · ऑफ़लाइन चलता है</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.twinkletangle" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -1127,7 +1129,7 @@
               <img class="card-icon" src="/assets/traplane.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Trap Lane: Troll Platformer</bdi></h3>
-                <div class="card-tagline">दौड़ें, कूदें, किसी पर भरोसा न करें</div>
+                <div class="card-tagline">दौड़ें, कूदें, किसी चीज़ पर भरोसा न करें</div>
               </div>
             </div>
             <div class="card-video">

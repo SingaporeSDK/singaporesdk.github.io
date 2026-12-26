@@ -29,8 +29,8 @@
 @soundoff|Desligar som
 @video|vídeo
 @language|Idioma
-buskaki|Chegadas de ônibus de Singapura em tempo real|Chegadas ao vivo em todos os pontos de Singapura, detecção do ponto mais próximo, posição dos ônibus no mapa e Live Activity no iPhone. Usa a API pública LTA DataMall.
-counteverypenny|Um caderno de gastos à moda antiga com total ao vivo|Anote seus gastos em uma página que parece um caderno escrito à mão e veja o total do mês se somar. Pesquise anotações e compartilhe relatórios em PDF. 32 moedas. Seus dados ficam no seu celular.
+buskaki|Chegadas de ônibus de Singapura em tempo real|Chegadas ao vivo em todos os pontos de Singapura, detecção do ponto mais próximo, posição dos ônibus no mapa e Atividade ao Vivo no iPhone. Usa a API pública LTA DataMall.
+counteverypenny|Um caderno de gastos à moda antiga com total ao vivo|Anote seus gastos em uma página que parece um caderno escrito à mão e veja o total do mês crescer. Pesquise anotações e compartilhe relatórios em PDF. 32 moedas. Seus dados ficam no seu celular.
 unpack|Abra arquivos ZIP, RAR, 7z e tar|Escolha um arquivo e ele é extraído na sua pasta Download, mesmo com senha ou dividido em partes. Não pede permissões.
 callmelater|Chat e ligações de lembrete agendadas|Converse com a família e os amigos e agende uma ligação que toca no celular deles na hora certa e lê seu lembrete em voz alta ou toca a sua própria voz. As ligações de calendário avisam você antes dos eventos. Grátis, com plano Plus opcional.
 cubecoach|Resolva um cubo 3x3 ou 2x2 passo a passo|Pinte as cores do seu cubo, o app aponta os erros e depois você segue uma solução curta com giros 3D animados. Inclui cronômetro e guia de movimentos.
@@ -41,7 +41,7 @@ wheeloflife|Veja sua vida, dê um passo|Arraste cada fatia para mostrar o quanto
 singlefocus|Conclua uma meta, passo a passo|Escolha a meta que mais importa, divida em marcos e pequenos passos e vá marcando. A tela inicial sempre mostra o próximo passo. Tudo fica salvo no seu aparelho.
 growuprush|Corra por uma vida inteira|Cresça de um bebê que engatinha até virar avô em 19 fases da vida, cada uma com um minijogo curto: corrida de patos, kung fu, carros, trens, jatos e um ataque alienígena na Lua.
 sleighsweep|Empurre os presentes para a chaminé certa|Dirija um limpa-neve e empurre cada presente para a chaminé da mesma cor. Uma regra nova a cada 4 níveis: gelo, esteiras, radar noturno e chaminés com tempo.
-lioncityhustle|De entregador a magnata de Singapura|Comece como entregador de comida em Punggol e suba por 8 trabalhos em lugares reais de Singapura, até investir em Marina Bay. Aprenda habilidades, compre vans, cafés e torres e chegue a 1.000.000 de pontos.
+lioncityhustle|De entregador a magnata de Singapura|Comece como entregador de comida em Punggol e suba por 8 trabalhos em lugares reais de Singapura, até operar na bolsa em Marina Bay. Aprenda habilidades, compre vans, cafés e torres e chegue a 1.000.000 de pontos.
 mysterygarage|Compre uma garagem trancada e arrume a bagunça|Compre uma garagem sem saber o que há dentro, corte o cadeado e coloque cada item na caixa certa antes que a bandeja encha. Encontre tesouros e compre garagens maiores.
 vaultspin|Cinco tipos de fechadura, uma joia|Cada cofre é uma fechadura diferente: alinhe anéis, encaixe engrenagens, gire números, conecte canos e empurre pinos. Um cofre novo a cada 5 níveis, e cada toque vira música.
 orbitdrop|Jogo de anéis com um só toque|Toque quando a abertura estiver sob a estrelinha para cair entre os anéis e acordar o planeta dorminhoco. Quatro mundos, um anel chefe a cada 10 níveis e um presente diário.
@@ -57,7 +57,7 @@ colorcity|Pinte Singapura número a número|Escolha uma cor, toque nos números 
 colorsofsingapore|Pinte Singapura na tela ou no papel|50 imagens em pixels: o Merlion, o MRT, o táxi amarelo, o caranguejo apimentado e mais. Pinte por números com toques ou imprima a imagem com a legenda de cores e pinte em casa.
 reefcensus|Um peixe por linha, coluna e coral|Coloque exatamente um peixe em cada linha, coluna e área de coral, sem que se toquem nem na diagonal. 60 recifes de 4x4 a 9x9, cada um com uma única solução, e um diário.
 clamdive|Escolha uma ostra, fuja das enguias, suba rico|Escolha 1 de 4 ostras por fileira, cuide do ar, desvie das enguias e suba para guardar suas pérolas. Melhorias de equipamento e mergulho diário.
-raingarden|Faça chover e cultive um jardim|Toque no céu e veja as gotas quicarem nas folhas até os vasos. Cultive margaridas, abóboras e mangueiras em cinco jardins temáticos.
+raingarden|Faça chover e cultive um jardim|Toque no céu e veja as gotas quicarem nas folhas até os vasos. Cultive margaridas, abóboras e pés de manga em cinco jardins temáticos.
 twinkletangle|Desembarace as luzes, revele a imagem|Arraste as lâmpadas até nenhum fio se cruzar; as luzes brilham e formam uma imagem escondida. 40 níveis, desafio diário e 15 imagens para colecionar.
 mahjongdoctor|Aprenda mahjong de verdade jogando|Cada nível é um paciente com uma mão de mahjong doente: compre uma peça, descarte outra e forme 4 conjuntos e 1 par antes que as jogadas acabem. A visão de raio X e as dicas ensinam as regras. 50 níveis, desafio diário e modo sem fim.
 ghostline|Desenhe. Role. Vença o fantasma.|Desenhe uma linha e a bola rola por ela até o copo enquanto uma bola fantasma disputa com você. 50 níveis de física com espinhos, trampolins, portais e vento, e um desafio diário.

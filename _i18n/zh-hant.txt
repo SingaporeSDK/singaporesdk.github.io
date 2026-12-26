@@ -22,7 +22,7 @@
 @P|可選購內購項目
 @O|可離線使用
 @L|{n} 種語言
-@built|由 Lalit Kumar Verma 博士在新加坡製作
+@built|由 Dr. Lalit Kumar Verma在新加坡製作
 @contact|聯絡
 @visits|次造訪 · 不使用 Cookie
 @soundon|開啟聲音

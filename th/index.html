@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -380,7 +382,7 @@
                 <div class="card-tagline">เปิดไฟล์ ZIP, RAR, 7z และ tar</div>
               </div>
             </div>
-            <p class="card-desc">เลือกไฟล์บีบอัดแล้วแตกลงโฟลเดอร์ดาวน์โหลดได้เลย แม้จะมีรหัสผ่านหรือแบ่งหลายส่วน ไม่ขอสิทธิ์ใดๆ<span class="facts">ฟรี · ไม่มีโฆษณา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">เลือกไฟล์บีบอัดแล้วแตกลงโฟลเดอร์ดาวน์โหลดได้เลย แม้จะมีรหัสผ่านหรือแบ่งหลายส่วน ไม่ขอสิทธิ์ใดๆ<span class="facts">ฟรี · ไม่มีโฆษณา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=app.unpack" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -430,7 +432,7 @@
               <video src="/assets/video/cubecoach.mp4" poster="/assets/video/cubecoach.jpg" muted loop playsinline controls preload="none" aria-label="Cube Coach: Step Solver – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">ระบายสีหน้าลูกบาศก์ของคุณ แอปจะชี้จุดที่ผิด แล้วทำตามวิธีแก้สั้นๆ ที่มีภาพหมุน 3 มิติ มีตัวจับเวลาและคู่มือท่าหมุน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">ระบายสีหน้าลูกบาศก์ของคุณ แอปจะชี้จุดที่ผิด แล้วทำตามวิธีแก้สั้นๆ ที่มีภาพหมุน 3 มิติ มีตัวจับเวลาและคู่มือท่าหมุน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.cubecoach" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -502,7 +504,7 @@
                 <div class="card-tagline">มองชีวิตของคุณ แล้วก้าวหนึ่งก้าว</div>
               </div>
             </div>
-            <p class="card-desc">ลากแต่ละส่วนเพื่อบอกว่าด้านนั้นของชีวิตเต็มแค่ไหน ดูวงล้อของคุณหมุนไป แล้วเลือกก้าวเล็กๆ หนึ่งก้าว กลับมาใหม่แล้วเปรียบเทียบ<span class="facts">ไม่มีโฆษณา · ไม่ต้องมีบัญชี · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">ลากแต่ละส่วนเพื่อบอกว่าด้านนั้นของชีวิตเต็มแค่ไหน ดูวงล้อของคุณหมุนไป แล้วเลือกก้าวเล็กๆ หนึ่งก้าว กลับมาใหม่แล้วเปรียบเทียบ<span class="facts">ไม่มีโฆษณา · ไม่ต้องมีบัญชี · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.wheellife" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -655,7 +657,7 @@
               <video src="/assets/video/orbitdrop.mp4" poster="/assets/video/orbitdrop.jpg" muted loop playsinline controls preload="none" aria-label="Orbit Drop: Wake the Planet – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">แตะเมื่อช่องว่างอยู่ใต้ดาวดวงน้อยเพื่อร่วงผ่านวงแหวนที่หมุน แล้วปลุกดาวเคราะห์ที่หลับอยู่ มีสี่โลก วงแหวนบอสทุก 10 ด่าน และของขวัญประจำวัน<span class="facts">ฟรี มีโฆษณา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">แตะเมื่อช่องว่างอยู่ใต้ดาวดวงน้อยเพื่อร่วงผ่านวงแหวนที่หมุน แล้วปลุกดาวเคราะห์ที่หลับอยู่ มีสี่โลก วงแหวนบอสทุก 10 ด่าน และของขวัญประจำวัน<span class="facts">ฟรี มีโฆษณา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.orbitdrop" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -673,7 +675,7 @@
               <img class="card-icon" src="/assets/dreamcart.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>DreamCart: Shopping Simulator</bdi></h3>
-                <div class="card-tagline">ช้อปทั้งวันด้วยเหรียญปลอม</div>
+                <div class="card-tagline">ช้อปทั้งวันด้วยเหรียญในเกม</div>
               </div>
             </div>
             <div class="card-video">
@@ -730,7 +732,7 @@
               <video src="/assets/video/koidrift.mp4" poster="/assets/video/koidrift.jpg" muted loop playsinline controls preload="none" aria-label="Koi Drift: Pond Puzzle – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">ปลาคาร์ปว่ายไปทางที่หันหน้า: แตะตามลำดับที่ถูกเพื่อเคลียร์บ่อ พาปลาคาร์ปทองออกไปก่อนฉลามมา กบ เต่า ปู และปลาหมึกทำให้แต่ละบ่อไม่เหมือนกัน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">ปลาคาร์ปว่ายไปทางที่หันหน้า: แตะตามลำดับที่ถูกเพื่อเคลียร์บ่อ พาปลาคาร์ปทองออกไปก่อนฉลามมา กบ เต่า ปู และปลาหมึกทำให้แต่ละบ่อไม่เหมือนกัน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.koidrift" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -751,7 +753,7 @@
                 <div class="card-tagline">หมุนโหล ให้ชั้นละหนึ่งเครื่องเทศ</div>
               </div>
             </div>
-            <p class="card-desc">หมุนปุ่มเพื่อให้โหลสี่ใบรอบๆ หมุนไป จนแต่ละชั้นมีเครื่องเทศชนิดเดียว กว่า 120 ด่าน มีปุ่มขึ้นสนิม โจทย์ประจำวัน และคำใบ้<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">หมุนปุ่มเพื่อให้โหลสี่ใบรอบๆ หมุนไป จนแต่ละชั้นมีเครื่องเทศชนิดเดียว กว่า 120 ด่าน มีปุ่มขึ้นสนิม โจทย์ประจำวัน และคำใบ้<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="/spicetwist/privacy">ความเป็นส่วนตัว</a>
             </div>
@@ -764,7 +766,7 @@
                 <div class="card-tagline">คืนของหายทุกชิ้นลงกล่อง</div>
               </div>
             </div>
-            <p class="card-desc">แตะของหายเพื่อส่งลงกล่องที่ตรงกัน ยังไม่มีกล่อง? ของจะรอบนชั้นเล็กๆ จึงต้องวางแผน มีกล่องประจำวันและคำใบ้<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">แตะของหายเพื่อส่งลงกล่องที่ตรงกัน ยังไม่มีกล่อง? ของจะรอบนชั้นเล็กๆ จึงต้องวางแผน มีกล่องประจำวันและคำใบ้<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="/lostfound/privacy">ความเป็นส่วนตัว</a>
             </div>
@@ -777,7 +779,7 @@
                 <div class="card-tagline">ออกตัวที่ GO เปลี่ยนเกียร์ตอนเขียว</div>
               </div>
             </div>
-            <p class="card-desc">แข่ง 200 เมตรแตะเดียวบนถนนตึกแถวสีสดใส ออกตัวเมื่อไฟเขียว เปลี่ยนเกียร์เมื่อเข็มเข้าโซนเขียว ชนะคู่แข่ง 11 คน และอัปเกรดสามล้อของคุณ<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">แข่ง 200 เมตรแตะเดียวบนถนนตึกแถวสีสดใส ออกตัวเมื่อไฟเขียว เปลี่ยนเกียร์เมื่อเข็มเข้าโซนเขียว ชนะคู่แข่ง 11 คน และอัปเกรดสามล้อของคุณ<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="/trishawsprint/privacy">ความเป็นส่วนตัว</a>
             </div>
@@ -794,7 +796,7 @@
               <video src="/assets/video/stitchhoop.mp4" poster="/assets/video/stitchhoop.jpg" muted loop playsinline controls preload="none" aria-label="Stitch Hoop: Picture Cross – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">ปริศนาโนโนแกรมแบบปักครอสติช: ตัวเลขบอกว่ามีกี่ฝีเข็มติดกัน ปักช่องที่ถูกแล้วภาพจะปรากฏ 154 ภาพตั้งแต่ 5x5 ถึง 10x10 และภาพประจำวัน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">ปริศนาโนโนแกรมแบบปักครอสติช: ตัวเลขบอกว่ามีกี่ฝีเข็มติดกัน ปักช่องที่ถูกแล้วภาพจะปรากฏ 154 ภาพตั้งแต่ 5x5 ถึง 10x10 และภาพประจำวัน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.stitchhoop" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -811,7 +813,7 @@
                 <div class="card-tagline">แตะ ซ้อนชั้น ทำออร์เดอร์ให้ครบ</div>
               </div>
             </div>
-            <p class="card-desc">แตะเพื่อปล่อยขนมชั้นกูเอะลาปิสทีละชั้น ส่วนที่ยื่นออกมาจะถูกตัด เลี่ยงแป้งเสีย ทำให้ครบ 40 ออร์เดอร์ แล้วเล่นต่อได้ไม่สิ้นสุด<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">แตะเพื่อปล่อยขนมชั้นกูเอะลาปิสทีละชั้น ส่วนที่ยื่นออกมาจะถูกตัด เลี่ยงแป้งเสีย ทำให้ครบ 40 ออร์เดอร์ แล้วเล่นต่อได้ไม่สิ้นสุด<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="/lapisstack/privacy">ความเป็นส่วนตัว</a>
             </div>
@@ -828,7 +830,7 @@
               <video src="/assets/video/colorcity.mp4" poster="/assets/video/colorcity.jpg" muted loop playsinline controls preload="none" aria-label="Color City – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">เลือกสี แตะตัวเลข แล้วดูสิงคโปร์มีชีวิตขึ้นมา 300 ภาพใน 15 ย่าน: มารีนาเบย์ ไชนาทาวน์ ชางงี เซ็นโตซ่า และอื่นๆ<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">เลือกสี แตะตัวเลข แล้วดูสิงคโปร์มีชีวิตขึ้นมา 300 ภาพใน 15 ย่าน: มารีนาเบย์ ไชนาทาวน์ ชางงี เซ็นโตซ่า และอื่นๆ<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.colorcity" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -849,7 +851,7 @@
               <video src="/assets/video/colorsofsingapore.mp4" poster="/assets/video/colorsofsingapore.jpg" muted loop playsinline controls preload="none" aria-label="Colors of Singapore – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">50 ภาพพิกเซล: เมอร์ไลออน รถไฟ MRT แท็กซี่สีเหลือง ปูผัดพริก และอื่นๆ แตะระบายตามตัวเลข หรือพิมพ์ภาพพร้อมตารางสีไปลงสีที่บ้าน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">50 ภาพพิกเซล: เมอร์ไลออน รถไฟ MRT แท็กซี่สีเหลือง ปูผัดพริก และอื่นๆ แตะระบายตามตัวเลข หรือพิมพ์ภาพพร้อมตารางสีไปลงสีที่บ้าน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.colorsofsingapore" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -870,7 +872,7 @@
               <video src="/assets/video/reefcensus.mp4" poster="/assets/video/reefcensus.jpg" muted loop playsinline controls preload="none" aria-label="Reef Census: Logic Puzzle – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">วางปลาหนึ่งตัวพอดีในทุกแถว คอลัมน์ และเขตปะการัง ห้ามแตะกันแม้ในแนวทแยง 60 แนวปะการังตั้งแต่ 4x4 ถึง 9x9 แต่ละด่านมีคำตอบเดียว และด่านประจำวัน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">วางปลาหนึ่งตัวพอดีในทุกแถว คอลัมน์ และเขตปะการัง ห้ามแตะกันแม้ในแนวทแยง 60 แนวปะการังตั้งแต่ 4x4 ถึง 9x9 แต่ละด่านมีคำตอบเดียว และด่านประจำวัน<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.reefcensus" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -891,7 +893,7 @@
               <video src="/assets/video/clamdive.mp4" poster="/assets/video/clamdive.jpg" muted loop playsinline controls preload="none" aria-label="Clam Dive – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">เลือกหอย 1 จาก 4 ตัวในแต่ละแถว คอยดูอากาศ หลบปลาไหล แล้วขึ้นผิวน้ำเพื่อเก็บไข่มุก อัปเกรดอุปกรณ์และดำน้ำประจำวันได้<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">เลือกหอย 1 จาก 4 ตัวในแต่ละแถว คอยดูอากาศ หลบปลาไหล แล้วขึ้นผิวน้ำเพื่อเก็บไข่มุก อัปเกรดอุปกรณ์และดำน้ำประจำวันได้<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.clamdive" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -912,7 +914,7 @@
               <video src="/assets/video/raingarden.mp4" poster="/assets/video/raingarden.jpg" muted loop playsinline controls preload="none" aria-label="Rain Garden – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">แตะท้องฟ้าแล้วดูหยดฝนกระเด้งจากใบไม้ลงกระถาง ปลูกเดซี่ ฟักทอง และต้นมะม่วงในสวนห้าแบบ<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">แตะท้องฟ้าแล้วดูหยดฝนกระเด้งจากใบไม้ลงกระถาง ปลูกเดซี่ ฟักทอง และต้นมะม่วงในสวนห้าแบบ<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.raingarden" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -933,7 +935,7 @@
               <video src="/assets/video/twinkletangle.mp4" poster="/assets/video/twinkletangle.jpg" muted loop playsinline controls preload="none" aria-label="Twinkle Tangle – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">ลากหลอดไฟจนไม่มีสายใดไขว้กัน แล้วไฟจะสว่างและเรียงเป็นภาพที่ซ่อนอยู่ 40 ด่าน ปริศนาประจำวัน และ 15 ภาพให้สะสม<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">ลากหลอดไฟจนไม่มีสายใดไขว้กัน แล้วไฟจะสว่างและเรียงเป็นภาพที่ซ่อนอยู่ 40 ด่าน ปริศนาประจำวัน และ 15 ภาพให้สะสม<span class="facts">ฟรี มีโฆษณา · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.twinkletangle" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -958,7 +960,7 @@
               <video src="/assets/video/mahjongdoctor.mp4" poster="/assets/video/mahjongdoctor.jpg" muted loop playsinline controls preload="none" aria-label="Mahjong Hand Doctor – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">แต่ละด่านคือคนไข้ที่มีมือไพ่นกกระจอกป่วย: จั่วหนึ่งตัว ทิ้งหนึ่งตัว แล้วจัดให้ได้ 4 ชุดกับ 1 คู่ก่อนหมดตา มุมมองเอกซเรย์และคำใบ้ช่วยสอนกติกา 50 ด่าน ปริศนาประจำวัน และโหมดไม่สิ้นสุด<span class="facts">ฟรี มีโฆษณา · มีการซื้อที่เลือกได้ · 18 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">แต่ละด่านคือคนไข้ที่มีมือไพ่นกกระจอกป่วย: จั่วหนึ่งตัว ทิ้งหนึ่งตัว แล้วจัดให้ได้ 4 ชุดกับ 1 คู่ก่อนหมดตา มุมมองเอกซเรย์และคำใบ้ช่วยสอนกติกา 50 ด่าน ปริศนาประจำวัน และโหมดไม่สิ้นสุด<span class="facts">ฟรี มีโฆษณา · มีรายการซื้อเพิ่มเติม (ไม่บังคับ) · 18 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6850045708" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -979,7 +981,7 @@
               <video src="/assets/video/ghostline.mp4" poster="/assets/video/ghostline.jpg" muted loop playsinline controls preload="none" aria-label="Ghost Line – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">วาดเส้นหนึ่งเส้นแล้วลูกบอลจะกลิ้งตามเส้นลงแก้ว ขณะที่ลูกบอลผีแข่งกับคุณ 50 ด่านฟิสิกส์ที่มีหนาม แทรมโพลีน พอร์ทัล และลม พร้อมโจทย์ประจำวัน<span class="facts">ฟรี มีโฆษณา · มีการซื้อที่เลือกได้ · 18 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">วาดเส้นหนึ่งเส้นแล้วลูกบอลจะกลิ้งตามเส้นลงแก้ว ขณะที่ลูกบอลผีแข่งกับคุณ 50 ด่านฟิสิกส์ที่มีหนาม แทรมโพลีน พอร์ทัล และลม พร้อมโจทย์ประจำวัน<span class="facts">ฟรี มีโฆษณา · มีรายการซื้อเพิ่มเติม (ไม่บังคับ) · 18 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6850152791" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -1000,7 +1002,7 @@
               <video src="/assets/video/oddcouple.mp4" poster="/assets/video/oddcouple.jpg" muted loop playsinline controls preload="none" aria-label="Odd Couple: Pair Puzzle – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">แตะสองชิ้นที่เข้าคู่กัน เช่น แม่กุญแจกับลูกกุญแจ ถาดมีที่น้อยจึงต้องวางแผน บางชิ้นไม่มีคู่ 50 ด่านและโจทย์ประจำวัน<span class="facts">ฟรี มีโฆษณา · มีการซื้อที่เลือกได้ · 17 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">แตะสองชิ้นที่เข้าคู่กัน เช่น แม่กุญแจกับลูกกุญแจ ถาดมีที่น้อยจึงต้องวางแผน บางชิ้นไม่มีคู่ 50 ด่านและโจทย์ประจำวัน<span class="facts">ฟรี มีโฆษณา · มีรายการซื้อเพิ่มเติม (ไม่บังคับ) · 17 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6850217048" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -1064,7 +1066,7 @@
               <img class="card-icon" src="/assets/goingviral.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Going Viral: Office Pranks</bdi></h3>
-                <div class="card-tagline">แกล้งกันในออฟฟิศ อย่าให้ถูกจับ</div>
+                <div class="card-tagline">แกล้งกันในออฟฟิศ อย่าให้โดนจับได้</div>
               </div>
             </div>
             <div class="card-video">
@@ -1113,7 +1115,7 @@
               <video src="/assets/video/forgebots.mp4" poster="/assets/video/forgebots.jpg" muted loop playsinline controls preload="none" aria-label="Forgebots: Build &amp; Battle – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">ประกอบหัว แขน ปีก และอาวุธเป็นหุ่นยนต์หรือเอเลียนของคุณเอง นำกองทัพของมัน เลือกประตูที่ดีกว่า แล้วชนะบอส มีมอนสเตอร์พร้อมใช้ 200 ตัว<span class="facts">ฟรี มีโฆษณา · มีการซื้อที่เลือกได้ · 18 ภาษา</span></p>
+            <p class="card-desc">ประกอบหัว แขน ปีก และอาวุธเป็นหุ่นยนต์หรือเอเลียนของคุณเอง นำกองทัพของมัน เลือกประตูที่ดีกว่า แล้วชนะบอส มีมอนสเตอร์พร้อมใช้ 200 ตัว<span class="facts">ฟรี มีโฆษณา · มีรายการซื้อเพิ่มเติม (ไม่บังคับ) · 18 ภาษา</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6850546814" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -1134,7 +1136,7 @@
               <video src="/assets/video/traplane.mp4" poster="/assets/video/traplane.jpg" muted loop playsinline controls preload="none" aria-label="Trap Lane: Troll Platformer – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">ด่านนี้โกหก: พื้นหาย เพดานถล่ม ประตูวิ่งหนี รู้ทันกลแล้วหัวเราะ รอบหน้าก็ผ่าน 30 ด่าน บวกด่านยากอีก 30 และกับดักใหม่ทุกวัน<span class="facts">ฟรี มีโฆษณา · 18 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">ด่านนี้โกหก: พื้นหาย เพดานถล่ม ประตูวิ่งหนี รู้ทันกลแล้วหัวเราะ รอบหน้าก็ผ่าน 30 ด่าน บวกด่านยากอีก 30 และกับดักใหม่ทุกวัน<span class="facts">ฟรี มีโฆษณา · 18 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6850750030" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -1155,7 +1157,7 @@
               <video src="/assets/video/nightmarketrush.mp4" poster="/assets/video/nightmarketrush.jpg" muted loop playsinline controls preload="none" aria-label="Night Market Rush: Food Merge – วิดีโอ"></video>
               <button class="vsound" type="button" aria-label="เปิดเสียง">🔇</button>
             </div>
-            <p class="card-desc">เปิดรถขายอาหารในตลาดกลางคืนสิงคโปร์ รวมอาหารเหมือนกันสองจานให้เป็นจานที่ดีกว่า แล้วเสิร์ฟชาชัก สะเต๊ะ และลักซาให้ทันเวลา 5 ตลาด 20 เมนู และโจทย์ประจำวัน<span class="facts">ฟรี มีโฆษณา · 18 ภาษา · เล่นออฟไลน์ได้</span></p>
+            <p class="card-desc">เปิดรถขายอาหารในตลาดกลางคืนสิงคโปร์ รวมอาหารเหมือนกันสองจานให้เป็นจานที่ดีกว่า แล้วเสิร์ฟชาชัก สะเต๊ะ และลักซาให้ทันเวลา 5 ตลาด 20 เมนู และโจทย์ประจำวัน<span class="facts">ฟรี มีโฆษณา · 18 ภาษา · ใช้งานออฟไลน์ได้</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6851611876" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>

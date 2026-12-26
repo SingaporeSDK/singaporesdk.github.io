@@ -29,8 +29,8 @@
 @soundoff|Desactivar sonido
 @video|vídeo
 @language|Idioma
-buskaki|Llegadas de autobuses de Singapur en tiempo real|Llegadas en vivo de todas las paradas de Singapur, detección de la parada más cercana, posición de los autobuses en el mapa y Live Activity en iPhone. Usa la API pública LTA DataMall.
-counteverypenny|Una libreta de gastos a la antigua con total en vivo|Anota tus gastos en una página que parece una libreta escrita a mano y mira cómo se suma el total del mes. Busca apuntes y comparte informes en PDF. 32 monedas. Tus datos se quedan en tu teléfono.
+buskaki|Llegadas de autobuses de Singapur en tiempo real|Llegadas en vivo de todas las paradas de Singapur, detección de la parada más cercana, posición de los autobuses en el mapa y Actividad en directo en iPhone. Usa la API pública LTA DataMall.
+counteverypenny|Una libreta de gastos a la antigua con total en vivo|Anota tus gastos en una página que parece una libreta escrita a mano y mira cómo crece el total del mes. Busca apuntes y comparte informes en PDF. 32 monedas. Tus datos se quedan en tu teléfono.
 unpack|Abre archivos ZIP, RAR, 7z y tar|Elige un archivo y se extrae en tu carpeta de Descargas, incluso si tiene contraseña o varias partes. No pide permisos.
 callmelater|Chat y llamadas de recordatorio programadas|Chatea con familia y amigos y programa una llamada que suena en su teléfono a la hora justa y lee tu recordatorio en voz alta o reproduce tu propia voz. Las llamadas de calendario te avisan antes de cada evento. Gratis, con plan Plus opcional.
 cubecoach|Resuelve un cubo 3x3 o 2x2 paso a paso|Pinta los colores de tu cubo, la app te señala los errores y luego sigues una solución corta con giros 3D animados. Incluye cronómetro y guía de movimientos.
@@ -41,7 +41,7 @@ wheeloflife|Mira tu vida, da un paso|Arrastra cada porción para mostrar cómo d
 singlefocus|Termina una meta, paso a paso|Elige la meta que más importa, divídela en hitos y pasos pequeños y ve marcándolos. La pantalla de inicio siempre muestra el siguiente paso. Todo se guarda en tu dispositivo.
 growuprush|Corre a través de toda una vida|Crece desde un bebé que gatea hasta ser abuelo en 19 etapas, cada una con un minijuego corto: carreras de patos, kung fu, coches, trenes, aviones y un ataque alienígena en la Luna.
 sleighsweep|Empuja los regalos a la chimenea correcta|Conduce un quitanieves y empuja cada regalo a la chimenea de su color. Una regla nueva cada 4 niveles: hielo, cintas transportadoras, radar nocturno y chimeneas con tiempo.
-lioncityhustle|De repartidor a magnate de Singapur|Empieza como repartidor de comida en Punggol y asciende por 8 trabajos en lugares reales de Singapur, hasta invertir en Marina Bay. Aprende habilidades, compra furgonetas, cafés y torres y llega a 1.000.000 de puntos.
+lioncityhustle|De repartidor a magnate de Singapur|Empieza como repartidor de comida en Punggol y asciende por 8 trabajos en lugares reales de Singapur, hasta operar en bolsa en Marina Bay. Aprende habilidades, compra furgonetas, cafés y torres y llega a 1.000.000 de puntos.
 mysterygarage|Compra un garaje cerrado y ordena el desastre|Compra un garaje sin saber qué hay dentro, corta el candado y pon cada objeto en su caja antes de que se llene la bandeja. Encuentra tesoros y compra garajes más grandes.
 vaultspin|Cinco tipos de cerradura, una gema|Cada bóveda es una cerradura distinta: alinea anillos, encaja engranajes, gira números, conecta tuberías y empuja pernos. Una bóveda nueva cada 5 niveles, y cada toque suena a música.
 orbitdrop|Juego de anillos de un solo toque|Toca cuando el hueco quede bajo la estrellita para caer entre los anillos y despertar al planeta dormido. Cuatro mundos, un anillo jefe cada 10 niveles y un regalo diario.

@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -343,7 +345,7 @@
                 <div class="card-tagline">Chegadas de ônibus de Singapura em tempo real</div>
               </div>
             </div>
-            <p class="card-desc">Chegadas ao vivo em todos os pontos de Singapura, detecção do ponto mais próximo, posição dos ônibus no mapa e Live Activity no iPhone. Usa a API pública LTA DataMall.</p>
+            <p class="card-desc">Chegadas ao vivo em todos os pontos de Singapura, detecção do ponto mais próximo, posição dos ônibus no mapa e Atividade ao Vivo no iPhone. Usa a API pública LTA DataMall.</p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.sgbus" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -364,7 +366,7 @@
                 <div class="card-tagline">Um caderno de gastos à moda antiga com total ao vivo</div>
               </div>
             </div>
-            <p class="card-desc">Anote seus gastos em uma página que parece um caderno escrito à mão e veja o total do mês se somar. Pesquise anotações e compartilhe relatórios em PDF. 32 moedas. Seus dados ficam no seu celular.<span class="facts">Sem conta</span></p>
+            <p class="card-desc">Anote seus gastos em uma página que parece um caderno escrito à mão e veja o total do mês crescer. Pesquise anotações e compartilhe relatórios em PDF. 32 moedas. Seus dados ficam no seu celular.<span class="facts">Sem conta</span></p>
             <div class="store-row">
               <a class="badge" href="/counteverypenny/privacy.html">
                 Privacidade
@@ -592,7 +594,7 @@
               <video src="/assets/video/lioncityhustle.mp4" poster="/assets/video/lioncityhustle.jpg" muted loop playsinline controls preload="none" aria-label="Lion City Hustle – vídeo"></video>
               <button class="vsound" type="button" aria-label="Ligar som">🔇</button>
             </div>
-            <p class="card-desc">Comece como entregador de comida em Punggol e suba por 8 trabalhos em lugares reais de Singapura, até investir em Marina Bay. Aprenda habilidades, compre vans, cafés e torres e chegue a 1.000.000 de pontos.<span class="facts">Grátis, com anúncios</span></p>
+            <p class="card-desc">Comece como entregador de comida em Punggol e suba por 8 trabalhos em lugares reais de Singapura, até operar na bolsa em Marina Bay. Aprenda habilidades, compre vans, cafés e torres e chegue a 1.000.000 de pontos.<span class="facts">Grátis, com anúncios</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.lioncityhustle" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -912,7 +914,7 @@
               <video src="/assets/video/raingarden.mp4" poster="/assets/video/raingarden.jpg" muted loop playsinline controls preload="none" aria-label="Rain Garden – vídeo"></video>
               <button class="vsound" type="button" aria-label="Ligar som">🔇</button>
             </div>
-            <p class="card-desc">Toque no céu e veja as gotas quicarem nas folhas até os vasos. Cultive margaridas, abóboras e mangueiras em cinco jardins temáticos.<span class="facts">Grátis, com anúncios · 17 idiomas · Funciona offline</span></p>
+            <p class="card-desc">Toque no céu e veja as gotas quicarem nas folhas até os vasos. Cultive margaridas, abóboras e pés de manga em cinco jardins temáticos.<span class="facts">Grátis, com anúncios · 17 idiomas · Funciona offline</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.raingarden" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>

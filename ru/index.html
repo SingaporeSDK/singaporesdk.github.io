@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -324,7 +326,7 @@
       <section class="maker" id="about" aria-labelledby="about-title">
         <h2 id="about-title">О проекте</h2>
         <p>SingaporeSDK — хобби-проект Лалита Кумара Вермы в Сингапуре. Он делает эти приложения, игры и инструменты в свободное время, для удовольствия.</p>
-        <p>Здесь есть приложения для iOS и Android, казуальные игры на языках числом до 19, приложение с прибытием автобусов Сингапура на базе API LTA DataMall, веб-сервис фото на паспорт и расширения для Chrome.</p>
+        <p>Здесь есть приложения для iOS и Android, казуальные игры с поддержкой до 19 языков, приложение со временем прибытия автобусов Сингапура на базе API LTA DataMall, веб-сервис фото на паспорт и расширения для Chrome.</p>
         <div class="store-row" style="margin-top:20px">
           <a class="badge" href="https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428" target="_blank" rel="noopener me">Все приложения в App Store</a>
           <a class="badge" href="https://play.google.com/store/apps/dev?id=7395024328074312119" target="_blank" rel="noopener me">Все приложения в Google Play</a>
@@ -464,7 +466,7 @@
                 <div class="card-tagline">Напомнит, пока срок не вышел</div>
               </div>
             </div>
-            <p class="card-desc">Храните сроки годности продуктов, лекарств и паспортов в одном списке. Сфотографируйте дату, чтобы внести её, и получите напоминание вовремя. Можно попробовать бесплатно, годовой Premium по желанию.</p>
+            <p class="card-desc">Храните в одном списке сроки годности продуктов и лекарств и сроки действия паспортов. Сфотографируйте дату, чтобы внести её, и получите напоминание вовремя. Можно попробовать бесплатно, годовой Premium по желанию.</p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6748999550" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -592,7 +594,7 @@
               <video src="/assets/video/lioncityhustle.mp4" poster="/assets/video/lioncityhustle.jpg" muted loop playsinline controls preload="none" aria-label="Lion City Hustle – видео"></video>
               <button class="vsound" type="button" aria-label="Включить звук">🔇</button>
             </div>
-            <p class="card-desc">Начните курьером в Пунгголе и пройдите 8 профессий в реальных местах Сингапура, вплоть до трейдинга в Марина-Бэй. Учитесь, покупайте фургоны, кафе и башни и наберите 1 000 000 очков.<span class="facts">Бесплатно, с рекламой</span></p>
+            <p class="card-desc">Начните курьером в Пунгголе и пройдите 8 профессий в реальных местах Сингапура, вплоть до трейдинга в Марина-Бэй. Учитесь, покупайте фургоны, кафе и небоскрёбы и наберите 1 000 000 очков.<span class="facts">Бесплатно, с рекламой</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.lioncityhustle" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -730,7 +732,7 @@
               <video src="/assets/video/koidrift.mp4" poster="/assets/video/koidrift.jpg" muted loop playsinline controls preload="none" aria-label="Koi Drift: Pond Puzzle – видео"></video>
               <button class="vsound" type="button" aria-label="Включить звук">🔇</button>
             </div>
-            <p class="card-desc">Каждый карп кои плывёт туда, куда смотрит: касайтесь их в правильном порядке, чтобы очистить пруд. Выведите золотого карпа раньше акул. Лягушки, черепахи, крабы и осьминог меняют каждый пруд.<span class="facts">Бесплатно, с рекламой · Языков: 17 · Работает офлайн</span></p>
+            <p class="card-desc">Каждый карп кои плывёт туда, куда смотрит: касайтесь их в правильном порядке, чтобы очистить пруд. Выведите золотого карпа, пока не приплыли акулы. Лягушки, черепахи, крабы и осьминог меняют каждый пруд.<span class="facts">Бесплатно, с рекламой · Языков: 17 · Работает офлайн</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.koidrift" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -972,7 +974,7 @@
               <img class="card-icon" src="/assets/ghostline.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Ghost Line</bdi></h3>
-                <div class="card-tagline">Нарисуй. Прокати. Обгони призрака.</div>
+                <div class="card-tagline">Нарисуйте. Прокатите. Обгоните призрака.</div>
               </div>
             </div>
             <div class="card-video">
@@ -1014,7 +1016,7 @@
               <img class="card-icon" src="/assets/arrowpop.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Arrow Pop: Archery Shooter</bdi></h3>
-                <div class="card-tagline">Прицелься, отпусти, порази цели</div>
+                <div class="card-tagline">Прицельтесь, отпустите, поразите цели</div>
               </div>
             </div>
             <div class="card-video">
@@ -1127,7 +1129,7 @@
               <img class="card-icon" src="/assets/traplane.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Trap Lane: Troll Platformer</bdi></h3>
-                <div class="card-tagline">Беги, прыгай, ничему не верь</div>
+                <div class="card-tagline">Бегите, прыгайте, ничему не верьте</div>
               </div>
             </div>
             <div class="card-video">
@@ -1148,14 +1150,14 @@
               <img class="card-icon" src="/assets/nightmarketrush.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Night Market Rush: Food Merge</bdi></h3>
-                <div class="card-tagline">Соединяй, готовь и быстро подавай</div>
+                <div class="card-tagline">Соединяйте, готовьте и быстро подавайте</div>
               </div>
             </div>
             <div class="card-video">
               <video src="/assets/video/nightmarketrush.mp4" poster="/assets/video/nightmarketrush.jpg" muted loop playsinline controls preload="none" aria-label="Night Market Rush: Food Merge – видео"></video>
               <button class="vsound" type="button" aria-label="Включить звук">🔇</button>
             </div>
-            <p class="card-desc">Управляйте фудтраком на ночном рынке Сингапура. Соединяйте два одинаковых блюда в лучшее и вовремя подавайте тех-тарик, сатай и лаксу. 5 рынков, 20 блюд и задание дня.<span class="facts">Бесплатно, с рекламой · Языков: 18 · Работает офлайн</span></p>
+            <p class="card-desc">Управляйте фудтраком на ночном рынке Сингапура. Соединяйте два одинаковых блюда в одно получше и вовремя подавайте тех-тарик, сатай и лаксу. 5 рынков, 20 блюд и задание дня.<span class="facts">Бесплатно, с рекламой · Языков: 18 · Работает офлайн</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6851611876" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>

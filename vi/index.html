@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -361,7 +363,7 @@
               <img class="card-icon" src="/assets/counteverypenny.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>CountEveryPenny</bdi></h3>
-                <div class="card-tagline">Sổ chi tiêu kiểu xưa với tổng tiền trực tiếp</div>
+                <div class="card-tagline">Sổ chi tiêu kiểu xưa với tổng tiền cập nhật tức thì</div>
               </div>
             </div>
             <p class="card-desc">Ghi chi tiêu lên trang giống sổ viết tay và xem tổng của tháng cộng dần. Tìm ghi chép và chia sẻ báo cáo PDF. 32 loại tiền tệ. Dữ liệu ở lại trên điện thoại của bạn.<span class="facts">Không cần tài khoản</span></p>
@@ -592,7 +594,7 @@
               <video src="/assets/video/lioncityhustle.mp4" poster="/assets/video/lioncityhustle.jpg" muted loop playsinline controls preload="none" aria-label="Lion City Hustle – video"></video>
               <button class="vsound" type="button" aria-label="Bật tiếng">🔇</button>
             </div>
-            <p class="card-desc">Bắt đầu giao đồ ăn ở Punggol và đi lên qua 8 công việc tại các địa điểm có thật ở Singapore, đến giao dịch ở Marina Bay. Học kỹ năng, mua xe tải, quán cà phê, tòa tháp và đạt 1.000.000 điểm.<span class="facts">Miễn phí, có quảng cáo</span></p>
+            <p class="card-desc">Bắt đầu giao đồ ăn ở Punggol và đi lên qua 8 công việc tại các địa điểm có thật ở Singapore, đến giao dịch ở Marina Bay. Học kỹ năng, mua xe van, quán cà phê, tòa tháp và đạt 1.000.000 điểm.<span class="facts">Miễn phí, có quảng cáo</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.lioncityhustle" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -673,7 +675,7 @@
               <img class="card-icon" src="/assets/dreamcart.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>DreamCart: Shopping Simulator</bdi></h3>
-                <div class="card-tagline">Mua sắm cả ngày bằng xu giả</div>
+                <div class="card-tagline">Mua sắm cả ngày bằng xu ảo</div>
               </div>
             </div>
             <div class="card-video">
@@ -884,14 +886,14 @@
               <img class="card-icon" src="/assets/clamdive.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Clam Dive</bdi></h3>
-                <div class="card-tagline">Chọn trai, né lươn, nổi lên giàu có</div>
+                <div class="card-tagline">Chọn vỏ trai, né lươn, nổi lên giàu có</div>
               </div>
             </div>
             <div class="card-video">
               <video src="/assets/video/clamdive.mp4" poster="/assets/video/clamdive.jpg" muted loop playsinline controls preload="none" aria-label="Clam Dive – video"></video>
               <button class="vsound" type="button" aria-label="Bật tiếng">🔇</button>
             </div>
-            <p class="card-desc">Chọn 1 trong 4 con trai mỗi hàng, để ý lượng khí, né lươn và nổi lên để giữ ngọc trai. Nâng cấp dụng cụ và lượt lặn hằng ngày.<span class="facts">Miễn phí, có quảng cáo · 17 ngôn ngữ · Dùng được ngoại tuyến</span></p>
+            <p class="card-desc">Chọn 1 trong 4 vỏ trai mỗi hàng, để ý lượng khí, né lươn và nổi lên để giữ ngọc trai. Nâng cấp dụng cụ và lượt lặn hằng ngày.<span class="facts">Miễn phí, có quảng cáo · 17 ngôn ngữ · Dùng được ngoại tuyến</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.clamdive" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -1064,7 +1066,7 @@
               <img class="card-icon" src="/assets/goingviral.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Going Viral: Office Pranks</bdi></h3>
-                <div class="card-tagline">Nghịch ở văn phòng, đừng để bị bắt</div>
+                <div class="card-tagline">Nghịch ở văn phòng, đừng để bị bắt quả tang</div>
               </div>
             </div>
             <div class="card-video">
@@ -1230,7 +1232,7 @@
     </main>
     <footer>
       <div class="foot-row">
-        <span>© 2026 SingaporeSDK · Tác giả: TS. Lalit Kumar Verma, Singapore 🇸🇬</span>
+        <span>© 2026 SingaporeSDK · Tác giả: Dr. Lalit Kumar Verma, Singapore 🇸🇬</span>
         <span>
           <a href="#about">Giới thiệu</a>
           <a href="https://www.linkedin.com/in/lalitkumarverma/" rel="me">LinkedIn</a>
@@ -1238,7 +1240,7 @@
           <a href="https://sites.google.com/view/bus-kaki-privacy/sg-bus-for-everyone">Quyền riêng tư</a>
         </span>
       </div>
-      <p class="visits" id="visits" hidden><span aria-hidden="true">👀</span> <strong id="visit-count"></strong> lượt xem · không cookie</p>
+      <p class="visits" id="visits" hidden><span aria-hidden="true">👀</span> <strong id="visit-count"></strong> lượt truy cập · không cookie</p>
     </footer>
   </div>
   <!-- Cookie-free visitor counter (GoatCounter) -->

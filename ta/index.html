@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -705,7 +707,7 @@
               <video src="/assets/video/frontlinedefense.mp4" poster="/assets/video/frontlinedefense.jpg" muted loop playsinline controls preload="none" aria-label="Frontline Defense: Tower War – வீடியோ"></video>
               <button class="vsound" type="button" aria-label="ஒலியை இயக்கு">🔇</button>
             </div>
-            <p class="card-desc">சாலையோரம் வீரர்கள், டாங்கிகள், ராக்கெட் ஏவிகள், விமான எதிர்ப்புத் துப்பாக்கிகளை நிறுத்தி, எதிரிப் படை தளத்தை அடையும் முன் தடுங்கள். 4 முனைகளில் 16 பணிகள், முடிவற்ற Survival.<span class="facts">இலவசம், விளம்பரங்களுடன் · 18 மொழிகள்</span></p>
+            <p class="card-desc">சாலையோரம் வீரர்கள், டாங்கிகள், ராக்கெட் ஏவிகள், விமான எதிர்ப்புத் துப்பாக்கிகளை நிறுத்தி, எதிரிப் படை தளத்தை அடையும் முன் தடுங்கள். 4 முனைகளில் 16 பணிகள், முடிவற்ற உயிர்பிழைப்பு முறை.<span class="facts">இலவசம், விளம்பரங்களுடன் · 18 மொழிகள்</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.frontlinedefense" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -905,14 +907,14 @@
               <img class="card-icon" src="/assets/raingarden.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Rain Garden</bdi></h3>
-                <div class="card-tagline">மழை பெய்யச் செய்து, தோட்டம் வளருங்கள்</div>
+                <div class="card-tagline">மழை பெய்யச் செய்து, தோட்டத்தை வளர்த்திடுங்கள்</div>
               </div>
             </div>
             <div class="card-video">
               <video src="/assets/video/raingarden.mp4" poster="/assets/video/raingarden.jpg" muted loop playsinline controls preload="none" aria-label="Rain Garden – வீடியோ"></video>
               <button class="vsound" type="button" aria-label="ஒலியை இயக்கு">🔇</button>
             </div>
-            <p class="card-desc">வானத்தைத் தட்டி, மழைத்துளிகள் இலைகளில் துள்ளி தொட்டிகளில் விழுவதைப் பாருங்கள். ஐந்து தோட்டங்களில் டெய்சி, பூசணி, மாமரங்களை வளருங்கள்.<span class="facts">இலவசம், விளம்பரங்களுடன் · 17 மொழிகள் · இணையமின்றி இயங்கும்</span></p>
+            <p class="card-desc">வானத்தைத் தட்டி, மழைத்துளிகள் இலைகளில் துள்ளி தொட்டிகளில் விழுவதைப் பாருங்கள். ஐந்து தோட்டங்களில் டெய்சி, பூசணி, மாமரங்களை வளர்த்திடுங்கள்.<span class="facts">இலவசம், விளம்பரங்களுடன் · 17 மொழிகள் · இணையமின்றி இயங்கும்</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.raingarden" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -958,7 +960,7 @@
               <video src="/assets/video/mahjongdoctor.mp4" poster="/assets/video/mahjongdoctor.jpg" muted loop playsinline controls preload="none" aria-label="Mahjong Hand Doctor – வீடியோ"></video>
               <button class="vsound" type="button" aria-label="ஒலியை இயக்கு">🔇</button>
             </div>
-            <p class="card-desc">ஒவ்வொரு நிலையும் நோயுற்ற மாஜோங் கை கொண்ட ஒரு நோயாளி: ஓர் ஓட்டை எடுத்து, ஒன்றை விட்டு, வாய்ப்புகள் முடியும் முன் 4 தொகுப்புகளும் 1 ஜோடியும் சேருங்கள். எக்ஸ்ரேயும் குறிப்புகளும் விதிகளைக் கற்பிக்கும். 50 நிலைகள், தினசரி புதிர், முடிவற்ற முறை.<span class="facts">இலவசம், விளம்பரங்களுடன் · விருப்பக் கொள்முதல் · 18 மொழிகள் · இணையமின்றி இயங்கும்</span></p>
+            <p class="card-desc">ஒவ்வொரு நிலையும் நோயுற்ற மாஜோங் கை கொண்ட ஒரு நோயாளி: ஒரு காயை எடுத்து, ஒன்றை விட்டு, வாய்ப்புகள் முடியும் முன் 4 தொகுப்புகளும் 1 ஜோடியும் சேருங்கள். எக்ஸ்ரேயும் குறிப்புகளும் விதிகளைக் கற்பிக்கும். 50 நிலைகள், தினசரி புதிர், முடிவற்ற முறை.<span class="facts">இலவசம், விளம்பரங்களுடன் · விருப்பக் கொள்முதல் · 18 மொழிகள் · இணையமின்றி இயங்கும்</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6850045708" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -972,7 +974,7 @@
               <img class="card-icon" src="/assets/ghostline.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Ghost Line</bdi></h3>
-                <div class="card-tagline">வரை. உருட்டு. பேயை வெல்.</div>
+                <div class="card-tagline">வரையுங்கள். உருட்டுங்கள். பேயை வெல்லுங்கள்.</div>
               </div>
             </div>
             <div class="card-video">
@@ -1127,7 +1129,7 @@
               <img class="card-icon" src="/assets/traplane.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Trap Lane: Troll Platformer</bdi></h3>
-                <div class="card-tagline">ஓடு, குதி, எதையும் நம்பாதே</div>
+                <div class="card-tagline">ஓடுங்கள், குதியுங்கள், எதையும் நம்பாதீர்கள்</div>
               </div>
             </div>
             <div class="card-video">

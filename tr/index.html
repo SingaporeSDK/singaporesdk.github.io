@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -655,7 +657,7 @@
               <video src="/assets/video/orbitdrop.mp4" poster="/assets/video/orbitdrop.jpg" muted loop playsinline controls preload="none" aria-label="Orbit Drop: Wake the Planet – video"></video>
               <button class="vsound" type="button" aria-label="Sesi aç">🔇</button>
             </div>
-            <p class="card-desc">Boşluk küçük yıldızın altına gelince dokun, dönen halkalardan düş ve uykucu gezegeni uyandır. Dört dünya, her 10 bölümde patron halka ve günlük hediye.<span class="facts">Ücretsiz, reklamlı · Çevrimdışı çalışır</span></p>
+            <p class="card-desc">Boşluk küçük yıldızın altına gelince dokun, dönen halkaların arasından düş ve uykucu gezegeni uyandır. Dört dünya, her 10 bölümde patron halka ve günlük hediye.<span class="facts">Ücretsiz, reklamlı · Çevrimdışı çalışır</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.orbitdrop" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -673,7 +675,7 @@
               <img class="card-icon" src="/assets/dreamcart.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>DreamCart: Shopping Simulator</bdi></h3>
-                <div class="card-tagline">Bütün gün sahte paralarla alışveriş</div>
+                <div class="card-tagline">Bütün gün oyun parasıyla alışveriş</div>
               </div>
             </div>
             <div class="card-video">
@@ -870,7 +872,7 @@
               <video src="/assets/video/reefcensus.mp4" poster="/assets/video/reefcensus.jpg" muted loop playsinline controls preload="none" aria-label="Reef Census: Logic Puzzle – video"></video>
               <button class="vsound" type="button" aria-label="Sesi aç">🔇</button>
             </div>
-            <p class="card-desc">Her satıra, sütuna ve mercan alanına tam bir balık yerleştir; balıklar çaprazda bile birbirine değmez. 4x4&#x27;ten 9x9&#x27;a tek çözümlü 60 resif ve günlük resif.<span class="facts">Ücretsiz, reklamlı · 17 dil · Çevrimdışı çalışır</span></p>
+            <p class="card-desc">Her satıra, sütuna ve mercan alanına tam olarak bir balık yerleştir; balıklar çaprazda bile birbirine değmez. 4x4&#x27;ten 9x9&#x27;a tek çözümlü 60 resif ve günlük resif.<span class="facts">Ücretsiz, reklamlı · 17 dil · Çevrimdışı çalışır</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.reefcensus" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -958,7 +960,7 @@
               <video src="/assets/video/mahjongdoctor.mp4" poster="/assets/video/mahjongdoctor.jpg" muted loop playsinline controls preload="none" aria-label="Mahjong Hand Doctor – video"></video>
               <button class="vsound" type="button" aria-label="Sesi aç">🔇</button>
             </div>
-            <p class="card-desc">Her bölüm, mahjong eli hasta olan bir hasta: bir taş çek, birini at, hamleler bitmeden 4 set ve 1 çift kur. Röntgen görünümü ve ipuçları kuralları öğretir. 50 bölüm, günlük bulmaca ve sonsuz mod.<span class="facts">Ücretsiz, reklamlı · İsteğe bağlı satın alma · 18 dil · Çevrimdışı çalışır</span></p>
+            <p class="card-desc">Her bölüm, mahjong eli hastalanmış bir hasta: bir taş çek, birini at, hamleler bitmeden 4 set ve 1 çift kur. Röntgen görünümü ve ipuçları kuralları öğretir. 50 bölüm, günlük bulmaca ve sonsuz mod.<span class="facts">Ücretsiz, reklamlı · İsteğe bağlı satın alma · 18 dil · Çevrimdışı çalışır</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6850045708" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
@@ -1155,7 +1157,7 @@
               <video src="/assets/video/nightmarketrush.mp4" poster="/assets/video/nightmarketrush.jpg" muted loop playsinline controls preload="none" aria-label="Night Market Rush: Food Merge – video"></video>
               <button class="vsound" type="button" aria-label="Sesi aç">🔇</button>
             </div>
-            <p class="card-desc">Singapur gece pazarında bir yemek arabası işlet. İki aynı yemeği daha iyisine dönüştür; teh tarik, satay ve laksayı zamanında servis et. 5 pazar, 20 yemek ve günlük görev.<span class="facts">Ücretsiz, reklamlı · 18 dil · Çevrimdışı çalışır</span></p>
+            <p class="card-desc">Singapur gece pazarında bir yemek arabası işlet. Aynı iki yemeği daha iyisine dönüştür; teh tarik, satay ve laksayı zamanında servis et. 5 pazar, 20 yemek ve günlük görev.<span class="facts">Ücretsiz, reklamlı · 18 dil · Çevrimdışı çalışır</span></p>
             <div class="store-row">
               <a class="badge" href="https://apps.apple.com/app/id6851611876" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>

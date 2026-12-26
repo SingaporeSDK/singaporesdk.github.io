@@ -44,8 +44,8 @@ sleighsweep|Hediyeleri doğru bacaya it|Kar küreme aracını sür ve her hediye
 lioncityhustle|Kuryelikten Singapur patronluğuna|Punggol'da yemek kuryesi olarak başla, Singapur'un gerçek yerlerinde 8 işte yüksel ve Marina Bay'de borsaya kadar çık. Beceri öğren, minibüs, kafe ve kule al, 1.000.000 puana ulaş.
 mysterygarage|Kilitli garajı al, dağınıklığı topla|İçinde ne olduğunu bilmeden bir garaj al, asma kilidi kes ve tepsi dolmadan her eşyayı doğru kasaya yerleştir. Hazine bul, daha büyük garajlar al.
 vaultspin|Beş tür kilit, bir mücevher|Her kasa farklı bir kilit: halkaları hizala, dişlileri birleştir, sayıları çevir, boruları döndür, pimleri it. Her 5 bölümde yeni kasa, her dokunuşta müzik.
-orbitdrop|Tek dokunuşluk halka oyunu|Boşluk küçük yıldızın altına gelince dokun, dönen halkalardan düş ve uykucu gezegeni uyandır. Dört dünya, her 10 bölümde patron halka ve günlük hediye.
-dreamcart|Bütün gün sahte paralarla alışveriş|10.000 ücretsiz jetonla başla, 1.500'den fazla hayal ürünü arasından seç, flaş indirimleri ve açık artırmaları yakala, kargolarını izle ve Hayal Evi'nde aç. Asla gerçek para yok.
+orbitdrop|Tek dokunuşluk halka oyunu|Boşluk küçük yıldızın altına gelince dokun, dönen halkaların arasından düş ve uykucu gezegeni uyandır. Dört dünya, her 10 bölümde patron halka ve günlük hediye.
+dreamcart|Bütün gün oyun parasıyla alışveriş|10.000 ücretsiz jetonla başla, 1.500'den fazla hayal ürünü arasından seç, flaş indirimleri ve açık artırmaları yakala, kargolarını izle ve Hayal Evi'nde aç. Asla gerçek para yok.
 frontlinedefense|Tanklara ve jetlere karşı hattı koru|Yol boyunca asker, tank, roketatar ve uçaksavar yerleştir, düşman ordularını üssüne ulaşmadan durdur. 4 cephede 16 görev ve sonsuz Hayatta Kalma modu.
 koidrift|Koi balıklarını kurtar, altın koiyi koru|Her koi baktığı yöne yüzer: göleti boşaltmak için doğru sırayla dokun. Altın koiyi köpek balıklarından önce çıkar. Kurbağalar, kaplumbağalar, yengeçler ve bir ahtapot her göleti değiştirir.
 spicetwist|Kavanozları çevir, her rafa tek baharat|Bir düğmeyi çevirerek etrafındaki dört kavanozu döndür; her rafta tek baharat kalsın. 120'den fazla bölüm, paslı düğmeler, günlük bulmaca ve ipuçları.
@@ -55,11 +55,11 @@ stitchhoop|Sayıları izle, resmi işle|Kanaviçe nonogram bulmacası: sayılar 
 lapisstack|Dokun, üst üste koy, siparişi tamamla|Kueh lapis pastasının her katını düşürmek için dokun; taşan kısım kesilir. Kötü hamurdan kaçın, 40 siparişi tamamla ve sonsuz modda oyna.
 colorcity|Singapur'u sayılarla boya|Bir renk seç, sayılarına dokun ve Singapur'un canlanışını izle. 15 bölgede 300 resim: Marina Bay, Chinatown, Changi, Sentosa ve dahası.
 colorsofsingapore|Singapur'u ekranda veya kâğıtta boya|50 piksel resim: Merlion, MRT, sarı taksi, acılı yengeç ve dahası. Dokunarak sayılarla boya ya da resmi renk anahtarıyla yazdırıp evde boya.
-reefcensus|Her satır, sütun ve mercana bir balık|Her satıra, sütuna ve mercan alanına tam bir balık yerleştir; balıklar çaprazda bile birbirine değmez. 4x4'ten 9x9'a tek çözümlü 60 resif ve günlük resif.
+reefcensus|Her satır, sütun ve mercana bir balık|Her satıra, sütuna ve mercan alanına tam olarak bir balık yerleştir; balıklar çaprazda bile birbirine değmez. 4x4'ten 9x9'a tek çözümlü 60 resif ve günlük resif.
 clamdive|İstiridye seç, yılan balığından kaç, zengin çık|Her sırada 4 istiridyeden 1'ini seç, havana dikkat et, yılan balıklarından kaç ve incilerini korumak için yüzeye çık. Ekipman yükseltmeleri ve günlük dalış.
 raingarden|Yağmur yağdır, bahçe büyüt|Gökyüzüne dokun, damlaların yapraklardan sekip saksılara düşmesini izle. Beş temalı bahçede papatya, bal kabağı ve mango ağacı yetiştir.
 twinkletangle|Işıkları çöz, resmi ortaya çıkar|Hiçbir kablo kesişmeyene kadar ampulleri sürükle; ışıklar parlar ve gizli bir resme dönüşür. 40 bölüm, günlük bulmaca ve toplanacak 15 resim.
-mahjongdoctor|Gerçek mahjongu oynayarak öğren|Her bölüm, mahjong eli hasta olan bir hasta: bir taş çek, birini at, hamleler bitmeden 4 set ve 1 çift kur. Röntgen görünümü ve ipuçları kuralları öğretir. 50 bölüm, günlük bulmaca ve sonsuz mod.
+mahjongdoctor|Gerçek mahjongu oynayarak öğren|Her bölüm, mahjong eli hastalanmış bir hasta: bir taş çek, birini at, hamleler bitmeden 4 set ve 1 çift kur. Röntgen görünümü ve ipuçları kuralları öğretir. 50 bölüm, günlük bulmaca ve sonsuz mod.
 ghostline|Çiz. Yuvarla. Hayaleti yen.|Bir çizgi çiz, top üzerinden bardağa yuvarlansın, hayalet top da seninle yarışsın. Dikenli, trambolinli, portallı ve rüzgârlı 50 fizik bölümü ve günlük görev.
 oddcouple|Çiftleri eşle, tek kalanları bırak|Kilit ve anahtar gibi birbirine ait iki taşa dokun. Tepsi küçük, o yüzden plan yap; bazı taşların eşi yok. 50 bölüm ve günlük görev.
 arrowpop|Nişan al, bırak, hedefleri vur|Nişan almak için dokun, atmak için bırak. Bütün hedefleri vur, bombalardan kaçın. Balon çayırından ejderha inine 50 bölüm; yer çekimi, rüzgâr, aynalar ve portallar.
@@ -68,7 +68,7 @@ goingviral|Ofiste şaka yap, yakalanma|En iyi arkadaşın çekiyor, patron izliy
 singaporebus|Singapur'da 3D otobüs sür|Marina Bay'den Sentosa'ya, gerçek Singapur yollarına dayanan 14 hatta yolcu al. Gündüz, yağmurda veya gece hız sınırına uy. 6 otobüs.
 forgebots|Robot yap, ordu yönet|Kafa, kol, kanat ve silahları birleştirip kendi robotunu ya da uzaylını yap, ordusunu yönet, daha iyi kapıyı seç ve patronu yen. Başlamak için 200 hazır canavar.
 traplane|Koş, zıpla, hiçbir şeye güvenme|Bölüm yalan söylüyor: zemin kaybolur, tavan düşer, kapı kaçar. Numarayı öğren, gül ve bir sonraki denemede geç. 30 bölüm, 30 zor bölüm ve her gün yeni bir tuzak.
-nightmarketrush|Birleştir, pişir, hızlı servis et|Singapur gece pazarında bir yemek arabası işlet. İki aynı yemeği daha iyisine dönüştür; teh tarik, satay ve laksayı zamanında servis et. 5 pazar, 20 yemek ve günlük görev.
+nightmarketrush|Birleştir, pişir, hızlı servis et|Singapur gece pazarında bir yemek arabası işlet. Aynı iki yemeği daha iyisine dönüştür; teh tarik, satay ve laksayı zamanında servis et. 5 pazar, 20 yemek ve günlük görev.
 passportphoto|Tek tıkla pasaport ve vize fotoğrafı|Bir selfie yükle, 57 ülkeden herhangi birinin kurallarına uygun fotoğraf al. Arka plan otomatik silinir, ölçü tamdır, 600 DPI baskıya hazırdır.
 pinned-tabs-keeper|Tüm pencerelerde sabit sekmeleri geri getir|Tüm pencerelerdeki sabitlenmiş sekmeleri hatırlar ve Chrome açılınca geri yükler.
 cookiemaster|Çerez bildirimlerini otomatik reddet|Çerez pencerelerini otomatik kapatır, yalnızca gerekli çerezleri tutar.

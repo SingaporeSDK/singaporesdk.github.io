@@ -79,7 +79,8 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 28px;
-      padding: 6px 14px 6px 6px;
+      padding-block: 6px;
+      padding-inline: 6px 14px;
       border: 1px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -134,8 +135,9 @@
     /* Scripts that need more height, or that letter-spacing would break apart */
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th), :lang(vi)) h1 { letter-spacing: 0; line-height: 1.35; }
     :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(ta), :lang(th)) :is(.section-title, .maker h2, .card-name) { letter-spacing: 0; }
-    :is(html:lang(ta), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    :is(html:lang(ta), html:lang(th), html:lang(ru), html:lang(de), html:lang(id)) h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
     :is(html:lang(ja), html:lang(ko), html:lang(zh)) h1 { letter-spacing: 0; line-height: 1.25; word-break: keep-all; font-size: clamp(2rem, 6vw, 3.6rem); }
+    html:lang(ur) h1 .accent { padding-inline: .08em; }
     html:lang(ja) h1 { font-size: clamp(1.6rem, 5.4vw, 3.4rem); }
     html:lang(ur) body { line-height: 1.9; }
     main { padding: 24px 0 96px; }
@@ -240,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    footer a { color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
+    footer a { display: inline-block; white-space: nowrap; color: var(--muted); text-decoration: none; margin-inline-start: 18px; }
     footer a:hover { color: var(--accent); }
     .visits { margin-top: 12px; text-align: center; }
     .visits strong { color: var(--text); }
@@ -324,7 +326,7 @@
       <section class="maker" id="about" aria-labelledby="about-title">
         <h2 id="about-title">À propos</h2>
         <p>SingaporeSDK est le projet de loisir de Lalit Kumar Verma à Singapour. Il crée ces apps, jeux et outils sur son temps libre, pour le plaisir.</p>
-        <p>On y trouve des apps iOS et Android, des jeux dans jusqu’à 19 langues, une app d’horaires de bus de Singapour basée sur l’API LTA DataMall, une app web de photos d’identité et des extensions Chrome.</p>
+        <p>On y trouve des apps iOS et Android, des jeux disponibles en 19 langues au maximum, une app d’horaires de bus de Singapour basée sur l’API LTA DataMall, une app web de photos d’identité et des extensions Chrome.</p>
         <div class="store-row" style="margin-top:20px">
           <a class="badge" href="https://apps.apple.com/us/developer/lalit-kumar-verma/id907017428" target="_blank" rel="noopener me">Toutes les apps sur l’App Store</a>
           <a class="badge" href="https://play.google.com/store/apps/dev?id=7395024328074312119" target="_blank" rel="noopener me">Toutes les apps sur Google Play</a>
@@ -343,7 +345,7 @@
                 <div class="card-tagline">Les bus de Singapour en temps réel</div>
               </div>
             </div>
-            <p class="card-desc">Arrivées en direct à chaque arrêt de Singapour, arrêt le plus proche détecté automatiquement, position des bus sur la carte et Live Activity sur iPhone. Utilise l’API publique LTA DataMall.</p>
+            <p class="card-desc">Arrivées en direct à chaque arrêt de Singapour, arrêt le plus proche détecté automatiquement, position des bus sur la carte et activité en direct sur iPhone. Utilise l’API publique LTA DataMall.</p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.sgbus" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -364,7 +366,7 @@
                 <div class="card-tagline">Un carnet de dépenses à l’ancienne, total en direct</div>
               </div>
             </div>
-            <p class="card-desc">Notez vos dépenses sur une page qui ressemble à un carnet écrit à la main et voyez le total du mois s’additionner. Recherchez vos notes et partagez des rapports PDF. 32 devises. Vos données restent sur votre téléphone.<span class="facts">Sans compte</span></p>
+            <p class="card-desc">Notez vos dépenses sur une page qui ressemble à un carnet écrit à la main et regardez le total du mois augmenter. Recherchez vos notes et partagez des rapports PDF. 32 devises. Vos données restent sur votre téléphone.<span class="facts">Sans compte</span></p>
             <div class="store-row">
               <a class="badge" href="/counteverypenny/privacy.html">
                 Confidentialité
@@ -485,7 +487,7 @@
               <video src="/assets/video/lunarsync.mp4" poster="/assets/video/lunarsync.jpg" muted loop playsinline controls preload="none" aria-label="Lunar Sync: Moon &amp; Mood – vidéo"></video>
               <button class="vsound" type="button" aria-label="Activer le son">🔇</button>
             </div>
-            <p class="card-desc">La lune d’aujourd’hui ou de n’importe quelle date, le compte à rebours avant la pleine ou la nouvelle lune, lever et coucher dans votre ville, éclipses et super lunes jusqu’en 2040, fêtes lunaires. Notez votre humeur en trois touches. Le journal reste sur votre téléphone.<span class="facts">Sans compte</span></p>
+            <p class="card-desc">La lune d’aujourd’hui ou de n’importe quelle date, le compte à rebours avant la pleine ou la nouvelle lune, lever et coucher dans votre ville, éclipses et super lunes jusqu’en 2040, fêtes lunaires. Notez votre humeur en trois appuis. Le journal reste sur votre téléphone.<span class="facts">Sans compte</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.lunarsync" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -592,7 +594,7 @@
               <video src="/assets/video/lioncityhustle.mp4" poster="/assets/video/lioncityhustle.jpg" muted loop playsinline controls preload="none" aria-label="Lion City Hustle – vidéo"></video>
               <button class="vsound" type="button" aria-label="Activer le son">🔇</button>
             </div>
-            <p class="card-desc">Débutez comme livreur de repas à Punggol et gravissez 8 métiers dans de vrais lieux de Singapour, jusqu’au trading à Marina Bay. Apprenez, achetez camionnettes, cafés et tours, et visez 1 000 000 de points.<span class="facts">Gratuit, avec publicité</span></p>
+            <p class="card-desc">Débutez comme livreur de repas à Punggol et passez par 8 métiers dans de vrais lieux de Singapour, jusqu’au trading à Marina Bay. Apprenez, achetez camionnettes, cafés et tours, et visez 1 000 000 de points.<span class="facts">Gratuit, avec publicité</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.lioncityhustle" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -606,7 +608,7 @@
               <img class="card-icon" src="/assets/mysterygarage.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Mystery Garage: Sort &amp; Tidy</bdi></h3>
-                <div class="card-tagline">Achetez un garage fermé, rangez le bazar</div>
+                <div class="card-tagline">Achetez un garage cadenassé, rangez le bazar</div>
               </div>
             </div>
             <div class="card-video">
@@ -634,7 +636,7 @@
               <video src="/assets/video/vaultspin.mp4" poster="/assets/video/vaultspin.jpg" muted loop playsinline controls preload="none" aria-label="Vault Spin: Ring Puzzle – vidéo"></video>
               <button class="vsound" type="button" aria-label="Activer le son">🔇</button>
             </div>
-            <p class="card-desc">Chaque coffre est une serrure différente : alignez des anneaux, emboîtez des engrenages, tournez des chiffres, raccordez des tuyaux, poussez des goupilles. Un nouveau coffre tous les 5 niveaux, et chaque touche joue une note.<span class="facts">Gratuit, avec publicité</span></p>
+            <p class="card-desc">Chaque coffre est une serrure différente : alignez des anneaux, emboîtez des engrenages, tournez des chiffres, raccordez des tuyaux, poussez des goupilles. Un nouveau coffre tous les 5 niveaux, et chaque appui joue une note.<span class="facts">Gratuit, avec publicité</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.vaultspin" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
@@ -648,7 +650,7 @@
               <img class="card-icon" src="/assets/orbitdrop.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Orbit Drop: Wake the Planet</bdi></h3>
-                <div class="card-tagline">Un jeu d’anneaux en une touche</div>
+                <div class="card-tagline">Un jeu d’anneaux à un doigt</div>
               </div>
             </div>
             <div class="card-video">
@@ -673,7 +675,7 @@
               <img class="card-icon" src="/assets/dreamcart.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>DreamCart: Shopping Simulator</bdi></h3>
-                <div class="card-tagline">Faites du shopping avec de fausses pièces</div>
+                <div class="card-tagline">Faites du shopping avec des pièces fictives</div>
               </div>
             </div>
             <div class="card-video">
@@ -751,7 +753,7 @@
                 <div class="card-tagline">Tournez les bocaux : une épice par étagère</div>
               </div>
             </div>
-            <p class="card-desc">Tournez un bouton pour faire pivoter les quatre bocaux autour, jusqu’à ce que chaque étagère n’ait qu’une épice. Plus de 120 niveaux, boutons rouillés, défi quotidien et indices.<span class="facts">Gratuit, avec publicité · 17 langues · Fonctionne hors ligne</span></p>
+            <p class="card-desc">Tournez un bouton pour faire pivoter les quatre bocaux qui l’entourent, jusqu’à ce que chaque étagère n’ait qu’une épice. Plus de 120 niveaux, boutons rouillés, défi quotidien et indices.<span class="facts">Gratuit, avec publicité · 17 langues · Fonctionne hors ligne</span></p>
             <div class="store-row">
               <a class="badge" href="/spicetwist/privacy">Confidentialité</a>
             </div>
@@ -777,7 +779,7 @@
                 <div class="card-tagline">Partez au GO, changez dans le vert</div>
               </div>
             </div>
-            <p class="card-desc">Une course de 200 m en une touche dans une rue colorée de shophouses. Démarrez au feu vert, changez de vitesse quand l’aiguille est dans la zone verte, battez 11 rivaux et améliorez votre trishaw.<span class="facts">Gratuit, avec publicité · 17 langues · Fonctionne hors ligne</span></p>
+            <p class="card-desc">Une course de 200 m à un doigt dans une rue colorée de shophouses. Démarrez au feu vert, changez de vitesse quand l’aiguille est dans la zone verte, battez 11 rivaux et améliorez votre trishaw.<span class="facts">Gratuit, avec publicité · 17 langues · Fonctionne hors ligne</span></p>
             <div class="store-row">
               <a class="badge" href="/trishawsprint/privacy">Confidentialité</a>
             </div>
@@ -972,7 +974,7 @@
               <img class="card-icon" src="/assets/ghostline.png" alt="" />
               <div>
                 <h3 class="card-name"><bdi>Ghost Line</bdi></h3>
-                <div class="card-tagline">Tracez. Roulez. Battez le fantôme.</div>
+                <div class="card-tagline">Tracez. Faites rouler. Battez le fantôme.</div>
               </div>
             </div>
             <div class="card-video">
@@ -1046,7 +1048,7 @@
               <video src="/assets/video/trickypranks.mp4" poster="/assets/video/trickypranks.jpg" muted loop playsinline controls preload="none" aria-label="Tricky Prank Puzzles – vidéo"></video>
               <button class="vsound" type="button" aria-label="Activer le son">🔇</button>
             </div>
-            <p class="card-desc">50 casse-têtes sur un seul écran où la réponse évidente est fausse. Déplacez l’étagère au lieu de vous, ou attendez au lieu d’appuyer. Des indices si vous êtes bloqué.<span class="facts">Gratuit, avec publicité</span></p>
+            <p class="card-desc">50 casse-têtes sur un seul écran où la réponse évidente est fausse. Déplacez l’étagère au lieu de vous déplacer, ou attendez au lieu d’appuyer. Des indices si vous êtes bloqué.<span class="facts">Gratuit, avec publicité</span></p>
             <div class="store-row">
               <a class="badge" href="https://play.google.com/store/apps/details?id=com.singaporesdk.trickypranks" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 01-.293-.707V2.521c0-.265.1-.52.293-.707zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.537-5.398l2.635 1.526c.531.307.531 1.021 0 1.328l-2.635 1.526L15.595 12l-.056-.057 2.497-2.634zM5.864 2.658l10.937 6.332-2.302 2.302L5.864 2.658z"/></svg>
