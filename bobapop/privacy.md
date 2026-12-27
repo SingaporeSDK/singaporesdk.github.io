@@ -29,7 +29,7 @@ You can buy "Remove ads" once inside the game (Shop). It removes the banner and 
 
 ## Leaderboard
 
-Versions of the game that have a leaderboard keep one shared list of players' total stars. While it is switched on, the game sends our server your score and a random number made on your phone. Our server turns that number into a scrambled ID and gives you a made-up nickname that other players can see. We never receive your name, email address or advertising ID. Your internet address is used only for a short time, in the server's working memory, to stop abuse, and is not saved with your score. To remove your score, open the leaderboard and press "Delete my score". The server runs on Google Firebase in the United States.
+Versions of the game that have a leaderboard keep one shared list of players' total stars. While it is switched on, the game sends our server your score and a random number made on your phone when you stop playing, and the random number when you open the list. Our server turns that number into a scrambled ID and gives you a made-up nickname that other players can see. We never receive your name, email address or advertising ID. Your internet address is used only for a short time, in the server's working memory, to stop abuse, and is not saved with your score. To remove your score, open the leaderboard and press "Delete my score". The server runs on Google Firebase in the United States.
 
 ## Analytics
 
