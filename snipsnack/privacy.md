@@ -21,6 +21,8 @@ To fill more ad requests, AdMob may also serve ads through these ad networks (Ad
 - Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
 - Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
+These partners may link device, advertising, usage and performance data to an identifier of their own (Unity Ads states that it does). We do not receive that identifier and cannot connect it to your name.
+
 In the EEA, the UK and Switzerland, the game asks for your consent before showing personalised ads. You can change your choice at any time in Settings → Ad choices. The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised. On Android, the ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
 
 ## Leaderboard
