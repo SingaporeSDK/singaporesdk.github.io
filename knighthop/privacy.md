@@ -25,11 +25,11 @@ In the EEA, the UK and Switzerland, the game asks for your consent before showin
 
 ## Age question
 
-After level 3 the game asks whether you are under 13, 13 to 15, or 16 or older. The answer is stored only on your phone. It decides which ads are suitable and whether analytics and the leaderboard may run. If you say you are under 13, ads are requested as child-directed and non-personalised, and analytics and the leaderboard stay off. If you say you are 13 to 15, ads are not personalised.
+After level 3, or before the first video ad if that comes earlier, the game asks whether you are under 13, 13 to 15, or 16 or older. The answer is stored only on your phone. It decides which ads are suitable and whether analytics and the leaderboard may run. If you say you are under 13, ads are requested as child-directed and non-personalised, and analytics and the leaderboard stay off. If you say you are 13 to 15, ads are not personalised.
 
 ## Leaderboard
 
-Versions of the game that have a leaderboard keep one shared list of players' stars (from levels, plus one for every endless board cleared). It is never used for players who say they are under 13. While it is switched on, the game sends our server your score and a random number made on your phone. Our server turns that number into a scrambled ID and gives you a made-up nickname that other players can see. We never receive your name, email address or advertising ID. Your internet address is used only for a short time, in the server's working memory, to stop abuse, and is not saved with your score. To remove your score, open the leaderboard and press "Delete my score". The server runs on Google Firebase in the United States.
+Versions of the game that have a leaderboard keep one shared list of players' stars (from levels, plus one for every endless board cleared). It is never used for players who say they are under 13. For players aged 13 and older the game loads one small public file from our website (leaderboards.json) to see whether the leaderboard is switched on; nothing about you is sent with that request beyond what any web request contains, such as your IP address. While it is switched on, the game sends our server your score and a random number made on your phone. Our server turns that number into a scrambled ID and gives you a made-up nickname that other players can see. We never receive your name, email address or advertising ID. Your internet address is used only for a short time, in the server's working memory, to stop abuse, and is not saved with your score. To remove your score, open the leaderboard and press "Delete my score". The server runs on Google Firebase in the United States.
 
 ## Analytics
 
