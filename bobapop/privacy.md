@@ -21,7 +21,7 @@ To fill more ad requests, AdMob may also serve ads through these ad networks (Ad
 - Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
 - Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
-In the EEA, the UK and Switzerland, the game asks for your consent before any ad is loaded. You can change your choice at any time in Settings → Ad choices. The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised. On Android, the ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
+In the EEA, the UK and Switzerland, the game asks for your consent before any ad is loaded. You can change your choice at any time in Settings → Ad choices. The game does not track you across other companies' apps or websites, and on iPhone and iPad it never asks for or receives your advertising ID; there we ask Google for non-personalised ads only. On Android, the ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
 
 ## Purchases
 
@@ -33,7 +33,7 @@ Versions of the game that have a leaderboard keep one shared list of players' to
 
 ## Analytics
 
-We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take and where they stop) and to receive technical error messages so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
+We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take, where they stop, and whether the shop or the "Remove ads" purchase was used) and to receive technical error messages so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and an approximate location worked out from your internet address; we do not connect it to your name or email address. Learn more: https://firebase.google.com/support/privacy
 
 ## Sharing
 
