@@ -37,6 +37,10 @@ In the EEA, the UK and Switzerland, the game asks for your consent first. You ca
 
 Versions of the game that include Google Firebase Analytics use it to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take and where they stop) and to receive short technical error messages. Your photos, your name and the designs themselves are never sent; we only count actions, such as finishing a design (its type and number of beads) or sharing a picture. Analytics is switched off in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
 
+## Contact us
+
+"Contact us" in the game's Settings opens your own mail app with an email to us. It already contains the game's name and version, your level, phone model, system version, screen size, language and a support code (random signs made once on your phone, only used to tell real reports from fake ones). You see all of it before sending and can delete any line. Nothing is sent until you press Send. We use your email address and message only to answer you, and delete them on request.
+
 ## Permissions
 
 The game asks for the camera or photos only when you use "My photo" or save a picture. It does not use your microphone, precise location or contacts.
@@ -44,10 +48,11 @@ The game asks for the camera or photos only when you use "My photo" or save a pi
 ## Keeping and deleting data
 
 - **On your phone:** your designs, progress and settings stay until you delete the app or clear its data.
+- **Emails you send us:** kept only as long as we need to help you, or until you ask us to delete them.
 - **Analytics:** Firebase deletes usage data tied to an app-instance identifier automatically, at most 14 months after you last play. Totals that do not relate to any single player may be kept longer. Deleting the app ends this collection.
 - **Ads:** Google, Liftoff and Unity keep advertising data for as long as their own policies, linked above, say.
 
-If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. We hold no real name, email or account for players, so we usually cannot tell which data came from you; we will explain what can be removed and how.
+If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. Unless you have written to us, we hold no real name, email or account for players, so we usually cannot tell which data came from you; we will explain what can be removed and how.
 
 ## Security
 
