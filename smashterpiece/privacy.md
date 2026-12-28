@@ -16,7 +16,11 @@ Your levels, stars, coins, items, surprises, settings (language, music, sound, v
 
 The game shows ads from Google AdMob: a banner on the home, level list and gallery screens (never during a level), an occasional full-screen ad between levels (from level 4), and video ads that you choose to watch for a reward: finishing a level after a near miss, or extra coins. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
-Before the first ad, the game asks how old you are, so that ads and privacy settings fit. The answer stays on your phone. If you say you are under 13, ads are requested as child-directed, analytics and the leaderboard stay off, and nothing is offered for sale.
+## Age question
+
+After level 3, and before any ad, the game asks whether you are under 13, 13 to 15, or 16 or older, so that ads and privacy settings fit. The answer stays on your phone. If you say you are under 13, ads are requested as child-directed, analytics and the leaderboard stay off, and nothing is offered for sale. If you say you are 13 to 15, ads are not personalised.
+
+## Ad networks
 
 To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data (advertising ID where allowed, approximate location from your IP address, app interactions and diagnostic data) when ads are requested and shown, to show and measure ads:
 
@@ -31,11 +35,11 @@ You can buy "Remove ads" once inside the game (Settings). It removes the banner 
 
 ## Leaderboard
 
-Versions of the game that have a leaderboard keep one shared list of players' total stars. While it is switched on, the game sends our server your score and a random number made on your phone when you stop playing, and the random number when you open the list. Our server turns that number into a scrambled ID and gives you a made-up nickname that other players can see. We never receive your name, email address or advertising ID. Your internet address is used only for a short time, in the server's working memory, to stop abuse, and is not saved with your score. To remove your score, open the leaderboard and press "Delete my score". The server runs on Google Firebase in the United States.
+Versions of the game that have a leaderboard keep one shared list of players' total stars. It is never used for players who say they are under 13. For players aged 13 and older the game loads one small public file from our website (leaderboards.json) to see whether the leaderboard is switched on. While it is switched on, the game sends our server your score and a random number made on your phone when you stop playing, and the random number when you open the list. Our server turns that number into a scrambled ID and gives you a made-up nickname that other players can see. We never receive your name, email address or advertising ID. Your internet address is used only for a short time, in the server's working memory, to stop abuse, and is not saved with your score. To remove your score, open the leaderboard and press "Delete my score". The server runs on Google Firebase in the United States.
 
 ## Analytics
 
-We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take, where they stop, which tools they use, and whether the "Remove ads" purchase was used) and to receive technical error messages so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and an approximate location worked out from your internet address; we do not connect it to your name or email address. Learn more: https://firebase.google.com/support/privacy
+We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take, where they stop, which tools they use, and whether the "Remove ads" purchase was used) and to receive technical error messages so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland, and for players who say they are under 13. Elsewhere it uses an app-instance identifier (not your advertising ID) and an approximate location worked out from your internet address; we do not connect it to your name or email address. Learn more: https://firebase.google.com/support/privacy
 
 ## Sharing
 
