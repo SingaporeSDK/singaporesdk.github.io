@@ -24,6 +24,13 @@ The Share button opens your phone's own share sheet with your finished picture, 
 
 The game shows ads from Google AdMob: an occasional full-screen ad between levels, and video ads that you choose to watch for a reward (such as a hint, an extra spot, more coins or a new bead). The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions, and performance and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
+To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data when ads are requested and shown, to show and measure ads:
+
+- Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
+- Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
+
+These partners may link device, advertising, usage and performance data to an identifier of their own (Unity Ads states that it does). We do not receive that identifier and cannot connect it to your name.
+
 In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice at any time in the game's Settings (Ad choices). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
 
 ## Analytics
@@ -38,7 +45,7 @@ The game asks for the camera or photos only when you use "My photo" or save a pi
 
 - **On your phone:** your designs, progress and settings stay until you delete the app or clear its data.
 - **Analytics:** Firebase deletes usage data tied to an app-instance identifier automatically, at most 14 months after you last play. Totals that do not relate to any single player may be kept longer. Deleting the app ends this collection.
-- **Ads:** Google keeps advertising data for as long as its own policy, linked above, says.
+- **Ads:** Google, Liftoff and Unity keep advertising data for as long as their own policies, linked above, say.
 
 If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. We hold no real name, email or account for players, so we usually cannot tell which data came from you; we will explain what can be removed and how.
 
