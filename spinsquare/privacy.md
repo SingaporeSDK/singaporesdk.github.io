@@ -18,7 +18,7 @@ The Share button opens your phone's own share sheet with a short text (your leve
 
 ## Advertising
 
-The game shows ads from Google AdMob: a banner on the menu screens, an occasional full-screen ad between levels, and video ads that you choose to watch for a reward (such as a hint, more hearts, more coins or a missed daily board). Before the first ad the game asks for your age group, so that ads and privacy settings suit you. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions, and performance and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
+The game shows ads from Google AdMob: a banner on the menu screens, an occasional full-screen ad between levels, and video ads that you choose to watch for a reward (such as a hint, more hearts, more coins or a missed daily board). Before the first ad the game asks for your age group, so that ads and privacy settings suit you. Players who say they are under 13 get no ads: the ad software is not started for them. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions, and performance and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
 To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data when ads are requested and shown, to show and measure ads:
 
@@ -27,7 +27,7 @@ To fill more ad requests, AdMob may also serve ads through these ad networks (Ad
 
 These partners may link device, advertising, usage and performance data to an identifier of their own (Unity Ads states that it does). We do not receive that identifier and cannot connect it to your name.
 
-In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice at any time in the game's Settings (Ad choices). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
+In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice later in the game's Settings (Ad choices, shown when you are online). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
 
 ## Analytics
 
@@ -56,7 +56,7 @@ Data that the game and its partners' SDKs send is encrypted on the way (HTTPS). 
 
 ## Children
 
-The game is not directed at children under 13, and we do not knowingly collect personal data from children.
+The game is not directed at children under 13, and we do not knowingly collect personal data from children. For players who say they are under 13, ads and analytics stay off.
 
 ## Changes
 
