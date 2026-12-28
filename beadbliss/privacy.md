@@ -37,6 +37,10 @@ In the EEA, the UK and Switzerland, the game asks for your consent first. You ca
 
 Versions of the game that include Google Firebase Analytics use it to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take and where they stop) and to receive short technical error messages. Your photos, your name and the designs themselves are never sent; we only count actions, such as finishing a design (its type and number of beads) or sharing a picture. Analytics is switched off in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
 
+## Contact us
+
+"Contact us" in the game's Settings opens your own mail app with an email to us. It already contains the game's name and version, your level, phone model, system version, screen size, language and a support code (random signs made once on your phone, only used to tell real reports from fake ones). You see all of it before sending and can delete any line. Nothing is sent until you press Send. We use your email address and message only to answer you, and delete them on request.
+
 ## Permissions
 
 The game asks for the camera or photos only when you use "My photo" or save a picture. It does not use your microphone, precise location or contacts.
