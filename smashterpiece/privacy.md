@@ -39,7 +39,7 @@ Versions of the game that have a leaderboard keep one shared list of players' to
 
 ## Analytics
 
-We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take, where they stop, which tools they use, and whether the "Remove ads" purchase was used) and to receive technical error messages so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland, and for players who say they are under 13. Elsewhere it uses an app-instance identifier (not your advertising ID) and an approximate location worked out from your internet address; we do not connect it to your name or email address. Learn more: https://firebase.google.com/support/privacy
+We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take, where they stop, which tools they use, the game language and version, and whether the "Remove ads" purchase was used) and to receive technical error messages so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland, and for players who say they are under 13. Elsewhere it uses an app-instance identifier (not your advertising ID) and an approximate location worked out from your internet address; we do not connect it to your name or email address. Learn more: https://firebase.google.com/support/privacy
 
 ## Sharing
 
