@@ -48,10 +48,11 @@ The game asks for the camera or photos only when you use "My photo" or save a pi
 ## Keeping and deleting data
 
 - **On your phone:** your designs, progress and settings stay until you delete the app or clear its data.
+- **Emails you send us:** kept only as long as we need to help you, or until you ask us to delete them.
 - **Analytics:** Firebase deletes usage data tied to an app-instance identifier automatically, at most 14 months after you last play. Totals that do not relate to any single player may be kept longer. Deleting the app ends this collection.
 - **Ads:** Google, Liftoff and Unity keep advertising data for as long as their own policies, linked above, say.
 
-If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. We hold no real name, email or account for players, so we usually cannot tell which data came from you; we will explain what can be removed and how.
+If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. Unless you have written to us, we hold no real name, email or account for players, so we usually cannot tell which data came from you; we will explain what can be removed and how.
 
 ## Security
 
