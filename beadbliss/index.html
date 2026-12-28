@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bead Bliss: design bracelets and necklaces</title>
+<meta name="description" content="Thread beads, copy pattern bracelets, design your own jewellery and share the photo.">
+<meta property="og:title" content="Bead Bliss">
+<meta property="og:description" content="Thread, design and share your own jewellery.">
+<style>
+body{margin:0;min-height:100vh;box-sizing:border-box;display:grid;place-content:center;justify-items:center;gap:1.2rem;text-align:center;font:600 1.1rem/1.4 ui-rounded,system-ui,sans-serif;color:#fff;background:linear-gradient(#4a2a5c,#2b1740);padding:2rem}
+h1{margin:0;font-size:2.6rem}p{margin:0}
+.b{display:flex;align-items:center}.b i{width:2.6rem;height:2.6rem;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff 0 7%,transparent 20%),radial-gradient(circle at 40% 35%,var(--a),var(--c) 75%);box-shadow:.2rem .5rem .7rem #0005}
+.b i:nth-child(1){transform:translateY(-1.1rem)}.b i:nth-child(2){transform:translateY(-.3rem)}.b i:nth-child(4){transform:translateY(-.3rem)}.b i:nth-child(5){transform:translateY(-1.1rem)}
+.s{display:block;min-width:12rem;box-sizing:border-box;padding:1rem 2rem;border-radius:2rem;background:#c92f69;color:#fff;text-decoration:none}.s+.s{background:#fff4e6;color:#7a3a63}
+[hidden]{display:none!important}
+small a{color:#e3d3ee}
+</style>
+</head>
+<body>
+<div class="b" aria-hidden="true"><i style="--a:#fff;--c:#d9c3dc"></i><i style="--a:#ff8fb8;--c:#c4255f"></i><i style="--a:#ffe3a0;--c:#c98a2b"></i><i style="--a:#8fe0f5;--c:#1b86a8"></i><i style="--a:#d0b0ff;--c:#6a3bc0"></i></div>
+<h1>Bead Bliss</h1>
+<p>Thread, design and share your own jewellery.</p>
+<a class="s" id="i" hidden>App Store</a>
+<a class="s" id="a" hidden>Google Play</a>
+<p id="soon">Coming soon to iPhone and Android.</p>
+<small><a href="/beadbliss/privacy">Privacy policy</a></small>
+<script>
+// This address is in the QR code of every shared picture. NEVER move or delete this page.
+// At launch, fill in both store links; phones then go straight to their own store.
+var IOS = '', ANDROID = '';
+var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+[['i', IOS], ['a', ANDROID]].forEach(function (x) { if (x[1]) { var e = document.getElementById(x[0]); e.href = x[1]; e.hidden = false; } });
+var soon = document.getElementById('soon'); if (IOS && ANDROID) soon.hidden = true; else if (IOS) soon.textContent = 'Coming soon to Android.'; else if (ANDROID) soon.textContent = 'Coming soon to iPhone.';
+var go = ios ? IOS : /Android/.test(ua) ? ANDROID : '';
+if (go) location.replace(go);
+</script>
+</body>
+</html>
