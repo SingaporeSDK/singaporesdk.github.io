@@ -8,7 +8,7 @@ own = json.load(open('_more/taglines.json')); page = open('index.html').read(); 
 en = {m[1]: html.unescape(m[2]).strip() for m in re.finditer(r'card-icon" src="assets/([a-z]+)\.png".*?card-tagline">([^<]+)', page, re.S)}
 out = []
 for q in json.load(open('_more/games.json')):
-    g = q['g']; t = dict(own[g]) if g in own else {'en': en.get(g), **{l: tr[l].get(g) for l in LANGS}}
+    g = q['g']; t = {'en': en.get(g), **{l: tr[l].get(g) for l in LANGS}, **own.get(g, {})}
     for l in ['en'] + LANGS:
         if not t.get(l): bad.append(f'{g}: no tagline in {l}')
     if not re.fullmatch(r'\d{9,10}', q.get('i', '000000000')) or not re.fullmatch(r'[a-z]+(\.[a-z0-9]+)+', q.get('a', 'a.b')) or not ('i' in q or 'a' in q): bad.append(g + ': store ids')
