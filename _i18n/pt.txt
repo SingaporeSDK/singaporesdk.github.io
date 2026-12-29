@@ -69,6 +69,7 @@ singaporebus|Dirija um ônibus 3D por Singapura|Pegue passageiros em 14 rotas ba
 forgebots|Monte robôs, lidere um exército|Junte cabeças, braços, asas e armas para criar seu próprio robô ou alienígena, lidere o exército dele, escolha o melhor portão e vença o chefe. 200 monstros prontos para começar.
 traplane|Corra, pule, não confie em nada|O nível mente: o chão some, o teto cai e a porta foge. Aprenda o truque, ria e passe na próxima. 30 níveis e mais 30 difíceis, com uma armadilha nova por dia.
 nightmarketrush|Combine, cozinhe e sirva rápido|Cuide de um food truck em um mercado noturno de Singapura. Combine dois pratos iguais em um melhor e sirva teh tarik, satay e laksa a tempo. 5 mercados, 20 pratos e desafio diário.
+sortrix|Organize todas as cores|Toque em um tubo, toque para onde as bolas vão e encha cada tubo com uma só cor. Alimente monstros famintos, descubra bolas secretas e visite seis mundos. As fases nunca acabam e há um desafio novo por dia.
 passportphoto|Fotos de passaporte e visto em um clique|Envie uma selfie e receba uma foto dentro das regras de 57 países. Remove o fundo, ajusta o tamanho exato e deixa pronta para imprimir em 600 DPI.
 pinned-tabs-keeper|Restaure abas fixadas em todas as janelas|Lembra as abas fixadas de todas as janelas e as restaura quando o Chrome abre.
 cookiemaster|Recuse avisos de cookies automaticamente|Fecha sozinho os avisos de cookies e mantém apenas os necessários.

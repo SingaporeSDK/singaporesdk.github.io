@@ -263,6 +263,12 @@
 - App Store: https://apps.apple.com/app/id6851611876
 - Privacy policy: https://singaporesdk.github.io/nightmarketrush/privacy
 
+### Sortrix: Ball Sort Puzzle
+- Platforms: iOS
+- Summary: Sort every color. Tap a tube, tap where the balls should go and fill every tube with one color. Feed hungry monsters, find mystery balls and visit six worlds. Levels never end, and there is a new puzzle every day. Free, with ads and an optional purchase to remove them; 17 languages; works offline.
+- App Store: https://apps.apple.com/app/id6763286383
+- Privacy policy: https://singaporesdk.github.io/sortrix/privacy
+
 ## Apps
 
 ### BUS KAKI (Google Play name: SG BUS for Everyone)
