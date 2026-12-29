@@ -18,7 +18,7 @@ The Share button opens your phone's own share sheet with a short text (your leve
 
 ## Advertising
 
-The game shows ads from Google AdMob: a banner on the menu screens, an occasional full-screen ad between levels, and video ads that you choose to watch for a reward (such as to keep going, skip a level, or get more bananas). Before the first ad the game asks for your age group, so that ads and privacy settings suit you. Players who say they are under 13, or whose age range from the App Store or Google Play is under 16, get no ads: the ad software is not started for them. If you say you are 13 to 17, we ask for ads that are not personalised. If you say you are 16 or older and analytics is on, your age group is added to the usage statistics. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions, and performance and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
+The game shows ads from Google AdMob: a banner on the menu screens, an occasional full-screen ad between levels, and video ads that you choose to watch for a reward (such as to keep going, skip a level, or get more bananas). Before the first ad the game asks for your age group, so that ads and privacy settings suit you. Players who say they are under 13, or whose age range from the App Store or Google Play is under 16, get no ads. If the store's answer comes late, after the game has started, ads stop as soon as it arrives and stay off at later starts. If you say you are 13 to 17, we ask for ads that are not personalised. If you say you are 16 or older and analytics is on, your age group is added to the usage statistics. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions, and performance and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
 To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data when ads are requested and shown, to show and measure ads:
 
@@ -39,7 +39,7 @@ The game sends our server a few single words, each at most once per installation
 
 ## Age range from the App Store or Google Play
 
-The game asks the App Store or Google Play for your age range (for example "13 to 15") when it starts. Depending on where you live and on your settings, the store shares it, asks you or a parent first, or does not share it. We never receive your date of birth. If the store says you are under 16, the game shows no ads and analytics stays off; under 13, the leaderboard stays off too. This comes before the answer you gave in the game. The age range is not sent to us, to advertising partners or to anyone else. For players without ads, help such as to keep going or skip a level is free. Only a note that the player is under 13 or 13 to 15 is kept on your phone, so that this also works without internet.
+The game asks the App Store or Google Play for your age range (for example "13 to 15") when it starts. Depending on where you live and on your settings, the store shares it, asks you or a parent first, or does not share it. We never receive your date of birth. If the store says you are under 16, the game shows no ads and analytics is off, from the moment the answer arrives; under 13, the leaderboard stays off too. This comes before the answer you gave in the game. The age range is not sent to us, to advertising partners or to anyone else. For players without ads, help such as to keep going or skip a level is free. Only a note that the player is under 13 or 13 to 15 is kept on your phone, so that this also works without internet.
 
 ## Purchases
 
@@ -77,7 +77,7 @@ Data that the game and its partners' SDKs send is encrypted on the way (HTTPS). 
 
 ## Children
 
-The game is made for all ages. For players who say they are under 13, or whose age range from the App Store or Google Play says so, ads, analytics and the leaderboard stay off, and help such as to keep going or skip a level is free. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
+The game is made for players aged 13 and up and is not directed to children under 13. For players who say they are under 13, or whose age range from the App Store or Google Play says so, ads, analytics and the leaderboard stay off, and help such as to keep going or skip a level is free. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
 
 ## Changes
 
