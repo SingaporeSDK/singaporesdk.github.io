@@ -4,7 +4,7 @@ title: "Smashterpiece – Privacy Policy"
 
 # Smashterpiece – Privacy Policy
 
-Last updated: 28 December 2026
+Last updated: 29 December 2026
 
 Smashterpiece is a free game by SingaporeSDK (app ID com.singaporesdk.smashterpiece): paint spinning pots, smash them and keep the splash as a picture. This page explains what data the game uses.
 
@@ -18,7 +18,7 @@ The game shows ads from Google AdMob: a banner on the home, level list and galle
 
 ## Age question
 
-After level 3, and before any ad, the game asks whether you are under 13, 13 to 15, or 16 or older, so that ads and privacy settings fit. The answer stays on your phone. If you say you are under 13, ads are requested as child-directed, analytics and the leaderboard stay off, and nothing is offered for sale. If you say you are 13 to 15, ads are not personalised.
+After level 3, and before any ad, the game asks whether you are under 13, 13 to 15, or 16 or older, so that ads and privacy settings fit. The answer stays on your phone. If you say you are under 13, ads are requested as child-directed, analytics and the leaderboard stay off, and from then on nothing is offered for sale. If you say you are 13 to 15, ads are not personalised.
 
 ## Ad networks
 
@@ -45,6 +45,10 @@ We use Google Firebase Analytics to understand, in aggregate, how the game is pl
 
 The Save and Share buttons hand the picture you made to your phone's own share sheet or picture folder. What happens to it after that is your choice. The game does not read your contacts and does not post anything by itself.
 
+## Contact us
+
+Versions of the game that have a "Contact us" button in Settings open your own mail app with an email to us. It already contains the game's name and version, your level, phone model, system version, screen size, language and a support code (random signs made once on your phone, only used to tell real reports from fake ones). You see all of it before sending and can delete any line. Nothing is sent until you press Send. We use your email address and message only to answer you, and delete them on request.
+
 ## Permissions
 
 The game does not access your camera, microphone, precise location or contacts, and it cannot see your photos. If you choose "Save Image" on an iPhone or iPad, the phone asks whether the game may add that one picture to Photos.
@@ -52,6 +56,7 @@ The game does not access your camera, microphone, precise location or contacts, 
 ## Keeping and deleting data
 
 - **On your phone:** your progress and settings stay until you delete the app or clear its data.
+- **Emails you send us:** kept only as long as we need to help you, or until you ask us to delete them.
 - **Analytics:** Firebase deletes usage data tied to an app-instance identifier automatically, at most 14 months after you last play. Totals that do not relate to any single player may be kept longer. Deleting the app ends this collection, and a new installation gets a new identifier.
 - **Leaderboard:** your score stays until you press "Delete my score" or ask us to remove it.
 - **Ads:** Google, Liftoff and Unity keep advertising data for as long as their own policies, linked above, say.
@@ -59,7 +64,7 @@ The game does not access your camera, microphone, precise location or contacts, 
 
 To withdraw your consent to ads, open Settings → Ad choices in the game (shown in the EEA, the UK and Switzerland). On iPhone and iPad, the game never asks to track you, so it does not get your advertising ID.
 
-If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. We hold no real name, email or account for players, so we usually cannot tell which analytics data came from you; we will explain what can be removed and how.
+If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. Unless you have written to us, we hold no real name, email or account for players, so we usually cannot tell which analytics data came from you; we will explain what can be removed and how.
 
 ## Security
 
