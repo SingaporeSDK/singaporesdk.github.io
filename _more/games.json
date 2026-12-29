@@ -6,7 +6,7 @@
 {"g":"metroroll","n":"Metro Roll","i":"6851916235","kids":1},
 {"g":"traplane","n":"Trap Lane","i":"6850750030","a":"com.singaporesdk.traplane","kids":1},
 {"g":"oddcouple","n":"Odd Couple","i":"6850217048","a":"com.singaporesdk.oddcouple","kids":1},
-{"g":"sortrix","n":"Sortrix","i":"6763286383","kids":1},
+{"g":"sortrix","n":"Sortrix","i":"6763286383"},
 {"g":"ghostline","n":"Ghost Line","i":"6850152791","a":"com.singaporesdk.ghostline","kids":1},
 {"g":"plankword","n":"Plankword","i":"6852012892","kids":1},
 {"g":"trickypranks","n":"Tricky Prank Puzzles","i":"6840264308","a":"com.singaporesdk.trickypranks"},
