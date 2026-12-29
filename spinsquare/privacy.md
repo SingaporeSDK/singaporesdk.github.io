@@ -1,12 +1,12 @@
 ---
-title: "Spin Square – Privacy Policy"
+title: "Spin Zoo – Privacy Policy"
 ---
 
-# Spin Square – Privacy Policy
+# Spin Zoo – Privacy Policy
 
 Last updated: 29 December 2026
 
-Spin Square is a free game by SingaporeSDK (app ID com.singaporesdk.spinsquare): a puzzle game with toys that spin: tiles, rings, wheels, mazes and small 3D figures. This page explains what data the game uses.
+Spin Zoo (first called Spin Square) is a free game by SingaporeSDK (app ID com.singaporesdk.spinsquare): a puzzle game with toys that spin: tiles, rings, wheels, mazes and small 3D figures. This page explains what data the game uses.
 
 ## Data on your device
 
