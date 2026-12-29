@@ -73,7 +73,7 @@ Data that the game and its partners' SDKs send is encrypted on the way (HTTPS). 
 
 ## Children
 
-The game is not directed at children under 13, and we do not knowingly collect personal data from children. For players who say they are under 13, ads, analytics and the leaderboard stay off.
+The game is made for all ages. For players who say they are under 13, or whose age range from the App Store or Google Play says so, ads, analytics and the leaderboard stay off, and help such as hints is free. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
 
 ## Changes
 
