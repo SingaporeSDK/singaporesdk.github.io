@@ -25,7 +25,7 @@ In the EEA, the UK and Switzerland, the game asks for your consent before showin
 
 ## Age question
 
-After island 2, or before the first video ad if that comes earlier, the game asks for your age group: under 13, 13 to 15, 16 to 17, 18 to 24, 25 to 44, or 45 and older. The answer is stored on your phone. It decides which ads are suitable and whether analytics may run. If you say you are under 13, ads are requested as child-directed and non-personalised, and analytics stays off. If you say you are 13 to 17, we ask for ads that are not personalised. If you say you are 16 or older and analytics is on (see Analytics), your age group is added to the usage statistics.
+After island 2, or before the first video ad if that comes earlier, the game asks for your age group: under 13, 13 to 15, 16 to 17, 18 to 24, 25 to 44, or 45 and older. Players whom the App Store or Google Play reports as under 16 are normally not asked. The answer is stored on your phone. It decides which ads are suitable and whether analytics may run. If you say you are under 13, ads are requested as child-directed and non-personalised, and analytics stays off. If you say you are 13 to 17, we ask for ads that are not personalised. If you say you are 16 or older and analytics is on (see Analytics), your age group is added to the usage statistics.
 
 ## Anonymous counts
 
