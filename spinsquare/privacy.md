@@ -49,6 +49,10 @@ The shop sells coin packs and Full Game (no banner and no ads between levels, al
 
 Versions of the game that have a leaderboard keep one shared list of players' scores (stars from levels, plus one for every endless board cleared). It is never used for players who say they are under 13. For players aged 13 and older the game loads one small public file from our website (leaderboards.json) to see whether the leaderboard is switched on; nothing about you is sent with that request beyond what any web request contains, such as your IP address. While it is switched on, the game sends our server your score and a random number made on your phone. Our server turns that number into a scrambled ID and gives you a made-up nickname that other players can see. We never receive your name, email address or advertising ID. Your internet address is used only for a short time, in the server's working memory, to stop abuse, and is not saved with your score. To remove your score, open the leaderboard and press "Delete my score". The server runs on Google Firebase in the United States.
 
+## More games
+
+"More games" shows our own other games. When the page opens, the game loads the list and small pictures from our website (singaporesdk.github.io, hosted by GitHub), at most once a day for the list. Nothing about you is sent beyond what any web request contains, such as your IP address. "Play" opens that game's page in the App Store or Google Play; the link says which of our games you came from, so that the store can show us totals. Where analytics is on, we also count which game was tapped.
+
 ## Contact us
 
 "Contact us" in the game's Settings opens your own mail app with an email to us. It already contains the game's name and version, your level, phone model, system version, screen size, language and a support code (random signs made once on your phone, only used to tell real reports from fake ones). You see all of it before sending and can delete any line. Nothing is sent until you press Send. We use your email address and message only to answer you, and delete them on request.
