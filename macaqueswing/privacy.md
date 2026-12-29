@@ -31,7 +31,7 @@ In the EEA, the UK and Switzerland, the game asks for your consent first. You ca
 
 ## Analytics
 
-Versions of the game that include Google Firebase Analytics use it to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take and where they stop) and to receive short technical error messages. Analytics is switched off for players who say they are under 13, when the store says a player is under 16, and in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
+Versions of the game that include Google Firebase Analytics use it to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take, where they stop and whether something was bought in the shop) and to receive short technical error messages. Analytics is switched off for players who say they are under 13, when the store says a player is under 16, and in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
 
 ## Anonymous counts
 
