@@ -4,12 +4,12 @@ title: Singapore Bus Driving Sim – Privacy Policy
 
 # Singapore Bus Driving Sim – Privacy Policy
 
-_Last updated: 7 December 2026_
+_Last updated: 29 December 2026_
 
 Singapore Bus Driving Sim ("the game") is made by SingaporeSDK. This policy explains what data the game uses.
 
 ## What we do not collect
-- We do not ask for your name, email, phone number or account. There is no sign-in.
+- We do not ask for your name, email, phone number or account. There is no sign-in. If you write to us, we see the address you write from.
 - The game does not use your location (GPS), camera, microphone, contacts or photos.
 
 ## Data kept on your device
@@ -27,13 +27,19 @@ On iOS we do not ask for tracking permission, so ads are not personalised using 
 Google's policy: https://policies.google.com/technologies/partner-sites
 
 ## Analytics
-The game may record anonymous usage events (for example: which route was played, where players stop playing) to improve the game. These events do not identify you.
+The game may record anonymous usage events (for example: which route was played, where players stop playing) to improve the game. It uses Google Firebase Analytics, which works with an app-instance identifier made for this game. These events do not identify you. From version 1.0.8, analytics stays off at every start until the App Store or Google Play has answered the age question below. Learn more: https://firebase.google.com/support/privacy
+
+## Age range from the App Store or Google Play
+From version 1.0.8, the game asks the App Store or Google Play for your age range (for example "13 to 15") when it starts. Depending on where you live and on your settings, the store shares it, asks you or a parent first, or does not share it. We never receive your date of birth. If the store says you are under 16, the game shows no ads, analytics stays off, and rewards that normally need a video are free. The age range is not sent to us, to advertising partners or to anyone else. Only a note that the player is under 13 or 13 to 15 is kept on your phone, so that this also works without internet. If the store does not share an age range, the game works as described in the other sections.
+
+## Contact us button
+From version 1.0.8, the button in Settings opens an email in your own mail app. It already holds the game's version, your driver rank and number of open routes, phone model, system version, screen size, language and a support code made by the game. You see all of it and can delete any line; nothing is sent unless you send the email. We use it only to answer you.
 
 ## Voice announcements
 Bus-stop announcements use your device's built-in text-to-speech. No audio is recorded or sent anywhere.
 
 ## Children
-The game is suitable for a general audience. We do not knowingly collect personal information from children.
+The game is made for a general audience. See "Age range from the App Store or Google Play" for what changes for players under 16. We do not knowingly collect personal information from children.
 
 ## Contact
 Questions about privacy: singaporeSDK@gmail.com
