@@ -16,7 +16,7 @@ Your islands, stars, coins, upgrades, colours, the age group you choose and sett
 
 The game shows ads from Google AdMob: a banner on the menu screens (never while you play an island), an occasional full-screen ad between islands (at most after every second island you win), and video ads that you choose to watch for a reward: to keep going after a close loss, double your coins or get free coins. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
-To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data (advertising ID where allowed, approximate location from your IP address, app interactions and diagnostic data) when ads are requested and shown, to show and measure ads:
+To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data (their own user or device ID, advertising ID where allowed, approximate location from your IP address, app interactions and diagnostic data) when ads are requested and shown, to show and measure ads:
 
 - Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
 - Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
