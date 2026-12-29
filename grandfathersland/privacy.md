@@ -37,7 +37,7 @@ The game asks the App Store or Google Play for your age range (for example "13 t
 
 ## Purchases
 
-The shop sells coin packs and a bundle (coins, and no banner and no ads between islands). It is the same for every player and opens only when you tap + or something you do not have enough coins for. Apple or Google handles the payment; we never see your name, card or account details. The receipt number is kept on your phone so that a purchase is never lost or given twice. "Restore purchases" in Settings brings the bundle back on a new phone. A parent can require approval for purchases in the phone's family settings.
+The shop sells coin packs and a bundle (coins, and no banner and no ads between islands). It is the same for every player and opens only when you tap + or something you do not have enough coins for. Apple or Google handles the payment; we never see your name, card or account details. Where analytics is on (see Analytics), we count whether a purchase worked; the analytics and advertising services named on this page may also record that a purchase was made, with the product and price, but never your name or card. The receipt number is kept on your phone so that a purchase is never lost or given twice. "Restore purchases" in Settings brings the bundle back on a new phone. A parent can require approval for purchases in the phone's family settings.
 
 ## Analytics
 
