@@ -69,6 +69,7 @@ singaporebus|Kemudikan bus 3D keliling Singapura|Angkut penumpang di 14 rute ber
 forgebots|Rakit robot, pimpin pasukan|Gabungkan kepala, lengan, sayap, dan senjata menjadi robot atau alienmu sendiri, pimpin pasukannya, pilih gerbang yang lebih baik, dan kalahkan bos. 200 monster siap pakai.
 traplane|Lari, lompat, jangan percaya apa pun|Levelnya berbohong: lantai hilang, langit-langit jatuh, dan pintu kabur. Pelajari triknya, tertawa, lalu lolos di percobaan berikutnya. 30 level plus 30 level sulit, dan jebakan baru tiap hari.
 nightmarketrush|Gabung, masak, sajikan cepat|Kelola food truck di pasar malam Singapura. Gabungkan dua hidangan sama menjadi yang lebih baik dan sajikan teh tarik, sate, dan laksa tepat waktu. 5 pasar, 20 hidangan, dan tantangan harian.
+sortrix|Sortir semua warna|Ketuk satu tabung, ketuk tujuan bolanya, dan isi setiap tabung dengan satu warna. Beri makan monster lapar, temukan bola misteri, dan jelajahi enam dunia. Levelnya tanpa akhir, dengan teka-teki baru tiap hari.
 passportphoto|Pasfoto paspor dan visa sekali klik|Unggah selfie dan dapatkan foto sesuai aturan 57 negara. Latar dihapus otomatis, ukuran tepat, siap cetak 600 DPI.
 pinned-tabs-keeper|Pulihkan tab tersemat di semua jendela|Mengingat tab tersemat di semua jendela dan memulihkannya saat Chrome dibuka.
 cookiemaster|Tolak banner cookie otomatis|Menutup pop-up cookie secara otomatis dan hanya menyimpan cookie yang diperlukan.

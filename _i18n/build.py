@@ -29,7 +29,7 @@ FACTS = {
     'lioncityhustle': 'F', 'mysterygarage': 'F 18', 'vaultspin': 'F', 'orbitdrop': 'F O', 'dreamcart': 'F 19',
     'frontlinedefense': 'F 18', 'mahjongdoctor': 'F P 18 O', 'ghostline': 'F P 18 O', 'oddcouple': 'F P 17 O',
     'arrowpop': 'F', 'trickypranks': 'F', 'goingviral': 'F', 'singaporebus': 'F 17', 'forgebots': 'F P 18',
-    'traplane': 'F 18 O', 'nightmarketrush': 'F 18 O',
+    'traplane': 'F 18 O', 'nightmarketrush': 'F 18 O', 'sortrix': 'F P 17 O',
     **{k: 'F 17 O' for k in ('koidrift spicetwist lostfound trishawsprint stitchhoop lapisstack colorcity '
                              'colorsofsingapore reefcensus clamdive raingarden twinkletangle').split()},
 }
