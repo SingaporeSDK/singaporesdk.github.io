@@ -4,7 +4,7 @@ title: "Bead Bliss – Privacy Policy"
 
 # Bead Bliss – Privacy Policy
 
-Last updated: 28 December 2026
+Last updated: 29 December 2026
 
 Bead Bliss is a free game by SingaporeSDK (app ID com.singaporesdk.beadbliss): thread beads to copy pattern bracelets, design your own bracelets and necklaces, and share pictures of them. This page explains what data the game uses.
 
@@ -43,7 +43,7 @@ Versions of the game that include Google Firebase Analytics use it to understand
 
 ## Permissions
 
-The game asks for the camera or photos only when you use "My photo" or save a picture. It does not use your microphone, precise location or contacts.
+On iPhone and iPad, the game asks for the camera or photos only when you use "My photo" or save a picture. On Android, you choose a picture with the phone's own picker, and the game asks for no camera or photo permission. It does not use your microphone, precise location or contacts.
 
 ## Keeping and deleting data
 
