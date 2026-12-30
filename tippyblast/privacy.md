@@ -26,7 +26,7 @@ To fill more ad requests, AdMob may also serve ads through this ad network (AdMo
 
 Unity Ads states that it links device, advertising, usage and performance data to an identifier of its own. We do not receive that identifier and cannot connect it to your name.
 
-In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice later in the game's Settings (Ad choices, shown when you are online). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID; they may be personalised only for players who say they are 18 or older. You can delete or reset this ID in your phone's settings (Google > Ads).
+In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice later in the game's Settings (Ad choices, shown when you are online). Players who say they are under 13 are not asked for this consent; where Google requires it, they see no ads. The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID; they may be personalised only for players who say they are 18 or older. You can delete or reset this ID in your phone's settings (Google > Ads).
 
 ### Ads for players under 13
 
@@ -88,7 +88,7 @@ Data that the game and its partners' SDKs send is encrypted on the way (HTTPS). 
 
 ## Children
 
-The game is made for a general audience, children included. Before any ad is shown or any analytics starts, it asks for the player's age. For players who say they are under 13, or whose age range from the App Store or Google Play says so, analytics and the leaderboard stay off and nothing is offered for sale. Players who say they are under 13 see no ads in version 1.0; from version 1.0.1 they see only the ads described under "Ads for players under 13". If the store says a player is under 16, there are no ads at all and help such as extra moves, hints or skipping a level is free. The anonymous counts described above hold no identifier. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
+The game is made for a general audience, children included. Before any ad is shown or any analytics starts, it asks for the player's age. For players who say they are under 13, or whose age range from the App Store or Google Play says so, analytics and the leaderboard stay off and nothing is offered for sale. Players who say they are under 13 see no ads in version 1.0; from version 1.0.1 they see only the ads described under "Ads for players under 13". If the store says a player is under 16, there are no ads at all and help such as extra moves, hints or skipping a level is free. The anonymous counts described above hold no identifier. We ourselves do not ask children for a name, contact details or any other personal data. From version 1.0.1, Google receives the technical data described under "Ads for players under 13" in order to show those ads. If you are a parent and have a question, or think that we hold data about your child, write to singaporeSDK@gmail.com and we will delete what we have.
 
 ## Changes
 
