@@ -70,7 +70,7 @@ forgebots|Robot yap, ordu yönet|Kafa, kol, kanat ve silahları birleştirip ken
 traplane|Koş, zıpla, hiçbir şeye güvenme|Bölüm yalan söylüyor: zemin kaybolur, tavan düşer, kapı kaçar. Numarayı öğren, gül ve bir sonraki denemede geç. 30 bölüm, 30 zor bölüm ve her gün yeni bir tuzak.
 nightmarketrush|Birleştir, pişir, hızlı servis et|Singapur gece pazarında bir yemek arabası işlet. Aynı iki yemeği daha iyisine dönüştür; teh tarik, satay ve laksayı zamanında servis et. 5 pazar, 20 yemek ve günlük görev.
 sortrix|Bütün renkleri sırala|Bir tüpe dokun, topların gideceği yere dokun ve her tüpü tek renkle doldur. Aç canavarları doyur, gizemli topları bul ve altı dünyayı gez. Bölümler hiç bitmez, her gün yeni bir bulmaca var.
-plankword|Kelime köprüleriyle zirveye|Her ip köprü bir kelimedir. Bir rota seç, köprüleri harf harf kur ve tek bir harf torbasını zirveye kadar yetir. 50 seviye, 15 özel kural ve her gün yeni bir harita; süre sınırı yok. Bulmacalarda İngilizce kelimeler kullanılır.
+plankword|Kelime köprüleriyle zirveye|Her ip köprü bir kelimedir. Bir rota seç, köprüleri harf harf kur ve tek bir harf torbasını zirveye kadar yetir. 50 seviye, 15 özel kural ve günlük harita; süre sınırı yok. Bulmacalarda İngilizce kelimeler kullanılır.
 passportphoto|Tek tıkla pasaport ve vize fotoğrafı|Bir selfie yükle, 57 ülkeden herhangi birinin kurallarına uygun fotoğraf al. Arka plan otomatik silinir, ölçü tamdır, 600 DPI baskıya hazırdır.
 pinned-tabs-keeper|Tüm pencerelerde sabit sekmeleri geri getir|Tüm pencerelerdeki sabitlenmiş sekmeleri hatırlar ve Chrome açılınca geri yükler.
 cookiemaster|Çerez bildirimlerini otomatik reddet|Çerez pencerelerini otomatik kapatır, yalnızca gerekli çerezleri tutar.
