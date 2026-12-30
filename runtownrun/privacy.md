@@ -36,7 +36,7 @@ Players who say they are under 13 see ads too, under stricter rules:
 - Every request tells Google that the player is a child (child-directed treatment) and asks only for ads rated for general audiences. The ads are not personalised and are not based on interests or earlier activity.
 - On Android, Google's ad software does not send the advertising ID with these requests. On iPhone and iPad the game never gets it.
 - To deliver an ad at all, Google receives technical data such as the IP address, device type, app name and information about the ad request, and may use an identifier of the app installation. This is used only to deliver ads that are not personalised, to limit how often an ad is shown, to measure and to prevent fraud and errors, not to build a profile or to contact a child.
-- Before such ads start, the game loads one small public file from our website (ads_kids.json) that lets us switch them off at any time. Nothing about the player is sent beyond what any web request contains, such as the IP address. While ads are switched off, the help that otherwise needs a video is free.
+- Before such ads start, the game loads one small public file from our website (ads_kids.json) that lets us switch them off at any time. Nothing about the player is sent beyond what any web request contains, such as the IP address. While ads are switched off, half the energy back to keep going is free and the other video rewards are not shown.
 
 Parents who do not want this can play without an internet connection, or write to us at singaporeSDK@gmail.com with questions.
 
@@ -50,7 +50,7 @@ The game sends our server a few single words, each at most once per installation
 
 ## Age range from the App Store or Google Play
 
-The game asks the App Store or Google Play for your age range (for example "13 to 15") when it starts. Depending on where you live and on your settings, the store shares it, asks you or a parent first, or does not share it. We never receive your date of birth. If the store says you are under 16, the game shows no ads and analytics is off, from the moment the answer arrives; under 13, the leaderboard stays off too. This comes before the answer you gave in the game. The age range is not sent to us, to advertising partners or to anyone else. For players without ads, the help that otherwise needs a video is free. The store's age range is never used to choose ads. Only a note that the player is under 13 or 13 to 15 is kept on your phone, so that this also works without internet.
+The game asks the App Store or Google Play for your age range (for example "13 to 15") when it starts. Depending on where you live and on your settings, the store shares it, asks you or a parent first, or does not share it. We never receive your date of birth. If the store says you are under 16, the game shows no ads and analytics is off, from the moment the answer arrives; under 13, the leaderboard stays off too. This comes before the answer you gave in the game. The age range is not sent to us, to advertising partners or to anyone else. For players without ads, half the energy back to keep going is free and the other video rewards are not shown. The store's age range is never used to choose ads. Only a note that the player is under 13 or 13 to 15 is kept on your phone, so that this also works without internet.
 
 ## Purchases
 
@@ -88,7 +88,7 @@ Data that the game and its partners' SDKs send is encrypted on the way (HTTPS). 
 
 ## Children
 
-The game is made for a general audience, children included. Before any ad is shown or any analytics starts, it asks for the player's age. For players who say they are under 13, or whose age range from the App Store or Google Play says so, analytics and the leaderboard stay off and nothing is offered for sale. Players who say they are under 13 see only the ads described under "Ads for players under 13". If the store says a player is under 16, there are no ads at all and the help that otherwise needs a video is free. The anonymous counts described above hold no identifier. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
+The game is made for a general audience, children included. Before any ad is shown or any analytics starts, it asks for the player's age. For players who say they are under 13, or whose age range from the App Store or Google Play says so, analytics and the leaderboard stay off and nothing is offered for sale. Players who say they are under 13 see only the ads described under "Ads for players under 13". If the store says a player is under 16, there are no ads at all and half the energy back to keep going is free and the other video rewards are not shown. The anonymous counts described above hold no identifier. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
 
 ## Changes
 
