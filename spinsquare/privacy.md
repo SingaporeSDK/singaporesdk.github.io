@@ -4,7 +4,7 @@ title: "Spin Zoo – Privacy Policy"
 
 # Spin Zoo – Privacy Policy
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 Spin Zoo (first called Spin Square) is a free game by SingaporeSDK (app ID com.singaporesdk.spinsquare): a puzzle game with toys that spin: tiles, rings, wheels, mazes and small 3D figures. This page explains what data the game uses.
 
@@ -77,7 +77,7 @@ Data that the game and its partners' SDKs send is encrypted on the way (HTTPS). 
 
 ## Children
 
-The game is made for all ages. For players who say they are under 13, or whose age range from the App Store or Google Play says so, ads, analytics and the leaderboard stay off, and help such as hints is free. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
+In the App Store the game is for all ages. On Google Play it is for players aged 13 and older. On both, for players who say they are under 13, or whose age range from the App Store or Google Play says so, ads, analytics and the leaderboard stay off, and help such as hints is free. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
 
 ## Changes
 
