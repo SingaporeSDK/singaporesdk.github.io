@@ -20,12 +20,11 @@ The Share button opens your phone's own share sheet with a short text (your leve
 
 The game shows ads from Google AdMob: a banner on the menu screens, an occasional full-screen ad between levels, and video ads that you choose to watch for a reward (such as extra moves, a hint, skipping a level, or more coins). Before the first ad the game asks for your age group, so that ads and privacy settings suit you. Players who say they are under 13, or whose age range from the App Store or Google Play is under 16, get no ads. If the store's answer comes late, after the game has started, ads stop as soon as it arrives and stay off at later starts. If you say you are 13 to 17, we ask for ads that are not personalised. If you say you are 16 or older and analytics is on, your age group is added to the usage statistics. The Google Mobile Ads SDK may collect device identifiers, approximate location (from your IP address), app interactions, and performance and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
-To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data when ads are requested and shown, to show and measure ads:
+To fill more ad requests, AdMob may also serve ads through this ad network (AdMob mediation). It may collect the same kinds of data when ads are requested and shown, to show and measure ads:
 
-- Liftoff Monetize (Vungle): https://liftoff.ai/privacy-policy/
 - Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
-These partners may link device, advertising, usage and performance data to an identifier of their own (Unity Ads states that it does). We do not receive that identifier and cannot connect it to your name.
+Unity Ads states that it links device, advertising, usage and performance data to an identifier of its own. We do not receive that identifier and cannot connect it to your name.
 
 In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice later in the game's Settings (Ad choices, shown when you are online). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, for players who say they are 18 or older, ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
 
@@ -43,7 +42,7 @@ The game asks the App Store or Google Play for your age range (for example "13 t
 
 ## Purchases
 
-The shop sells coin packs and Full Game (no banner and no ads between levels, all hats, and coins; videos for a reward stay a free choice). It is the same for every player and never opens by itself. Apple or Google handles the payment; we never see your name, card or account details. The receipt number is kept on your phone so that a purchase is never lost or given twice. "Restore purchases" in Settings brings Full Game back on a new phone. A parent can require approval for purchases in the phone's family settings.
+The shop sells coin packs and Full Game (no banner and no ads between levels, all hats, and coins; videos for a reward stay a free choice). Prices and items are the same for every player aged 13 or older, players who say they are under 13 are offered nothing for sale, and the shop never opens by itself. Apple or Google handles the payment; we never see your name, card or account details. The receipt number is kept on your phone so that a purchase is never lost or given twice. "Restore purchases" in Settings brings Full Game back on a new phone. A parent can require approval for purchases in the phone's family settings.
 
 ## Leaderboard
 
@@ -67,7 +66,7 @@ The game does not ask for your camera, photos, microphone, precise location or c
 - **Leaderboard:** your score stays until you press "Delete my score" or ask us to remove it.
 - **Emails you send us:** kept only as long as we need to help you, or until you ask us to delete them.
 - **Analytics:** Firebase deletes usage data tied to an app-instance identifier automatically, at most 14 months after you last play. Totals that do not relate to any single player may be kept longer. Deleting the app ends this collection.
-- **Ads:** Google, Liftoff and Unity keep advertising data for as long as their own policies, linked above, say.
+- **Ads:** Google and Unity keep advertising data for as long as their own policies, linked above, say.
 
 If you want data deleted, or have a question about it, write to singaporeSDK@gmail.com. Unless you have written to us, we hold no real name, email or account for players, so we usually cannot tell which data came from you; we will explain what can be removed and how.
 
@@ -77,7 +76,7 @@ Data that the game and its partners' SDKs send is encrypted on the way (HTTPS). 
 
 ## Children
 
-The game is made for players aged 13 and up and is not directed to children under 13. For players who say they are under 13, or whose age range from the App Store or Google Play says so, ads, analytics and the leaderboard stay off, and help such as extra moves, hints or skipping a level is free. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
+The game is made for a general audience, children included. Before any ad is shown or any analytics starts, it asks for the player's age group. For players who say they are under 13, or whose age range from the App Store or Google Play says so, ads, analytics and the leaderboard stay off, nothing is offered for sale, and help such as extra moves, hints or skipping a level is free. The anonymous counts described above hold no identifier. We do not knowingly collect personal data from children under 13. If you are a parent and think we have, write to singaporeSDK@gmail.com and we will delete it.
 
 ## Changes
 
