@@ -26,7 +26,7 @@ To fill more ad requests, AdMob may also serve ads through this ad network (AdMo
 
 Unity Ads states that it links device, advertising, usage and performance data to an identifier of its own. We do not receive that identifier and cannot connect it to your name.
 
-In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice later in the game's Settings (Ad choices, shown when you are online). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, for players who say they are 18 or older, ads may use your phone's advertising ID and may be personalised; you can delete or reset this ID in your phone's settings (Google > Ads).
+In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice later in the game's Settings (Ad choices, shown when you are online). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID; they may be personalised only for players who say they are 18 or older. You can delete or reset this ID in your phone's settings (Google > Ads).
 
 ## Analytics
 
@@ -42,7 +42,7 @@ The game asks the App Store or Google Play for your age range (for example "13 t
 
 ## Purchases
 
-The shop sells coin packs and Full Game (no banner and no ads between levels, all hats, and coins; videos for a reward stay a free choice). Prices and items are the same for every player aged 13 or older, players who say they are under 13 are offered nothing for sale, and the shop never opens by itself. Apple or Google handles the payment; we never see your name, card or account details. The receipt number is kept on your phone so that a purchase is never lost or given twice. "Restore purchases" in Settings brings Full Game back on a new phone. A parent can require approval for purchases in the phone's family settings.
+The shop sells coin packs and Full Game (no banner and no ads between levels, all hats, and coins; videos for a reward stay a free choice). Players who say they are under 13, or whose age range from the App Store or Google Play is under 16, are offered nothing for sale. For everyone else prices and items are the same, and the shop never opens by itself. Apple or Google handles the payment; we never see your name, card or account details. The receipt number is kept on your phone so that a purchase is never lost or given twice. "Restore purchases" in Settings brings Full Game back on a new phone. A parent can require approval for purchases in the phone's family settings.
 
 ## Leaderboard
 
