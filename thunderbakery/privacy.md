@@ -6,7 +6,7 @@ title: "Thunder Bakery – Privacy Policy"
 
 Last updated: 29 December 2026
 
-Thunder Bakery is a free game by SingaporeSDK (app ID com.singaporesdk.thunderbakery): a music puzzle in which you play short tunes on a piano and other instruments to bake bread for a town of animals. This page explains what data the game uses.
+Thunder Bakery is a free game by SingaporeSDK (app ID com.singaporesdk.thunderbakery): a music game in which you play short tunes on a piano and other instruments to bake bread for a town of animals. This page explains what data the game uses.
 
 ## Data on your device
 
