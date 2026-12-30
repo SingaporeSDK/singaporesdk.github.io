@@ -4,7 +4,7 @@ title: "Biscuit Birds – Privacy Policy"
 
 # Biscuit Birds – Privacy Policy
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
 Biscuit Birds is a free game by SingaporeSDK (app ID com.singaporesdk.biscuitbirds): a puzzle game in which you tap two matching biscuits, they smash together and the crumbs feed hungry cartoon birds. This page explains what data the game uses.
 
@@ -26,7 +26,7 @@ To fill more ad requests, AdMob may also serve ads through this ad network (AdMo
 
 Unity Ads states that it links device, advertising, usage and performance data to an identifier of its own. We do not receive that identifier and cannot connect it to your name.
 
-In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice later in the game's Settings (Ad choices, shown when you are online). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID; they may be personalised only for players who say they are 18 or older. You can delete or reset this ID in your phone's settings (Google > Ads).
+In the EEA, the UK and Switzerland, the game asks for your consent first (players who say they are under 13 are not asked; where consent would be needed, they get no ads). You can change your choice later in the game's Settings (Ad choices, shown when you are online). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID; they may be personalised only for players who say they are 18 or older. You can delete or reset this ID in your phone's settings (Google > Ads).
 
 ### Ads for players under 13
 
@@ -66,7 +66,7 @@ Versions of the game that have a leaderboard keep one shared list of players' sc
 
 ## Contact us
 
-"Contact us" in the game's Settings (not shown to players who say they are under 13) opens your own mail app with an email to us. It already contains the game's name and version, your level, phone model, system version, screen size, language and a support code (random signs made once on your phone, only used to tell real reports from fake ones). You see all of it before sending and can delete any line. Nothing is sent until you press Send. We use your email address and message only to answer you, and delete them on request.
+"Contact us" in the game's Settings (not shown to players who say they are under 13, or whose age range from the App Store or Google Play is under 16) opens your own mail app with an email to us. It already contains the game's name and version, your level, phone model, system version, screen size, language and a support code (random signs made once on your phone, only used to tell real reports from fake ones). You see all of it before sending and can delete any line. Nothing is sent until you press Send. We use your email address and message only to answer you, and delete them on request.
 
 ## Permissions
 
