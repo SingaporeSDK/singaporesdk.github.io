@@ -70,6 +70,7 @@ forgebots|Chế tạo robot, dẫn dắt đội quân|Ghép đầu, tay, cánh v
 traplane|Chạy, nhảy, đừng tin gì cả|Màn chơi nói dối: sàn biến mất, trần sập và cửa bỏ chạy. Học mẹo, cười một cái rồi vượt qua ở lần sau. 30 màn, thêm 30 màn khó và bẫy mới mỗi ngày.
 nightmarketrush|Ghép, nấu và phục vụ thật nhanh|Mở xe đồ ăn ở chợ đêm Singapore. Ghép hai món giống nhau thành món ngon hơn và phục vụ teh tarik, satay, laksa kịp giờ. 5 khu chợ, 20 món và thử thách hằng ngày.
 sortrix|Xếp mọi màu sắc|Chạm vào một ống, chạm vào nơi bóng sẽ đến và lấp đầy mỗi ống bằng một màu. Cho quái vật đói ăn, tìm bóng bí ẩn và khám phá sáu thế giới. Màn chơi không bao giờ hết, mỗi ngày có câu đố mới.
+plankword|Cầu từ vựng lên đỉnh núi|Mỗi cây cầu dây là một từ. Chọn đường đi, ghép từ cho từng cây cầu và dùng một túi chữ cái sao cho đủ tới đỉnh. 50 màn, 15 luật đặc biệt và bản đồ mới mỗi ngày, không giới hạn thời gian. Câu đố dùng từ tiếng Anh.
 passportphoto|Ảnh hộ chiếu và visa chỉ một cú nhấp|Tải ảnh selfie lên và nhận ảnh đúng quy định của 57 quốc gia. Tự xóa nền, đúng kích thước, sẵn sàng in 600 DPI.
 pinned-tabs-keeper|Khôi phục thẻ đã ghim ở mọi cửa sổ|Ghi nhớ thẻ đã ghim ở mọi cửa sổ và khôi phục khi mở Chrome.
 cookiemaster|Tự động từ chối thông báo cookie|Tự đóng cửa sổ cookie và chỉ giữ cookie cần thiết.

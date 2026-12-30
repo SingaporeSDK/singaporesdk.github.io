@@ -269,6 +269,12 @@
 - App Store: https://apps.apple.com/app/id6763286383
 - Privacy policy: https://singaporesdk.github.io/sortrix/privacy
 
+### Plankword: Word Bridge Puzzle
+- Platforms: iOS
+- Summary: Spell bridges, reach the top. Every rope bridge is a word. Pick a route, spell each bridge and make one bag of letters last to the summit. 50 levels across 5 mountain ranges, 15 special rules and a new map every day. No timer. Puzzles use English words. Free, with ads and an optional purchase to remove them; menus in 18 languages; works offline.
+- App Store: https://apps.apple.com/app/id6852012892
+- Privacy policy: https://singaporesdk.github.io/plankword/privacy
+
 ## Apps
 
 ### BUS KAKI (Google Play name: SG BUS for Everyone)

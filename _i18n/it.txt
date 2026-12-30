@@ -70,6 +70,7 @@ forgebots|Costruisci robot, guida un esercito|Unisci teste, braccia, ali e armi 
 traplane|Corri, salta, non fidarti di nulla|Il livello mente: il pavimento sparisce, il soffitto cade e la porta scappa. Impara il trucco, ridi e riprova. 30 livelli più 30 difficili e una nuova trappola ogni giorno.
 nightmarketrush|Unisci, cucina e servi in fretta|Gestisci un food truck in un mercato notturno di Singapore. Unisci due piatti uguali in uno migliore e servi teh tarik, satay e laksa in tempo. 5 mercati, 20 piatti e una sfida al giorno.
 sortrix|Ordina tutti i colori|Tocca un tubo, tocca dove vanno le palline e riempi ogni tubo con un solo colore. Sfama mostri affamati, trova palline misteriose e visita sei mondi. I livelli non finiscono mai e ogni giorno c’è un nuovo puzzle.
+plankword|Ponti di parole fino in cima|Ogni ponte di corda è una parola. Scegli un percorso, componi ogni ponte e fai bastare un solo sacchetto di lettere fino in cima. 50 livelli, 15 regole speciali e una nuova mappa ogni giorno, senza limiti di tempo. Gli enigmi usano parole inglesi.
 passportphoto|Foto per passaporto e visto in un clic|Carica un selfie e ottieni una foto conforme per 57 Paesi. Sfondo rimosso in automatico, misura esatta, pronta per la stampa a 600 DPI.
 pinned-tabs-keeper|Ripristina le schede bloccate in tutte le finestre|Ricorda le schede bloccate di tutte le finestre e le ripristina all’avvio di Chrome.
 cookiemaster|Rifiuta i banner dei cookie|Chiude in automatico gli avvisi sui cookie e tiene solo quelli necessari.
