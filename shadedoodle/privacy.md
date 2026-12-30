@@ -24,6 +24,8 @@ For players who say they are 13 or older, AdMob may also serve ads through this 
 
 - Unity Ads: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
+If a player who is 13 or older buys something in the shop, the fact that a purchase was made (the item and its price) may also be used to measure ads. Payment details are never part of this.
+
 Unity Ads states that it links device, advertising, usage and performance data to an identifier of its own. We do not receive that identifier and cannot connect it to your name.
 
 In the EEA, the UK and Switzerland, the game asks for your consent first. You can change your choice later in the game's Settings (Ad choices, shown when you are online). The game does not track you across other companies' apps or websites, so on iPhone and iPad ads are not personalised and the game does not get your advertising ID. On Android, ads may use your phone's advertising ID; they may be personalised only for players who say they are 18 or older. You can delete or reset this ID in your phone's settings (Google > Ads).
