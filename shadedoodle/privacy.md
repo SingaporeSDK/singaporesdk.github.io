@@ -54,7 +54,7 @@ Versions of the game that have a leaderboard keep one shared list of players' sc
 
 ## Contact us
 
-"Contact us" in the game's Settings opens your own mail app with an email to us. It already contains the game's name and version, your level, phone model, system version, screen size, language and a support code (random signs made once on your phone, only used to tell real reports from fake ones). You see all of it before sending and can delete any line. Nothing is sent until you press Send. We use your email address and message only to answer you, and delete them on request.
+"Contact us" in the game's Settings opens your own mail app with an email to us. It is not shown to players who say they are under 13, or whose age range from the App Store or Google Play is under 16; parents can write to the address at the end of this page. It already contains the game's name and version, your level, phone model, system version, screen size, language and a support code (random signs made once on your phone, only used to tell real reports from fake ones). You see all of it before sending and can delete any line. Nothing is sent until you press Send. We use your email address and message only to answer you, and delete them on request.
 
 ## Permissions
 
