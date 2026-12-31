@@ -27,7 +27,9 @@ small a{color:#e3d3ee}
 <script>
 // This address is in the QR code of every shared picture. NEVER move or delete this page.
 // At launch, fill in both store links; phones then go straight to their own store.
-var IOS = '', ANDROID = '';
+// iPhone:  https://apps.apple.com/app/id6854592710
+// Android: https://play.google.com/store/apps/details?id=com.singaporesdk.kaleidogarden
+var IOS = '', ANDROID = ''; // fill in only when the game is live in that store
 var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
 [['i', IOS], ['a', ANDROID]].forEach(function (x) { if (x[1]) { var e = document.getElementById(x[0]); e.href = x[1]; e.hidden = false; } });
 var soon = document.getElementById('soon'); if (IOS && ANDROID) soon.hidden = true; else if (IOS) soon.textContent = 'Coming soon to Android.'; else if (ANDROID) soon.textContent = 'Coming soon to iPhone.';
