@@ -29,7 +29,7 @@ Only the year is asked, so the app counts the lower age you can have that year.
 
 The app is free and shows ads from Google AdMob. To show and measure ads, the Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners. On iPhone the app does not ask to track you, so ads are not personalised using data from other apps. Learn how Google uses this information: https://policies.google.com/technologies/partner-sites
 
-If you are in the EEA, UK or Switzerland, the app asks for your consent before personalised ads are shown (18 and over only, in versions that ask for your year of birth). You can change your choice any time in Settings, Privacy options. You can also reset or limit your advertising ID in your phone's settings.
+If you are in the EEA, UK or Switzerland, the app may show Google's consent form, and personalised ads are shown only with your consent. In versions that ask for your year of birth, they are possible only from 18. You can change your choice any time in Settings, Privacy options. You can also reset or limit your advertising ID in your phone's settings.
 
 ## Usage statistics
 
