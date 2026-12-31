@@ -4,7 +4,7 @@ title: CountEveryPenny – Privacy Policy
 
 # CountEveryPenny – Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 31 December 2026
 
 CountEveryPenny is an expense notebook for iPhone and Android (on Google Play it was called Spendle before December 2026). This policy covers both.
 
@@ -13,6 +13,15 @@ CountEveryPenny is an expense notebook for iPhone and Android (on Google Play it
 The amounts, notes, categories and dates you enter, your currency and your settings are stored on your phone and are never sent to us. You do not need an account. If you back up your phone (for example with iCloud or Google), that backup may include them. Deleting the app removes them from the phone; you can delete backups in your phone's settings.
 
 PDF reports are made on your phone. They leave your phone only if you choose to share them.
+
+## Your year of birth
+
+Newer versions of the app ask once for your year of birth, to choose suitable ads and privacy settings. The answer is kept only on your phone (and in your own phone backup, if it is on) and is never sent to us. The ad request only says which age treatment applies, never the year. If the answer is under 13, the app does not keep the year, only that no ads and no statistics are allowed.
+
+- Under 13: no ads and no usage statistics.
+- 13 to 15: ads suitable for everyone, never personalised, and no usage statistics.
+- 16 and 17: ads suitable for everyone, never personalised.
+- 18 and over: ads suitable for everyone, as described below.
 
 ## Advertising
 
@@ -38,7 +47,7 @@ The app does not ask for or read your phone's precise location (GPS).
 
 ## Children
 
-CountEveryPenny is not directed at children under 13 and does not knowingly collect their data.
+CountEveryPenny is not directed at children under 13 and does not knowingly collect their data. If someone answers the year-of-birth question with an age under 13, the app starts no ads and no usage statistics.
 
 ## Contact
 
