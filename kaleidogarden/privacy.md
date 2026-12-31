@@ -70,7 +70,7 @@ Versions of the game that have a leaderboard keep one shared list of players' sc
 
 ## Permissions
 
-The game does not ask for your camera, photos, microphone, precise location or contacts.
+The game does not ask for your camera, microphone, precise location or contacts. If you choose "Save Image" in the share sheet, your iPhone or iPad asks whether the picture may be added to your photos; the game cannot see your photos.
 
 ## Keeping and deleting data
 
