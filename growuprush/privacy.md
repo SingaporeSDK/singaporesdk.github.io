@@ -16,7 +16,7 @@ The game also keeps a short list of play events (such as levels started and fini
 
 ## Analytics
 
-From version 1.1.4, we use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which stages players reach, how many tries they take and where they stop) so we can make it better. Analytics is switched off until the question about the year of birth is answered, for players who say they are under 13, and in the EEA, the UK and Switzerland. Elsewhere it collects an app-instance identifier (not your advertising ID), basic device and app version information, approximate location derived from your IP address and these play events. It is not linked to your name or identity. Your year of birth is never sent. Learn more: https://firebase.google.com/support/privacy
+From version 1.1.4, we use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which stages players reach, how many tries they take, which vehicles they use and where they stop) so we can make it better. Analytics is switched off until the question about the year of birth is answered, for players who say they are under 13, and in the EEA, the UK and Switzerland. Elsewhere it collects an app-instance identifier (not your advertising ID), basic device and app version information, approximate location derived from your IP address and these play events. It is not linked to your name or identity. Your year of birth is never sent. Learn more: https://firebase.google.com/support/privacy
 
 ## Advertising
 
