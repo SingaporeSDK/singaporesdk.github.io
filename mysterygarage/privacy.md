@@ -4,12 +4,16 @@ title: "Mystery Garage – Privacy Policy"
 
 # Mystery Garage — Privacy Policy
 
-_Last updated: 30 November 2026_
+_Last updated: 1 January 2027_
 
 Mystery Garage ("the app") is made by SingaporeSDK. This policy explains what data the app uses.
 
 ## Data stored on your device
-Your game progress (coins, garages opened, best profit) and settings (language, sound) are saved only on your device. We do not run servers and we do not collect this data. Deleting the app deletes it.
+Your game progress (coins, garages opened, best profit) and settings (language, sound) are saved only on your device. We do not run servers of our own and we do not collect this data, apart from the play events described under Analytics. Deleting the app deletes it.
+
+## Analytics
+
+From version 1.1.2, we use Google Firebase Analytics to understand, in aggregate, how the app is played (for example how many garages players finish, how often they get stuck and where they stop) so we can make it better. Analytics is switched off until the question about the year of birth is answered, for players who say they are under 13, and in the EEA, the UK and Switzerland. Elsewhere it collects an app-instance identifier (not your advertising ID), basic device and app version information, approximate location derived from your IP address and these play events. It is not linked to your name or identity. Your year of birth is never sent. Learn more: https://firebase.google.com/support/privacy
 
 ## Advertising (Google AdMob)
 The app shows ads from Google AdMob. To show and measure ads, Google may collect:
