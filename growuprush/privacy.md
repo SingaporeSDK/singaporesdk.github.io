@@ -4,15 +4,19 @@ title: "Grow Up Rush – Privacy Policy"
 
 # Grow Up Rush – Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 1 January 2027
 
 Grow Up Rush is a free game by SingaporeSDK (app ID com.lalitkumarverma.growuprush). This page explains what data the game uses.
 
 ## Data on your device
 
-Your progress, coins, vehicles, settings and the character you design are stored on your device. There is no account and no sign-in, and none of this is sent to us. If your phone's own backup is turned on (for example Google or iCloud backup), your phone may include this data in your personal backup. Deleting the app deletes the data on your device.
+Your progress, coins, vehicles, settings and the character you design are stored on your device. There is no account and no sign-in, and none of this is sent to us, apart from the play events described under Analytics. If your phone's own backup is turned on (for example Google or iCloud backup), your phone may include this data in your personal backup. Deleting the app deletes the data on your device.
 
-The game also keeps a short list of play events (such as levels started and finished) on your device only.
+The game also keeps a short list of play events (such as levels started and finished) on your device.
+
+## Analytics
+
+From version 1.1.4, we use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which stages players reach, how many tries they take and where they stop) so we can make it better. Analytics is switched off until the question about the year of birth is answered, for players who say they are under 13, and in the EEA, the UK and Switzerland. Elsewhere it collects an app-instance identifier (not your advertising ID), basic device and app version information, approximate location derived from your IP address and these play events. It is not linked to your name or identity. Your year of birth is never sent. Learn more: https://firebase.google.com/support/privacy
 
 ## Advertising
 

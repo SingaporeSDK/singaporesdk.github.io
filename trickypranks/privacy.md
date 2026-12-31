@@ -4,13 +4,17 @@ title: Tricky Prank Puzzles – Privacy Policy
 
 # Tricky Prank Puzzles – Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 1 January 2027
 
 Tricky Prank Puzzles is a free puzzle game by SingaporeSDK. This page explains what data the game uses.
 
 ## Data on your device
 
-Your game progress (which levels you have unlocked) is stored only on your phone. We have no servers and do not collect it. Deleting the app deletes this data.
+Your game progress (which levels you have unlocked) is stored only on your phone. We have no servers of our own and do not collect it, apart from the play events described under Analytics. Deleting the app deletes this data.
+
+## Analytics
+
+From version 1.0.3, we use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how often they win or fail and where they stop) so we can make it better. Analytics is switched off until the question about the year of birth is answered, for players who say they are under 13, and in the EEA, the UK and Switzerland. Elsewhere it collects an app-instance identifier (not your advertising ID), basic device and app version information, approximate location derived from your IP address and these play events. It is not linked to your name or identity. Your year of birth is never sent. Learn more: https://firebase.google.com/support/privacy
 
 ## Advertising
 
