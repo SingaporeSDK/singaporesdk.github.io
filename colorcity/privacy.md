@@ -4,7 +4,7 @@ title: "Color City – Privacy Policy"
 
 # Color City – Privacy Policy
 
-Last updated: 13 December 2026
+Last updated: 31 December 2026
 
 Color City is a free paint-by-number game by SingaporeSDK (app ID com.singaporesdk.colorcity). This page explains what data the game uses.
 
@@ -24,9 +24,13 @@ Some rewards (extra hints, unlocking a district or picture early) are offered fo
 
 We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which pictures players finish or leave) so we can improve it. It uses an app-instance identifier and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
 
-## Location, camera and contacts
+## Camera and photos (Photo card)
 
-The game does not access your precise location, camera, microphone, photos or contacts.
+If you choose **Photo card**, you can take a photo with the camera or pick one from your photos. The game uses the photo only on your phone to make a card with the Color City logo and the App Store and Google Play QR codes. The photo is not uploaded or stored by us. It only leaves your phone if you share the card yourself (for example to an app or a printer you pick). The game asks for camera access only when you tap Take photo.
+
+## Location, microphone and contacts
+
+The game does not access your precise location, microphone or contacts.
 
 ## Children
 
