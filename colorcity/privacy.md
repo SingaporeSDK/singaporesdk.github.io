@@ -26,7 +26,11 @@ We use Google Firebase Analytics to understand, in aggregate, how the game is pl
 
 ## Camera and photos (Photo card)
 
-If you choose **Photo card**, you can take a photo with the camera or pick one from your photos. The game uses the photo only on your phone to make a card with the Color City logo and the App Store and Google Play QR codes. The photo is not uploaded or stored by us. It only leaves your phone if you share the card yourself (for example to an app or a printer you pick). The game asks for camera access only when you tap Take photo.
+If you choose **Photo card**, you can take a photo with the camera or pick one from your photos. The game uses the photo only on your phone to make a card with the Color City logo and QR codes for the app stores. The photo is not uploaded or stored by us. It only leaves your phone if you share the card yourself (for example to an app or a printer you pick). On iPhone, the game asks for camera access only when you tap Take photo.
+
+## Links to other sites
+
+The Coloring book button opens the Color City coloring book on Amazon. Amazon's own privacy policy applies there.
 
 ## Location, microphone and contacts
 
