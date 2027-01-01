@@ -271,9 +271,10 @@
 - Privacy policy: https://singaporesdk.github.io/sortrix/privacy
 
 ### Plankword: Word Bridge Puzzle
-- Platforms: iOS
+- Platforms: iOS and Android
 - Summary: Spell bridges, reach the top. Every rope bridge is a word. Pick a route, spell each bridge and make one bag of letters last to the summit. 50 levels across 5 mountain ranges, 15 special rules and a daily map. No timer. Puzzles use English words. Free, with ads; an optional purchase removes all but the optional reward videos; menus in 18 languages; works offline.
 - App Store: https://apps.apple.com/app/id6852012892
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.plankword
 - Privacy policy: https://singaporesdk.github.io/plankword/privacy
 
 ## Apps
