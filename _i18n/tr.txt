@@ -71,6 +71,7 @@ traplane|Koş, zıpla, hiçbir şeye güvenme|Bölüm yalan söylüyor: zemin ka
 nightmarketrush|Birleştir, pişir, hızlı servis et|Singapur gece pazarında bir yemek arabası işlet. Aynı iki yemeği daha iyisine dönüştür; teh tarik, satay ve laksayı zamanında servis et. 5 pazar, 20 yemek ve günlük görev.
 sortrix|Bütün renkleri sırala|Bir tüpe dokun, topların gideceği yere dokun ve her tüpü tek renkle doldur. Aç canavarları doyur, gizemli topları bul ve altı dünyayı gez. Bölümler hiç bitmez, her gün yeni bir bulmaca var.
 plankword|Kelime köprüleriyle zirveye|Her ip köprü bir kelimedir. Bir rota seç, köprüleri harf harf kur ve tek bir harf torbasını zirveye kadar yetir. 50 seviye, 15 özel kural ve günlük harita; süre sınırı yok. Bulmacalarda İngilizce kelimeler kullanılır.
+glowwords|Kelimeyi kur, sonra söyle|İngilizce kelimeler öğren. Anlamı oku, harfleri sıraya koy, kelimeyi dinle, söyle ve ne kadar yaklaştığını gör. 3 harflilerden nadir kelimelere 4 seviyede 709 kelime; aklında kalsın diye tekrar gelir. Anlamlar 17 dilde.
 passportphoto|Tek tıkla pasaport ve vize fotoğrafı|Bir selfie yükle, 57 ülkeden herhangi birinin kurallarına uygun fotoğraf al. Arka plan otomatik silinir, ölçü tamdır, 600 DPI baskıya hazırdır.
 pinned-tabs-keeper|Tüm pencerelerde sabit sekmeleri geri getir|Tüm pencerelerdeki sabitlenmiş sekmeleri hatırlar ve Chrome açılınca geri yükler.
 cookiemaster|Çerez bildirimlerini otomatik reddet|Çerez pencerelerini otomatik kapatır, yalnızca gerekli çerezleri tutar.

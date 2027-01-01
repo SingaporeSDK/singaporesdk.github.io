@@ -71,6 +71,7 @@ traplane|Chạy, nhảy, đừng tin gì cả|Màn chơi nói dối: sàn biến
 nightmarketrush|Ghép, nấu và phục vụ thật nhanh|Mở xe đồ ăn ở chợ đêm Singapore. Ghép hai món giống nhau thành món ngon hơn và phục vụ teh tarik, satay, laksa kịp giờ. 5 khu chợ, 20 món và thử thách hằng ngày.
 sortrix|Xếp mọi màu sắc|Chạm vào một ống, chạm vào nơi bóng sẽ đến và lấp đầy mỗi ống bằng một màu. Cho quái vật đói ăn, tìm bóng bí ẩn và khám phá sáu thế giới. Màn chơi không bao giờ hết, mỗi ngày có câu đố mới.
 plankword|Cầu từ vựng lên đỉnh núi|Mỗi cây cầu dây là một từ. Chọn đường đi, ghép từ cho từng cây cầu và dùng một túi chữ cái sao cho đủ tới đỉnh. 50 màn, 15 luật đặc biệt và bản đồ hằng ngày, không giới hạn thời gian. Câu đố dùng từ tiếng Anh.
+glowwords|Ghép từ rồi nói to lên|Học từ tiếng Anh. Đọc nghĩa, xếp các chữ cái theo thứ tự, nghe từ, nói theo và xem bạn phát âm gần đúng đến đâu. 709 từ ở 4 trình độ, từ 3 chữ cái đến từ hiếm, và từ quay lại để bạn nhớ lâu. Nghĩa bằng 17 ngôn ngữ.
 passportphoto|Ảnh hộ chiếu và visa chỉ một cú nhấp|Tải ảnh selfie lên và nhận ảnh đúng quy định của 57 quốc gia. Tự xóa nền, đúng kích thước, sẵn sàng in 600 DPI.
 pinned-tabs-keeper|Khôi phục thẻ đã ghim ở mọi cửa sổ|Ghi nhớ thẻ đã ghim ở mọi cửa sổ và khôi phục khi mở Chrome.
 cookiemaster|Tự động từ chối thông báo cookie|Tự đóng cửa sổ cookie và chỉ giữ cookie cần thiết.
