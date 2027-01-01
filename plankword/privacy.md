@@ -3,12 +3,12 @@ title: "Plankword – Privacy Policy"
 ---
 # Plankword – Privacy Policy
 
-Last updated: 25 December 2026
+Last updated: 1 January 2027
 
 Plankword is a word puzzle game by SingaporeSDK (Lalit Kumar Verma). There is no account and no sign-in.
 
 ## What stays on your phone
-Your progress, coins, settings and the year of birth you choose are saved in the app on your device. We do not receive your year of birth. It is only used to choose suitable ad settings and to decide whether statistics may be collected. Deleting the app deletes this data.
+Your progress, coins, settings and your answer to the question about your year of birth are saved in the app on your device (from version 1.0.1 only the age group is kept for new players, not the year). We do not receive it. It is only used to choose suitable ad settings and to decide whether statistics may be collected. Deleting the app deletes this data.
 
 ## Ads
 The game shows ads from Google AdMob. AdMob may collect your device or advertising ID, IP address (which gives an approximate location), how you interact with ads, and diagnostic data, to show and measure ads and to prevent fraud. On iPhone and iPad we ask only for non-personalised ads and do not track you across other companies' apps.
@@ -22,6 +22,16 @@ Ads may also be served through Google's ad partners **Liftoff Monetize (Vungle)*
 - [Liftoff privacy policy](https://liftoff.io/privacy-policy/)
 - [Unity privacy policy](https://unity.com/legal/privacy-policy)
 
+Before the first ad, the game asks for your year of birth. If you are under 18, we ask only for ads that are not personalised.
+
+### Ads for players under 13
+From version 1.0.1, players who say they are under 13 see ads under stricter rules:
+
+- The ads come only from Google AdMob. Liftoff and Unity Ads are not used for them.
+- Every request tells Google that the player is a child and asks only for ads rated for general audiences. The ads are not personalised.
+- To show an ad at all, Google receives technical data such as the IP address, device type, app name and information about the ad request. It is used to deliver and measure ads that are not personalised, to limit how often an ad is shown and to prevent fraud, not to build a profile.
+- Before these ads start, the game loads one small public file from our website (ads_kids.json) that lets us switch them off at any time. Nothing about the player is sent beyond what any web request contains, such as the IP address.
+
 ## Statistics
 Google Firebase Analytics records how the game is used (for example levels started, won or left, and whether Remove Ads was bought), with a random app-instance ID. We do not use it with your advertising ID, and there are no session recordings. These statistics are switched off for players under 16, and in the European Economic Area, the UK and Switzerland. They are kept for up to 14 months.
 
@@ -32,7 +42,7 @@ Delete the app to remove everything stored on your phone. Because there is no ac
 Remove Ads is bought through the App Store or Google Play. We never see your payment details.
 
 ## Children
-Plankword is not made for children under 13.
+Plankword is made for a general audience, children included. Before any ad is shown or any statistics start, it asks for the year of birth. For players who say they are under 13, statistics stay off and they see only the ads described under "Ads for players under 13". We do not ask children for a name, contact details or any other personal data. If you are a parent and have a question, write to singaporeSDK@gmail.com.
 
 ## Your choices
 You can reset or delete your advertising ID in your phone's settings, and delete the app at any time.
