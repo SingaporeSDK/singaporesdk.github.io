@@ -4,7 +4,7 @@ title: "Sortrix – Privacy Policy"
 
 # Sortrix – Privacy Policy
 
-Last updated: 26 December 2026
+Last updated: 1 January 2027
 
 Sortrix is a free ball-sorting puzzle game by SingaporeSDK (app ID com.singaporesdk.chromadrop). This page explains what data the game uses.
 
@@ -34,6 +34,8 @@ On iPhone and iPad, the leaderboard uses Apple Game Center. If you are signed in
 ## Analytics
 
 We use Google Firebase Analytics to understand, in aggregate, how the game is played (for example which levels players reach, how many tries they take, where they stop and whether Remove ads was bought) and to receive technical error messages so we can make it better. Analytics is switched off in the EEA, the UK and Switzerland. Elsewhere it uses an app-instance identifier (not your advertising ID) and is not linked to your identity. Learn more: https://firebase.google.com/support/privacy
+
+Analytics is linked with Google AdMob, which shows the ads. It therefore also counts the ads shown in the game and what they earn, and AdMob can use the play statistics to improve the ads. Where Analytics is switched off, none of this happens.
 
 ## Sharing
 

@@ -4,7 +4,7 @@ title: Singapore Bus Driving Sim – Privacy Policy
 
 # Singapore Bus Driving Sim – Privacy Policy
 
-_Last updated: 29 December 2026_
+_Last updated: 1 January 2027_
 
 Singapore Bus Driving Sim ("the game") is made by SingaporeSDK. This policy explains what data the game uses.
 
@@ -28,6 +28,8 @@ Google's policy: https://policies.google.com/technologies/partner-sites
 
 ## Analytics
 The game may record anonymous usage events (for example: which route was played, where players stop playing) to improve the game. It uses Google Firebase Analytics, which works with an app-instance identifier made for this game. These events do not identify you. From version 1.0.8, analytics stays off at every start until the App Store or Google Play has answered the age question below, or one minute has passed without an answer. Learn more: https://firebase.google.com/support/privacy
+
+Analytics is linked with Google AdMob, which shows the ads. It therefore also counts the ads shown in the game and what they earn, and AdMob can use the play statistics to improve the ads. Where Analytics is switched off, none of this happens.
 
 ## Age range from the App Store or Google Play
 From version 1.0.8, the game asks the App Store or Google Play for your age range (for example "13 to 15") when it starts. Depending on where you live and on your settings, the store shares it, asks you or a parent first, or does not share it. We never receive your date of birth. If the store says you are under 16, the game shows no ads, analytics stays off, and rewards that normally need a video are free. The age range is not sent to us, to advertising partners or to anyone else. Only a note that the player is under 13 or 13 to 15 is kept on your phone, so that this also works without internet, and on some iPhones a note that you chose not to share your age range, so that you are not asked again. If the store does not share an age range, the game works as described in the other sections.
