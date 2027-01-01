@@ -23,11 +23,11 @@ The game does not record, keep or upload your voice, and we never receive it. Yo
 
 ## Age question
 
-From version 1.0.1, the game asks once, before the first ad, in which year you were born. The year itself is not saved or sent: the game keeps only an age group, on your phone. It decides which ads may be shown and whether analytics may run. Until the question is answered, no ads are requested and analytics stays off.
+From version 1.0.1, the game asks once, before the first ad, in which year you were born. The year itself is not saved or sent: the game keeps only an age group, on your phone. It decides which ads may be shown and whether analytics may run. Ad requests may tell Google that a player is a child or below the age of consent, but never the year. Until the question is answered, no ads are requested, and on a new installation analytics stays off.
 
 ## Advertising
 
-The game shows ads from Google AdMob: an occasional full-screen ad after you finish a jar of words (never in the middle of a word, and not after your first jars), and video ads that you choose to watch for a reward such as a hint or more coins. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
+The game shows ads from Google AdMob: an occasional full-screen ad after you finish a jar of words (never in the middle of a word, and not after your first jar; from version 1.0.1, not before your third), and video ads that you choose to watch for a reward such as a hint or more coins. The Google Mobile Ads SDK may collect your device's advertising ID, approximate location (from your IP address), app interactions and diagnostic data, and share them with Google and its advertising partners to show and measure ads. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
 To fill more ad requests, AdMob may also serve ads through these ad networks (AdMob mediation). Where their SDKs are included in the game, they may collect the same kinds of data (advertising ID where allowed, approximate location from your IP address, app interactions and diagnostic data) when ads are requested and shown, to show and measure ads:
 
@@ -46,7 +46,7 @@ The game has no in-app purchases.
 
 ## More games
 
-The "More games" page loads a list of our other games from this website, which is hosted by GitHub. As with any web request, GitHub receives your IP address. If you open one of these games in the store, the store link names Glow Words as the place you came from. Players who say they are under 13 see only games that suit children.
+The "More games" page loads a list of our other games and small pictures of them from this website, which is hosted by GitHub. As with any web request, GitHub receives your IP address. If you open one of these games in the store, the store link names Glow Words as the place you came from. Players who say they are under 13 see only games that suit children.
 
 ## Sharing
 
@@ -60,7 +60,8 @@ The game asks for the microphone and speech recognition only for speaking practi
 
 In the stores, Glow Words is offered for ages 13 and up. If a player says they are under 13, the game still works, with these limits:
 
-- Ads are requested only from Google, marked as child-directed, rated for general audiences and not personalised. Google receives the technical data needed to show them, such as the IP address. Where ad consent is required, no ads are requested.
+- Ads are requested only from Google, marked as child-directed, rated for general audiences and not personalised. Google receives the technical data needed to show them, such as the IP address. Where ad consent would still have to be asked for, no ads are requested.
+- Before such ads start, the game loads one small public file from our website (hosted by GitHub) that lets us switch them off. Nothing about the player is sent beyond what any web request contains, such as the IP address.
 - No other ad network is started, and analytics stays off.
 
 We do not knowingly collect personal data from children ourselves. Parents can write to us at the address below.
