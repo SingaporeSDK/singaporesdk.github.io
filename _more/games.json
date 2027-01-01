@@ -29,5 +29,6 @@
 {"g":"colorsofsingapore","n":"Colors of Singapore","a":"com.singaporesdk.colorsofsingapore","kids":1},
 {"g":"reefcensus","n":"Reef Census","a":"com.singaporesdk.reefcensus","kids":1},
 {"g":"clamdive","n":"Clam Dive","a":"com.singaporesdk.clamdive","kids":1},
-{"g":"raingarden","n":"Rain Garden","a":"com.singaporesdk.raingarden","kids":1}
+{"g":"raingarden","n":"Rain Garden","a":"com.singaporesdk.raingarden","kids":1},
+{"g":"glowwords","n":"Glow Words","a":"com.singaporesdk.glowwords"}
 ]

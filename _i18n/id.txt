@@ -71,6 +71,7 @@ traplane|Lari, lompat, jangan percaya apa pun|Levelnya berbohong: lantai hilang,
 nightmarketrush|Gabung, masak, sajikan cepat|Kelola food truck di pasar malam Singapura. Gabungkan dua hidangan sama menjadi yang lebih baik dan sajikan teh tarik, sate, dan laksa tepat waktu. 5 pasar, 20 hidangan, dan tantangan harian.
 sortrix|Sortir semua warna|Ketuk satu tabung, ketuk tujuan bolanya, dan isi setiap tabung dengan satu warna. Beri makan monster lapar, temukan bola misteri, dan jelajahi enam dunia. Levelnya tanpa akhir, dengan teka-teki baru tiap hari.
 plankword|Jembatan kata ke puncak|Setiap jembatan tali adalah sebuah kata. Pilih rute, eja tiap jembatan, dan buat satu kantong huruf cukup sampai puncak. 50 level, 15 aturan khusus, dan peta harian, tanpa batas waktu. Teka-teki memakai kata bahasa Inggris.
+glowwords|Susun katanya, lalu ucapkan|Belajar kata bahasa Inggris. Baca artinya, susun hurufnya, dengarkan katanya, ucapkan, dan lihat seberapa dekat ucapanmu. 709 kata dalam 4 level, dari 3 huruf sampai kata langka, yang muncul lagi supaya kamu ingat. Arti dalam 17 bahasa.
 passportphoto|Pasfoto paspor dan visa sekali klik|Unggah selfie dan dapatkan foto sesuai aturan 57 negara. Latar dihapus otomatis, ukuran tepat, siap cetak 600 DPI.
 pinned-tabs-keeper|Pulihkan tab tersemat di semua jendela|Mengingat tab tersemat di semua jendela dan memulihkannya saat Chrome dibuka.
 cookiemaster|Tolak banner cookie otomatis|Menutup pop-up cookie secara otomatis dan hanya menyimpan cookie yang diperlukan.

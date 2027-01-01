@@ -276,6 +276,14 @@
 - App Store: https://apps.apple.com/app/id6852012892
 - Privacy policy: https://singaporesdk.github.io/plankword/privacy
 
+### Glow Words: Spelling Fun
+- Platforms: Android (package com.singaporesdk.glowwords)
+- Genre: word puzzle and English vocabulary learning, free with ads
+- Languages: menus and word meanings in 17 languages (English, Spanish, Portuguese, French, German, Italian, Russian, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, Japanese, Korean, Chinese (Simplified), Tamil); the words to spell are always English
+- Summary: Learn English words by spelling them. Read a meaning, put the mixed letters in order, hear the word at normal or slow speed, then say it and see how close you are. 709 words in 4 levels, from 3 letters to rare words. Learned words come back for review. Speaking practice needs a microphone and may need internet.
+- Google Play: https://play.google.com/store/apps/details?id=com.singaporesdk.glowwords
+- Privacy policy: https://singaporesdk.github.io/glowwords/privacy
+
 ## Apps
 
 ### BUS KAKI (Google Play name: SG BUS for Everyone)
